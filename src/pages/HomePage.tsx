@@ -1,0 +1,206 @@
+import { LuPlay } from 'react-icons/lu';
+import { AudiobookCard } from '../components/AudiobookCard';
+import { AudioCard } from '../components/AudioCard';
+import { CategoryCard } from '../components/CategoryCard';
+import { ContinueList, inProgress } from '../components/ContinueList';
+import { Cover } from '../components/Cover';
+import { HeroArt } from '../components/HeroArt';
+import { PlayControl, Reveal, SectionHeader } from '../components/ui';
+import { useI18n } from '../context/I18nContext';
+import { useLibrary } from '../context/LibraryContext';
+import { usePlayer } from '../context/PlayerContext';
+import { authorById } from '../data/authors';
+import { getHomeCategories, moodCollections } from '../data/collections';
+import { isPlayable, works } from '../data/works';
+import { useMeta } from '../hooks/useMeta';
+import { home, type HomeSectionId } from '../data/store';
+import { workById } from '../data/works';
+import type { ReactNode } from 'react';
+import { formatDuration, formatPlays } from '../lib/format';
+import { Link, navigate } from '../lib/router';
+
+/** Same pick for everyone on a given day, chosen among titles that can actually play. */
+function pickOfTheDay() {
+  const fixed = home.heroPickId ? workById(home.heroPickId) : undefined;
+  if (fixed) return fixed;
+  const playable = works.filter(isPlayable);
+  if (!playable.length) return works[0];
+  const d = new Date();
+  const n = d.getFullYear() * 400 + d.getMonth() * 31 + d.getDate();
+  return playable[n % playable.length];
+}
+
+function Hero() {
+  const { t, l } = useI18n();
+  const player = usePlayer();
+  const pick = pickOfTheDay();
+  const first = works.find((w) => w.id === '1984') ?? works.find(isPlayable) ?? pick;
+  return (
+    <section className="relative overflow-hidden pt-24 sm:pt-28 lg:pt-32">
+      <div className="wrap grid grid-cols-1 items-end gap-10 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] lg:gap-16">
+        <div className="pb-4 lg:pb-16">
+          <h1 className="display animate-rise text-[clamp(2.9rem,8.4vw,7.2rem)]">{t.hero.title}</h1>
+          <p className="lede mt-6 max-w-xl animate-rise text-cream/75 [animation-delay:120ms]">{t.hero.subtitle}</p>
+          <div className="mt-9 flex animate-rise flex-wrap items-center gap-3 [animation-delay:220ms]">
+            <button
+              type="button"
+              className="btn-red h-12 px-6"
+              onClick={() => {
+                player.play(first);
+                navigate(`/work/${first.id}`);
+              }}
+            >
+              <LuPlay size={17} /> {t.hero.cta}
+            </button>
+            <Link to="/catalog" className="btn-ghost h-12 px-6">
+              {t.hero.browse}
+            </Link>
+          </div>
+
+          {/* Pick of the day */}
+          <div className="mt-14 flex max-w-md animate-rise items-center gap-4 border-t border-cream/15 pt-5 [animation-delay:340ms]">
+            <Link to={`/work/${pick.id}`} className="w-16 shrink-0" aria-label={l(pick.title)}>
+              <Cover uid="pick" spec={pick.cover} bare label="" />
+            </Link>
+            <div className="min-w-0 flex-1">
+              <p className="text-[0.78rem] text-red-soft">{t.hero.pick}</p>
+              <Link to={`/work/${pick.id}`} className="mt-0.5 block truncate font-serif text-[1.2rem] hover:underline hover:underline-offset-4">
+                {l(pick.title)}
+              </Link>
+              <p className="truncate text-[0.8rem] text-cream/55">
+                {l(authorById(pick.authorId)?.name)} <span className="opacity-40">/</span> {formatDuration(pick.durationMin, t)}
+              </p>
+            </div>
+            <PlayControl work={pick} />
+          </div>
+        </div>
+        <div className="relative mx-auto w-full max-w-[460px] animate-fade lg:max-w-none">
+          <HeroArt label={t.hero.imageAlt} className="w-full" />
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Popular() {
+  const { t, l, lang } = useI18n();
+  const top = [...works].sort((a, b) => b.plays - a.plays).slice(0, 6);
+  return (
+    <Reveal className="wrap mt-28">
+      <SectionHeader title={t.home.popular} sub={t.home.popularSub} to="/catalog?sort=popular" linkLabel={t.home.seeAll} />
+      <ol className="grid grid-cols-1 gap-x-12 md:grid-cols-2">
+        {top.map((w, i) => (
+          <li key={w.id} className="group relative flex items-center gap-5 border-t border-cream/15 py-5">
+            <span className="w-8 font-serif text-[2rem] leading-none text-cream/35 tabular-nums">{i + 1}</span>
+            <div className="w-14 shrink-0 overflow-hidden">
+              <Cover uid={`pop-${w.id}`} spec={w.cover} bare label="" className="transition-transform duration-500 group-hover:scale-110" />
+            </div>
+            <div className="min-w-0 flex-1">
+              <Link to={`/work/${w.id}`} className="block truncate font-serif text-[1.2rem] after:absolute after:inset-0 after:content-[''] hover:underline hover:underline-offset-4">
+                {l(w.title)}
+              </Link>
+              <p className="truncate text-[0.8rem] text-cream/55">
+                {l(authorById(w.authorId)?.name)} <span className="opacity-40">/</span> {formatPlays(w.plays, lang)} {t.home.plays}
+              </p>
+            </div>
+            <div className="relative z-10">
+              <PlayControl work={w} size="sm" />
+            </div>
+          </li>
+        ))}
+      </ol>
+    </Reveal>
+  );
+}
+
+export default function HomePage() {
+  const { t, l } = useI18n();
+  const lib = useLibrary();
+  useMeta(t.meta.home.title, t.meta.home.description);
+  const editors = works.filter((w) => w.editorsChoice);
+  const newest = [...works].sort((a, b) => b.addedAt.localeCompare(a.addedAt)).slice(0, 4);
+  const hasContinue = inProgress(lib.positions).length > 0;
+
+  const sections: Record<HomeSectionId, ReactNode> = {
+    editors: editors.length > 0 && (
+      <Reveal key="editors" className="light mt-24 py-20 sm:py-28">
+        <div className="wrap">
+          <SectionHeader light title={t.home.editors} sub={t.home.editorsSub} to="/collections" linkLabel={t.home.seeAll} />
+          <AudiobookCard work={editors[0]} light />
+          {editors.length > 1 && (
+            <div className="mt-16 grid grid-cols-2 gap-x-5 gap-y-10 border-t border-ink/15 pt-10 sm:gap-x-8 lg:grid-cols-4">
+              {editors.slice(1, 5).map((w) => (
+                <AudioCard key={w.id} work={w} light />
+              ))}
+            </div>
+          )}
+        </div>
+      </Reveal>
+    ),
+    popular: <Popular key="popular" />,
+    categories: (
+      <Reveal key="categories" className="wrap mt-28 grid grid-cols-1 gap-10 lg:grid-cols-[1fr_2fr] lg:gap-20">
+        <div>
+          <h2 className="section-title">{t.home.categories}</h2>
+          <p className="mt-3 max-w-xs text-cream/60">{t.catalog.intro.split('.')[0]}.</p>
+        </div>
+        <div className="grid grid-cols-1 gap-x-10 sm:grid-cols-2">
+          {getHomeCategories().map((c) => (
+            <CategoryCard key={c.id} tile={c} />
+          ))}
+        </div>
+      </Reveal>
+    ),
+    moods: (
+      <Reveal key="moods" className="mt-28">
+        <div className="wrap">
+          <SectionHeader title={t.home.moods} sub={t.home.moodsSub} to="/discover" linkLabel={t.nav.discover} />
+        </div>
+        <div className="wrap">
+          <div className="scroll-row">
+            {moodCollections.map((c, i) => (
+              <Link
+                key={c.id}
+                to={`/collections/${c.id}`}
+                className={`group relative flex w-[72vw] shrink-0 snap-start flex-col justify-between overflow-hidden p-6 sm:w-[300px] ${['bg-graphite', 'bg-red', 'bg-cream text-ink', 'bg-graphite', 'bg-paper text-ink'][i % 5]}`}
+                style={{ minHeight: 360 }}
+              >
+                <div className="absolute right-6 top-6 w-24 transition-transform duration-700 group-hover:-translate-y-1 group-hover:rotate-3">
+                  <Cover uid={`mood-${c.id}`} spec={c.cover} bare label="" />
+                </div>
+                <span className="relative text-sm tabular-nums opacity-60">{c.workIds.length}</span>
+                <div className="relative">
+                  <h3 className="font-serif text-[2rem] leading-[1.05]">{l(c.title)}</h3>
+                  <p className="mt-2 text-sm opacity-70">{l(c.description)}</p>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </Reveal>
+    ),
+    new: (
+      <Reveal key="new" className="wrap mt-28">
+        <SectionHeader title={t.home.newest} sub={t.home.newestSub} to="/catalog?sort=new" linkLabel={t.home.seeAll} />
+        <div className="grid grid-cols-2 gap-x-5 gap-y-10 sm:gap-x-8 lg:grid-cols-4">
+          {newest.map((w) => (
+            <AudioCard key={w.id} work={w} />
+          ))}
+        </div>
+      </Reveal>
+    ),
+    continue: hasContinue && (
+      <Reveal key="continue" className="wrap mt-28">
+        <SectionHeader title={t.home.continue} sub={t.home.continueSub} to="/library" linkLabel={t.nav.library} />
+        <ContinueList limit={4} />
+      </Reveal>
+    ),
+  };
+
+  return (
+    <>
+      {works.length > 0 && <Hero />}
+      {home.sections.filter((x) => x.visible).map((x) => sections[x.id])}
+    </>
+  );
+}
