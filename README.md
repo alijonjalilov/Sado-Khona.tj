@@ -60,11 +60,11 @@ npm run watch          # пересборка при изменениях (в с
 
 ## Публикация и обновление
 
-Workflow `.github/workflows/deploy.yml` собирает сайт и публикует `dist/` на GitHub Pages **только этого репозитория**.
+Workflow `.github/workflows/deploy.yml` собирает сайт и публикует `dist/` на GitHub Pages **только этого репозитория** (`alijonjalilov/Sado-Khona.tj`).
 После первого push в настройках репозитория выберите Settings → Pages → Source: **GitHub Actions**.
 Дальше каждое обновление выглядит так: изменить файлы → commit → push в `main`. Через 1–2 минуты сайт обновится.
 
-Все пути относительные, поэтому сайт работает и по адресу `…github.io/sado-khona-audio/`, и на своём домене.
+Все пути относительные, поэтому сайт работает и по адресу `https://alijonjalilov.github.io/Sado-Khona.tj/`, и на своём домене.
 Чтобы подключить домен позже, поменяйте `SITE_URL` в workflow на `https://sado-khona.tj/` и добавьте файл `public/CNAME`.
 
 ## Панель управления (#/admin)
