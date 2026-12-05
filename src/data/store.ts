@@ -49,7 +49,7 @@ bindSite(home.site);
 
 const clone = <T,>(v: T): T => structuredClone(v);
 
-/* Pristine copies (seed) for "reset to demo data" and for text overrides. */
+/* Pristine copies (seed) for "reset all edits" and for text overrides. */
 /** Bump when the built-in catalogue is replaced wholesale (not on every regeneration). */
 export const SEED_TAG = 'real-2026-12b';
 

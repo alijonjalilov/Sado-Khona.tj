@@ -7,6 +7,7 @@ import { allCategories } from '../data/collections';
 import type { CategoryId, Chapter, ContentType, CoverMotif, CoverSpec, CoverTone, MoodId, Work, WorkLanguage } from '../data/types';
 import { workById, works } from '../data/works';
 import { Link, navigate } from '../lib/router';
+import { IS_DEMO } from '../config';
 import { uploadFile } from './api';
 import { useAdmin } from './AdminApp';
 import { btnDanger, btnGhost, btnPrimary, emptyL10n, Field, input, L10nField, PageHead, Toggle, useConfirm } from './ui';
@@ -297,7 +298,7 @@ export function WorkEditor({ id }: { id: string | null }) {
             >
               <LuPlus size={16} /> Добавить главу
             </button>
-            <p className="text-[0.78rem] text-cream/40">В демо-режиме загруженный файл играет, пока открыта вкладка. С сервером Railway файл сохраняется навсегда.</p>
+            {IS_DEMO && <p className="text-[0.78rem] text-cream/40">В демо-режиме загруженный файл играет, пока открыта вкладка. С сервером Railway файл сохраняется навсегда.</p>}
           </Section>
 
           <Section title="Параметры">

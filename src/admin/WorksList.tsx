@@ -87,7 +87,7 @@ export function WorksList() {
               <span className="hidden text-sm tabular-nums text-cream/70 md:block">{w.chapters.length}</span>
               <span className="hidden md:block">
                 <span className={`inline-flex rounded-full px-2.5 py-0.5 text-[0.72rem] ${isPlayable(w) ? 'bg-red-soft/15 text-red-soft' : 'bg-cream/10 text-cream/55'}`}>
-                  {isPlayable(w) ? 'Есть (демо)' : 'Скоро'}
+                  {isPlayable(w) ? (w.audioStatus === 'demo' ? 'Тестовый звук' : 'Есть') : 'Скоро'}
                 </span>
               </span>
               <div className="col-start-3 row-span-2 flex justify-end gap-0.5 md:col-start-auto md:row-span-1">

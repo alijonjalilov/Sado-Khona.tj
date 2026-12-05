@@ -87,18 +87,18 @@ export function Overview() {
       </div>
 
       <section className="mt-14 border-t border-cream/10 pt-6">
-        <h2 className="text-sm text-cream/50">Демо-данные</h2>
-        <p className="mt-1 max-w-xl text-sm text-cream/55">Вернуть каталог, авторов, коллекции, главную и тексты к исходному состоянию демо-версии.</p>
+        <h2 className="text-sm text-cream/50">Отменить все правки</h2>
+        <p className="mt-1 max-w-xl text-sm text-cream/55">Вернуть каталог, авторов, коллекции, главную и тексты к исходному виду — каким его собрали из загруженных записей. Пригодится, если что-то сломалось после правок.</p>
         <button
           type="button"
           className={`${btnDanger} mt-4`}
           onClick={async () => {
-            if (await confirm('Все изменения, сделанные в панели, будут удалены, и сайт вернётся к исходным демо-данным. Отменить это нельзя.', 'Сбросить всё')) {
+            if (await confirm('Все изменения, сделанные в панели, будут удалены, и сайт вернётся к исходному каталогу. Отменить это нельзя.', 'Сбросить всё')) {
               await resetContent(session.token);
             }
           }}
         >
-          <LuRotateCcw size={16} /> Сбросить к демо-данным
+          <LuRotateCcw size={16} /> Сбросить все правки
         </button>
       </section>
     </>
