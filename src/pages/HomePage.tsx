@@ -84,7 +84,7 @@ function Hero() {
 
 function Popular() {
   const { t, l, lang } = useI18n();
-  const top = [...works].sort((a, b) => b.plays - a.plays).slice(0, 6);
+  const top = [...works].sort((a, b) => b.plays - a.plays || b.chapters.length - a.chapters.length).slice(0, 6);
   return (
     <Reveal className="wrap mt-28">
       <SectionHeader title={t.home.popular} sub={t.home.popularSub} to="/catalog?sort=popular" linkLabel={t.home.seeAll} />
@@ -100,7 +100,7 @@ function Popular() {
                 {l(w.title)}
               </Link>
               <p className="truncate text-[0.8rem] text-cream/55">
-                {l(authorById(w.authorId)?.name)} <span className="opacity-40">/</span> {formatPlays(w.plays, lang)} {t.home.plays}
+                {l(authorById(w.authorId)?.name)} <span className="opacity-40">/</span> {w.plays > 0 ? <>{formatPlays(w.plays, lang)} {t.home.plays}</> : formatDuration(w.durationMin, t)}
               </p>
             </div>
             <div className="relative z-10">

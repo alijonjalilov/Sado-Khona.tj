@@ -31,6 +31,8 @@ export interface ContentState {
   /** Interface text overrides: "hero.title" → { tg, ru, en } */
   texts: Record<string, Partial<L10n>>;
   updatedAt: number;
+  /** Which built-in catalogue the saved state was made from; a different one means the saved copy is stale. */
+  seed?: string;
 }
 
 export const DEFAULT_HOME: HomeSettings = {
@@ -43,7 +45,11 @@ export const home: HomeSettings = structuredClone(DEFAULT_HOME);
 const clone = <T,>(v: T): T => structuredClone(v);
 
 /* Pristine copies (seed) for "reset to demo data" and for text overrides. */
+/** Bump when the built-in catalogue is replaced wholesale (not on every regeneration). */
+export const SEED_TAG = 'real-2026-12';
+
 const SEED: ContentState = {
+  seed: SEED_TAG,
   version: 1,
   works: clone(works),
   authors: clone(authors),
@@ -106,7 +112,7 @@ function apply(s: ContentState) {
 }
 
 export function snapshot(): ContentState {
-  return { version: 1, works: clone(works), authors: clone(authors), collections: clone(curatedCollections), home: clone(home), texts: clone(texts), updatedAt: Date.now() };
+  return { seed: SEED_TAG, version: 1, works: clone(works), authors: clone(authors), collections: clone(curatedCollections), home: clone(home), texts: clone(texts), updatedAt: Date.now() };
 }
 
 /* ── repositories ─────────────────────────────────────── */
@@ -146,7 +152,8 @@ export const contentRepository: ContentRepository = API_URL ? new RemoteContentR
 export async function initContent() {
   try {
     const s = await contentRepository.load();
-    if (s && s.version === 1) apply({ ...SEED, ...s, home: { ...DEFAULT_HOME, ...s.home } });
+    // Saved copy made from the old demo catalogue → ignore it and show the real catalogue.
+    if (s && s.version === 1 && s.seed === SEED_TAG) apply({ ...SEED, ...s, home: { ...DEFAULT_HOME, ...s.home } });
   } catch {
     /* keep demo catalogue */
   }

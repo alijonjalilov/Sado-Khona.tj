@@ -151,7 +151,7 @@ function Downloads() {
             <div className="w-10 shrink-0"><Cover uid={`dl-${d.workId}-${d.chapterIndex}`} spec={w.cover} bare label="" /></div>
             <div className="min-w-0 flex-1">
               <Link to={`/work/${w.id}`} className="block truncate font-serif text-[1.05rem] hover:underline hover:underline-offset-4">{l(w.title)}</Link>
-              <p className="truncate text-[0.78rem] text-cream/50">{l(ch.title)} <span className="opacity-40">/</span> {t.common.demo} <span className="opacity-40">/</span> {date(d.at)}</p>
+              <p className="truncate text-[0.78rem] text-cream/50">{l(ch.title)} {w.audioStatus === 'demo' && <><span className="opacity-40">/</span> {t.common.demo}</>} <span className="opacity-40">/</span> {date(d.at)}</p>
             </div>
             <a href={ch.audio} download className="inline-flex h-9 w-9 items-center justify-center rounded-full text-cream/60 hover:bg-cream/10 hover:text-cream" aria-label={t.work.download}>
               <LuDownload size={16} />

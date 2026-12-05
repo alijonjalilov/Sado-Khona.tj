@@ -22,11 +22,12 @@ export type WorkLanguage = 'tg' | 'ru' | 'en' | 'fa';
 
 /**
  * Audio availability:
+ *  - full: real recordings (chapter `audio` = full URL, e.g. on Cloudflare R2).
  *  - demo: a short generated test sound is attached so the player can be tried.
  *          It is NOT a recording of the work.
  *  - soon: no audio yet — the UI shows a clear message instead of a Play button.
  */
-export type AudioStatus = 'demo' | 'soon';
+export type AudioStatus = 'full' | 'demo' | 'soon';
 
 export type CoverMotif =
   | 'arch' | 'star' | 'waves' | 'sun' | 'lines' | 'rings' | 'moon' | 'tile' | 'eye' | 'river'

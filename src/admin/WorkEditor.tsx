@@ -73,7 +73,7 @@ function blankWork(): Work {
     durationMin: 60,
     sessionMin: 20,
     chapters: [{ id: 'new-1', title: { tg: 'Боби 1', ru: 'Глава 1', en: 'Chapter 1' }, durationSec: 1200 }],
-    rating: 5,
+    rating: 0,
     plays: 0,
     addedAt: new Date().toISOString().slice(0, 10),
     cover: { tone: 'red', motif: 'arch' },
@@ -125,7 +125,7 @@ export function WorkEditor({ id }: { id: string | null }) {
     if (!w.title.tg.trim()) errs.push('Укажите название на таджикском.');
     if (!w.authorId) errs.push('Выберите автора.');
     if (!w.chapters.length) errs.push('Добавьте хотя бы одну главу.');
-    if (w.audioStatus === 'demo' && !w.chapters.some((c) => c.audio)) errs.push('Статус «Аудио есть», но ни у одной главы нет файла. Загрузите файл или выберите «Скоро».');
+    if (w.audioStatus !== 'soon' && !w.chapters.some((c) => c.audio)) errs.push('Статус «Аудио есть», но ни у одной главы нет файла. Загрузите файл или выберите «Скоро».');
     setErrors(errs);
     if (errs.length) return window.scrollTo({ top: 0, behavior: 'smooth' });
     setBusy(true);
@@ -235,7 +235,8 @@ export function WorkEditor({ id }: { id: string | null }) {
           <Section title="Главы и аудио" hint="Порядок глав — порядок воспроизведения. Файл главы: MP3, лучше 64–96 kbps для речи.">
             <Field label="Статус аудио">
               <select value={w.audioStatus} onChange={(e) => set('audioStatus', e.target.value as Work['audioStatus'])} className={`${input} max-w-xs`}>
-                <option value="demo">Аудио есть — показывать кнопку «Слушать»</option>
+                <option value="full">Аудио есть — показывать кнопку «Слушать»</option>
+                <option value="demo">Тестовый звук (демо)</option>
                 <option value="soon">Скоро — показывать «Аудио скоро»</option>
               </select>
             </Field>

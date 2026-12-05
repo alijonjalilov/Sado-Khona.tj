@@ -11,7 +11,7 @@ export default function AudiobooksPage() {
   const { t } = useI18n();
   useMeta(t.meta.audiobooks.title, t.meta.audiobooks.description);
   const books = works.filter((w) => w.type === 'audiobook');
-  const featured = books.find((w) => w.id === '1984')!;
+  const featured = books.find((w) => w.editorsChoice) ?? books[0];
   const shelves: CategoryId[] = ['literature', 'poetry', 'philosophy', 'history'];
 
   return (
@@ -29,7 +29,7 @@ export default function AudiobooksPage() {
       <section className="light mt-14 py-16 sm:py-24">
         <div className="wrap">
           <p className="mb-8 font-serif text-xl italic text-red">{t.audiobooks.featured}</p>
-          <AudiobookCard work={featured} light />
+          {featured && <AudiobookCard work={featured} light />}
         </div>
       </section>
 

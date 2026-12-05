@@ -78,12 +78,12 @@ export default function WorkPage({ id }: { id: string }) {
                 <dd className="mt-0.5 text-[0.95rem]">{v}</dd>
               </div>
             ))}
-            <div>
+            {work.rating > 0 && <div>
               <dt className="text-[0.75rem] text-cream/45">{t.common.rating}</dt>
               <dd className="mt-0.5 flex items-center gap-1 text-[0.95rem]">
                 <LuStar size={14} className="fill-red-soft text-red-soft" /> {work.rating.toFixed(1)}
               </dd>
-            </div>
+            </div>}
           </dl>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -97,7 +97,7 @@ export default function WorkPage({ id }: { id: string }) {
             <AddToPlaylist work={work} />
           </div>
 
-          {playable ? (
+          {playable ? (work.audioStatus === 'demo' &&
             <p className="mt-5 flex max-w-xl items-start gap-2 text-[0.82rem] text-cream/50">
               <LuInfo size={15} className="mt-0.5 shrink-0" /> {t.common.demoNote}
             </p>
