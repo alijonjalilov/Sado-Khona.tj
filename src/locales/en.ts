@@ -68,7 +68,9 @@ const en: Dict = {
   work: {
     about: 'About this work', chapters: 'Contents', author: 'About the author', similar: 'You may also like', voice: 'Voice',
     resume: 'Resume from', listen: 'Listen', notFound: 'Title not found.', chapterDemo: 'demo',
-    download: 'Download demo sound',
+    download: 'Download',
+    guests: 'Guests', guestsFind: 'Find a guest', guestsNone: 'No guest found.',
+    part: 'Part {n}', parts: 'Parts {n}', and: 'and',
   },
   discover: {
     title: 'Discover', intro: 'Not sure what to play? Start from your time or your mood.',

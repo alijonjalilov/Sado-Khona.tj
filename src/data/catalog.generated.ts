@@ -1429,7 +1429,7 @@ export const generatedWorks: Work[] = [
    "ru": "Рассказы о самом знаменитом сыщике в мире. Запись литературной передачи «Гулбоғи сухан».",
    "en": "Stories of the world’s most famous detective. Recorded for the literary programme “Gulboghi sukhan”."
   },
-  "durationMin": 1439,
+  "durationMin": 1330,
   "sessionMin": 15,
   "chapters": [
    {
@@ -1675,16 +1675,6 @@ export const generatedWorks: Work[] = [
    {
     "id": "artur-konan-doyl-sherlok-kholms-25",
     "title": {
-     "tg": "Қисми 24",
-     "ru": "Часть 24",
-     "en": "Part 24"
-    },
-    "durationSec": 943,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/025.mp3"
-   },
-   {
-    "id": "artur-konan-doyl-sherlok-kholms-26",
-    "title": {
      "tg": "Қисми 25",
      "ru": "Часть 25",
      "en": "Part 25"
@@ -1693,17 +1683,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/026.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-27",
-    "title": {
-     "tg": "Қисми 25",
-     "ru": "Часть 25",
-     "en": "Part 25"
-    },
-    "durationSec": 966,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/027.mp3"
-   },
-   {
-    "id": "artur-konan-doyl-sherlok-kholms-28",
+    "id": "artur-konan-doyl-sherlok-kholms-26",
     "title": {
      "tg": "Қисми 26",
      "ru": "Часть 26",
@@ -1713,17 +1693,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/028.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-29",
-    "title": {
-     "tg": "Қисми 26",
-     "ru": "Часть 26",
-     "en": "Part 26"
-    },
-    "durationSec": 917,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/029.mp3"
-   },
-   {
-    "id": "artur-konan-doyl-sherlok-kholms-30",
+    "id": "artur-konan-doyl-sherlok-kholms-27",
     "title": {
      "tg": "Қисми 27",
      "ru": "Часть 27",
@@ -1733,17 +1703,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/030.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-31",
-    "title": {
-     "tg": "Қисми 27",
-     "ru": "Часть 27",
-     "en": "Part 27"
-    },
-    "durationSec": 856,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/031.mp3"
-   },
-   {
-    "id": "artur-konan-doyl-sherlok-kholms-32",
+    "id": "artur-konan-doyl-sherlok-kholms-28",
     "title": {
      "tg": "Қисми 28",
      "ru": "Часть 28",
@@ -1753,17 +1713,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/032.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-33",
-    "title": {
-     "tg": "Қисми 28",
-     "ru": "Часть 28",
-     "en": "Part 28"
-    },
-    "durationSec": 917,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/033.mp3"
-   },
-   {
-    "id": "artur-konan-doyl-sherlok-kholms-34",
+    "id": "artur-konan-doyl-sherlok-kholms-29",
     "title": {
      "tg": "Қисми 29",
      "ru": "Часть 29",
@@ -1773,17 +1723,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/034.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-35",
-    "title": {
-     "tg": "Қисми 29",
-     "ru": "Часть 29",
-     "en": "Part 29"
-    },
-    "durationSec": 1018,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/035.mp3"
-   },
-   {
-    "id": "artur-konan-doyl-sherlok-kholms-36",
+    "id": "artur-konan-doyl-sherlok-kholms-30",
     "title": {
      "tg": "Қисми 30",
      "ru": "Часть 30",
@@ -1793,17 +1733,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/036.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-37",
-    "title": {
-     "tg": "Қисми 30",
-     "ru": "Часть 30",
-     "en": "Part 30"
-    },
-    "durationSec": 906,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/037.mp3"
-   },
-   {
-    "id": "artur-konan-doyl-sherlok-kholms-38",
+    "id": "artur-konan-doyl-sherlok-kholms-31",
     "title": {
      "tg": "Қисми 31",
      "ru": "Часть 31",
@@ -1813,7 +1743,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/038.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-39",
+    "id": "artur-konan-doyl-sherlok-kholms-32",
     "title": {
      "tg": "Қисми 32",
      "ru": "Часть 32",
@@ -1823,7 +1753,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/039.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-40",
+    "id": "artur-konan-doyl-sherlok-kholms-33",
     "title": {
      "tg": "Қисми 33",
      "ru": "Часть 33",
@@ -1833,7 +1763,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/040.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-41",
+    "id": "artur-konan-doyl-sherlok-kholms-34",
     "title": {
      "tg": "Қисми 34",
      "ru": "Часть 34",
@@ -1843,7 +1773,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/041.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-42",
+    "id": "artur-konan-doyl-sherlok-kholms-35",
     "title": {
      "tg": "Қисми 35",
      "ru": "Часть 35",
@@ -1853,7 +1783,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/042.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-43",
+    "id": "artur-konan-doyl-sherlok-kholms-36",
     "title": {
      "tg": "Қисми 36",
      "ru": "Часть 36",
@@ -1863,7 +1793,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/043.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-44",
+    "id": "artur-konan-doyl-sherlok-kholms-37",
     "title": {
      "tg": "Қисми 37",
      "ru": "Часть 37",
@@ -1873,7 +1803,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/044.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-45",
+    "id": "artur-konan-doyl-sherlok-kholms-38",
     "title": {
      "tg": "Қисми 38",
      "ru": "Часть 38",
@@ -1883,7 +1813,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/045.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-46",
+    "id": "artur-konan-doyl-sherlok-kholms-39",
     "title": {
      "tg": "Қисми 39",
      "ru": "Часть 39",
@@ -1893,7 +1823,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/046.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-47",
+    "id": "artur-konan-doyl-sherlok-kholms-40",
     "title": {
      "tg": "Қисми 40",
      "ru": "Часть 40",
@@ -1903,7 +1833,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/047.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-48",
+    "id": "artur-konan-doyl-sherlok-kholms-41",
     "title": {
      "tg": "Қисми 41",
      "ru": "Часть 41",
@@ -1913,7 +1843,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/048.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-49",
+    "id": "artur-konan-doyl-sherlok-kholms-42",
     "title": {
      "tg": "Қисми 42",
      "ru": "Часть 42",
@@ -1923,7 +1853,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/049.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-50",
+    "id": "artur-konan-doyl-sherlok-kholms-43",
     "title": {
      "tg": "Қисми 43",
      "ru": "Часть 43",
@@ -1933,7 +1863,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/050.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-51",
+    "id": "artur-konan-doyl-sherlok-kholms-44",
     "title": {
      "tg": "Қисми 44",
      "ru": "Часть 44",
@@ -1943,7 +1873,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/051.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-52",
+    "id": "artur-konan-doyl-sherlok-kholms-45",
     "title": {
      "tg": "Қисми 45",
      "ru": "Часть 45",
@@ -1953,7 +1883,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/052.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-53",
+    "id": "artur-konan-doyl-sherlok-kholms-46",
     "title": {
      "tg": "Қисми 46",
      "ru": "Часть 46",
@@ -1963,7 +1893,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/053.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-54",
+    "id": "artur-konan-doyl-sherlok-kholms-47",
     "title": {
      "tg": "Қисми 47",
      "ru": "Часть 47",
@@ -1973,7 +1903,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/054.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-55",
+    "id": "artur-konan-doyl-sherlok-kholms-48",
     "title": {
      "tg": "Қисми 48",
      "ru": "Часть 48",
@@ -1983,7 +1913,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/055.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-56",
+    "id": "artur-konan-doyl-sherlok-kholms-49",
     "title": {
      "tg": "Қисми 49",
      "ru": "Часть 49",
@@ -1993,7 +1923,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/056.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-57",
+    "id": "artur-konan-doyl-sherlok-kholms-50",
     "title": {
      "tg": "Қисми 50",
      "ru": "Часть 50",
@@ -2003,7 +1933,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/057.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-58",
+    "id": "artur-konan-doyl-sherlok-kholms-51",
     "title": {
      "tg": "Қисми 51",
      "ru": "Часть 51",
@@ -2013,7 +1943,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/058.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-59",
+    "id": "artur-konan-doyl-sherlok-kholms-52",
     "title": {
      "tg": "Қисми 52",
      "ru": "Часть 52",
@@ -2023,7 +1953,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/059.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-60",
+    "id": "artur-konan-doyl-sherlok-kholms-53",
     "title": {
      "tg": "Қисми 53",
      "ru": "Часть 53",
@@ -2033,7 +1963,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/060.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-61",
+    "id": "artur-konan-doyl-sherlok-kholms-54",
     "title": {
      "tg": "Қисми 54",
      "ru": "Часть 54",
@@ -2043,7 +1973,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/061.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-62",
+    "id": "artur-konan-doyl-sherlok-kholms-55",
     "title": {
      "tg": "Қисми 55",
      "ru": "Часть 55",
@@ -2053,7 +1983,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/062.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-63",
+    "id": "artur-konan-doyl-sherlok-kholms-56",
     "title": {
      "tg": "Қисми 56",
      "ru": "Часть 56",
@@ -2063,7 +1993,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/063.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-64",
+    "id": "artur-konan-doyl-sherlok-kholms-57",
     "title": {
      "tg": "Қисми 57",
      "ru": "Часть 57",
@@ -2073,7 +2003,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/064.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-65",
+    "id": "artur-konan-doyl-sherlok-kholms-58",
     "title": {
      "tg": "Қисми 58",
      "ru": "Часть 58",
@@ -2083,7 +2013,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/065.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-66",
+    "id": "artur-konan-doyl-sherlok-kholms-59",
     "title": {
      "tg": "Қисми 59",
      "ru": "Часть 59",
@@ -2093,7 +2023,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/066.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-67",
+    "id": "artur-konan-doyl-sherlok-kholms-60",
     "title": {
      "tg": "Қисми 60",
      "ru": "Часть 60",
@@ -2103,7 +2033,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/067.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-68",
+    "id": "artur-konan-doyl-sherlok-kholms-61",
     "title": {
      "tg": "Қисми 61",
      "ru": "Часть 61",
@@ -2113,7 +2043,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/068.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-69",
+    "id": "artur-konan-doyl-sherlok-kholms-62",
     "title": {
      "tg": "Қисми 62",
      "ru": "Часть 62",
@@ -2123,7 +2053,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/069.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-70",
+    "id": "artur-konan-doyl-sherlok-kholms-63",
     "title": {
      "tg": "Қисми 63",
      "ru": "Часть 63",
@@ -2133,7 +2063,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/070.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-71",
+    "id": "artur-konan-doyl-sherlok-kholms-64",
     "title": {
      "tg": "Қисми 64",
      "ru": "Часть 64",
@@ -2143,7 +2073,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/071.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-72",
+    "id": "artur-konan-doyl-sherlok-kholms-65",
     "title": {
      "tg": "Қисми 65",
      "ru": "Часть 65",
@@ -2153,7 +2083,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/072.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-73",
+    "id": "artur-konan-doyl-sherlok-kholms-66",
     "title": {
      "tg": "Қисми 66",
      "ru": "Часть 66",
@@ -2163,7 +2093,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/073.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-74",
+    "id": "artur-konan-doyl-sherlok-kholms-67",
     "title": {
      "tg": "Қисми 67",
      "ru": "Часть 67",
@@ -2173,7 +2103,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/074.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-75",
+    "id": "artur-konan-doyl-sherlok-kholms-68",
     "title": {
      "tg": "Қисми 68",
      "ru": "Часть 68",
@@ -2183,7 +2113,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/075.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-76",
+    "id": "artur-konan-doyl-sherlok-kholms-69",
     "title": {
      "tg": "Қисми 69",
      "ru": "Часть 69",
@@ -2193,7 +2123,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/076.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-77",
+    "id": "artur-konan-doyl-sherlok-kholms-70",
     "title": {
      "tg": "Қисми 70",
      "ru": "Часть 70",
@@ -2203,7 +2133,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/077.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-78",
+    "id": "artur-konan-doyl-sherlok-kholms-71",
     "title": {
      "tg": "Қисми 71",
      "ru": "Часть 71",
@@ -2213,7 +2143,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/078.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-79",
+    "id": "artur-konan-doyl-sherlok-kholms-72",
     "title": {
      "tg": "Қисми 72",
      "ru": "Часть 72",
@@ -2223,7 +2153,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/079.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-80",
+    "id": "artur-konan-doyl-sherlok-kholms-73",
     "title": {
      "tg": "Қисми 73",
      "ru": "Часть 73",
@@ -2233,7 +2163,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/080.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-81",
+    "id": "artur-konan-doyl-sherlok-kholms-74",
     "title": {
      "tg": "Қисми 74",
      "ru": "Часть 74",
@@ -2243,7 +2173,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/081.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-82",
+    "id": "artur-konan-doyl-sherlok-kholms-75",
     "title": {
      "tg": "Қисми 75",
      "ru": "Часть 75",
@@ -2253,7 +2183,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/082.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-83",
+    "id": "artur-konan-doyl-sherlok-kholms-76",
     "title": {
      "tg": "Қисми 76",
      "ru": "Часть 76",
@@ -2263,7 +2193,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/083.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-84",
+    "id": "artur-konan-doyl-sherlok-kholms-77",
     "title": {
      "tg": "Қисми 77",
      "ru": "Часть 77",
@@ -2273,7 +2203,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/084.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-85",
+    "id": "artur-konan-doyl-sherlok-kholms-78",
     "title": {
      "tg": "Қисми 78",
      "ru": "Часть 78",
@@ -2283,7 +2213,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/085.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-86",
+    "id": "artur-konan-doyl-sherlok-kholms-79",
     "title": {
      "tg": "Қисми 79",
      "ru": "Часть 79",
@@ -2293,7 +2223,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/086.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-87",
+    "id": "artur-konan-doyl-sherlok-kholms-80",
     "title": {
      "tg": "Қисми 80",
      "ru": "Часть 80",
@@ -2303,7 +2233,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/087.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-88",
+    "id": "artur-konan-doyl-sherlok-kholms-81",
     "title": {
      "tg": "Қисми 81",
      "ru": "Часть 81",
@@ -2313,7 +2243,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/088.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-89",
+    "id": "artur-konan-doyl-sherlok-kholms-82",
     "title": {
      "tg": "Қисми 82",
      "ru": "Часть 82",
@@ -2323,7 +2253,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/089.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-90",
+    "id": "artur-konan-doyl-sherlok-kholms-83",
     "title": {
      "tg": "Қисми 83",
      "ru": "Часть 83",
@@ -2333,7 +2263,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/090.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-91",
+    "id": "artur-konan-doyl-sherlok-kholms-84",
     "title": {
      "tg": "Қисми 84",
      "ru": "Часть 84",
@@ -2343,7 +2273,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/091.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-92",
+    "id": "artur-konan-doyl-sherlok-kholms-85",
     "title": {
      "tg": "Қисми 85",
      "ru": "Часть 85",
@@ -2353,7 +2283,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/092.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-93",
+    "id": "artur-konan-doyl-sherlok-kholms-86",
     "title": {
      "tg": "Қисми 86",
      "ru": "Часть 86",
@@ -2363,7 +2293,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/093.mp3"
    },
    {
-    "id": "artur-konan-doyl-sherlok-kholms-94",
+    "id": "artur-konan-doyl-sherlok-kholms-87",
     "title": {
      "tg": "Қисми 87",
      "ru": "Часть 87",
@@ -2414,7 +2344,7 @@ export const generatedWorks: Work[] = [
    "ru": "О знаменитом афганском певце и влиянии западной музыки. Запись литературной передачи «Гулбоғи сухан».",
    "en": "On the famous Afghan singer and the influence of Western music. Recorded for the literary programme “Gulboghi sukhan”."
   },
-  "durationMin": 270,
+  "durationMin": 233,
   "sessionMin": 18,
   "chapters": [
    {
@@ -2470,16 +2400,6 @@ export const generatedWorks: Work[] = [
    {
     "id": "sultoni-hamad-ahmad-zohir-va-musiqii-gharb-6",
     "title": {
-     "tg": "Қисми 5",
-     "ru": "Часть 5",
-     "en": "Part 5"
-    },
-    "durationSec": 1116,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sultoni-hamad-ahmad-zohir-va-musiqii-gharb/006.mp3"
-   },
-   {
-    "id": "sultoni-hamad-ahmad-zohir-va-musiqii-gharb-7",
-    "title": {
      "tg": "Қисми 6",
      "ru": "Часть 6",
      "en": "Part 6"
@@ -2488,17 +2408,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sultoni-hamad-ahmad-zohir-va-musiqii-gharb/007.mp3"
    },
    {
-    "id": "sultoni-hamad-ahmad-zohir-va-musiqii-gharb-8",
-    "title": {
-     "tg": "Қисми 6",
-     "ru": "Часть 6",
-     "en": "Part 6"
-    },
-    "durationSec": 1136,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sultoni-hamad-ahmad-zohir-va-musiqii-gharb/008.mp3"
-   },
-   {
-    "id": "sultoni-hamad-ahmad-zohir-va-musiqii-gharb-9",
+    "id": "sultoni-hamad-ahmad-zohir-va-musiqii-gharb-7",
     "title": {
      "tg": "Қисми 7",
      "ru": "Часть 7",
@@ -2508,7 +2418,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sultoni-hamad-ahmad-zohir-va-musiqii-gharb/009.mp3"
    },
    {
-    "id": "sultoni-hamad-ahmad-zohir-va-musiqii-gharb-10",
+    "id": "sultoni-hamad-ahmad-zohir-va-musiqii-gharb-8",
     "title": {
      "tg": "Қисми 8",
      "ru": "Часть 8",
@@ -2518,7 +2428,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sultoni-hamad-ahmad-zohir-va-musiqii-gharb/010.mp3"
    },
    {
-    "id": "sultoni-hamad-ahmad-zohir-va-musiqii-gharb-11",
+    "id": "sultoni-hamad-ahmad-zohir-va-musiqii-gharb-9",
     "title": {
      "tg": "Қисми 9",
      "ru": "Часть 9",
@@ -2528,7 +2438,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sultoni-hamad-ahmad-zohir-va-musiqii-gharb/011.mp3"
    },
    {
-    "id": "sultoni-hamad-ahmad-zohir-va-musiqii-gharb-12",
+    "id": "sultoni-hamad-ahmad-zohir-va-musiqii-gharb-10",
     "title": {
      "tg": "Қисми 10",
      "ru": "Часть 10",
@@ -2538,7 +2448,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sultoni-hamad-ahmad-zohir-va-musiqii-gharb/012.mp3"
    },
    {
-    "id": "sultoni-hamad-ahmad-zohir-va-musiqii-gharb-13",
+    "id": "sultoni-hamad-ahmad-zohir-va-musiqii-gharb-11",
     "title": {
      "tg": "Қисми 11",
      "ru": "Часть 11",
@@ -2548,7 +2458,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sultoni-hamad-ahmad-zohir-va-musiqii-gharb/013.mp3"
    },
    {
-    "id": "sultoni-hamad-ahmad-zohir-va-musiqii-gharb-14",
+    "id": "sultoni-hamad-ahmad-zohir-va-musiqii-gharb-12",
     "title": {
      "tg": "Қисми 12",
      "ru": "Часть 12",
@@ -2558,7 +2468,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sultoni-hamad-ahmad-zohir-va-musiqii-gharb/014.mp3"
    },
    {
-    "id": "sultoni-hamad-ahmad-zohir-va-musiqii-gharb-15",
+    "id": "sultoni-hamad-ahmad-zohir-va-musiqii-gharb-13",
     "title": {
      "tg": "Қисми 13",
      "ru": "Часть 13",
@@ -10517,1448 +10427,2550 @@ export const generatedWorks: Work[] = [
    "ru": "Беседы с журналистами и гостями программы.",
    "en": "Conversations with journalists and guests."
   },
-  "durationMin": 7611,
+  "durationMin": 7423,
   "sessionMin": 53,
   "chapters": [
    {
     "id": "press-klub-1",
     "title": {
-     "tg": "\"Пресс Клуб\" бо ҳузури Сайёфи Мизроб (қисми 1 ва 2 )",
-     "ru": "\"Пресс Клуб\" бо ҳузури Сайёфи Мизроб (қисми 1 ва 2 )",
-     "en": "\"Пресс Клуб\" бо ҳузури Сайёфи Мизроб (қисми 1 ва 2 )"
+     "tg": "Сайёфи Мизроб",
+     "ru": "Сайёфи Мизроб",
+     "en": "Сайёфи Мизроб"
     },
     "durationSec": 2348,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2017-10-20-0001.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2017-10-20-0001.mp3",
+    "date": "2017-10-20",
+    "guest": {
+     "name": "Сайёфи Мизроб",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-2",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Абдуқодири Абдуқаҳор (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Абдуқодири Абдуқаҳор (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Абдуқодири Абдуқаҳор (қисми 1 ва 2)"
+     "tg": "Абдуқодири Абдуқаҳор",
+     "ru": "Абдуқодири Абдуқаҳор",
+     "en": "Абдуқодири Абдуқаҳор"
     },
     "durationSec": 2164,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2017-11-03-0002.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2017-11-03-0002.mp3",
+    "date": "2017-11-03",
+    "guest": {
+     "name": "Абдуқодири Абдуқаҳор",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-3",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Ҳуриннисо Ализода (қисми 1 ва 2) НАШРИ № 3",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Ҳуриннисо Ализода (қисми 1 ва 2) НАШРИ № 3",
-     "en": "\"Пресс Клуб\"- бо ҳузури Ҳуриннисо Ализода (қисми 1 ва 2) НАШРИ № 3"
+     "tg": "Ҳуриннисо Ализода",
+     "ru": "Ҳуриннисо Ализода",
+     "en": "Ҳуриннисо Ализода"
     },
     "durationSec": 2178,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2017-11-10-0003.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2017-11-10-0003.mp3",
+    "date": "2017-11-10",
+    "guest": {
+     "name": "Ҳуриннисо Ализода",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-4",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Ворис (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Ворис (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Ворис (қисми 1 ва 2)"
+     "tg": "Ворис",
+     "ru": "Ворис",
+     "en": "Ворис"
     },
     "durationSec": 2753,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2017-11-17-0004.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2017-11-17-0004.mp3",
+    "date": "2017-11-17",
+    "guest": {
+     "name": "Ворис",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-5",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Шоҳона Сулаймон (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Шоҳона Сулаймон (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Шоҳона Сулаймон (қисми 1 ва 2)"
+     "tg": "Шоҳона Сулаймон",
+     "ru": "Шоҳона Сулаймон",
+     "en": "Шоҳона Сулаймон"
     },
     "durationSec": 2452,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2017-11-25-0005.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2017-11-25-0005.mp3",
+    "date": "2017-11-25",
+    "guest": {
+     "name": "Шоҳона Сулаймон",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-6",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Дориюш Раҷабиён (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Дориюш Раҷабиён (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Дориюш Раҷабиён (қисми 1 ва 2)"
+     "tg": "Дориюш Раҷабиён",
+     "ru": "Дориюш Раҷабиён",
+     "en": "Дориюш Раҷабиён"
     },
     "durationSec": 2184,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2017-12-08-0006.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2017-12-08-0006.mp3",
+    "date": "2017-12-08",
+    "guest": {
+     "name": "Дориюш Раҷабиён",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-7",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Шаҳло Акобирова (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Шаҳло Акобирова (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Шаҳло Акобирова (қисми 1 ва 2)"
+     "tg": "Шаҳло Акобирова",
+     "ru": "Шаҳло Акобирова",
+     "en": "Шаҳло Акобирова"
     },
     "durationSec": 2881,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2017-12-23-0007.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2017-12-23-0007.mp3",
+    "date": "2017-12-23",
+    "guest": {
+     "name": "Шаҳло Акобирова",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-8",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Нурали Давлатов (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Нурали Давлатов (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Нурали Давлатов (қисми 1 ва 2)"
+     "tg": "Нурали Давлатов",
+     "ru": "Нурали Давлатов",
+     "en": "Нурали Давлатов"
     },
     "durationSec": 2246,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-01-06-0008.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-01-06-0008.mp3",
+    "date": "2018-01-06",
+    "guest": {
+     "name": "Нурали Давлатов",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-9",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Cафаргул Олимӣ (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Cафаргул Олимӣ (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Cафаргул Олимӣ (қисми 1 ва 2)"
+     "tg": "Сафаргул Олимӣ",
+     "ru": "Сафаргул Олимӣ",
+     "en": "Сафаргул Олимӣ"
     },
     "durationSec": 3277,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-01-13-0009.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-01-13-0009.mp3",
+    "date": "2018-01-13",
+    "guest": {
+     "name": "Сафаргул Олимӣ",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-10",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Адибаи Хуҷандӣ (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Адибаи Хуҷандӣ (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Адибаи Хуҷандӣ (қисми 1 ва 2)"
+     "tg": "Адибаи Хуҷандӣ",
+     "ru": "Адибаи Хуҷандӣ",
+     "en": "Адибаи Хуҷандӣ"
     },
     "durationSec": 3474,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-01-20-0010.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-01-20-0010.mp3",
+    "date": "2018-01-20",
+    "guest": {
+     "name": "Адибаи Хуҷандӣ",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-11",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Шариф Ҳамдампур (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Шариф Ҳамдампур (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Шариф Ҳамдампур (қисми 1 ва 2)"
+     "tg": "Шариф Ҳамдампур",
+     "ru": "Шариф Ҳамдампур",
+     "en": "Шариф Ҳамдампур"
     },
     "durationSec": 3100,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-01-20-0011.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-01-20-0011.mp3",
+    "date": "2018-01-20",
+    "guest": {
+     "name": "Шариф Ҳамдампур",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-12",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Зинатуллои Исмоил (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Зинатуллои Исмоил (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Зинатуллои Исмоил (қисми 1 ва 2)"
+     "tg": "Зинатуллои Исмоил",
+     "ru": "Зинатуллои Исмоил",
+     "en": "Зинатуллои Исмоил"
     },
     "durationSec": 3985,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-02-03-0012.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-02-03-0012.mp3",
+    "date": "2018-02-03",
+    "guest": {
+     "name": "Зинатуллои Исмоил",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-13",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Гули Зард (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Гули Зард (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Гули Зард (қисми 1 ва 2)"
+     "tg": "Гули Зард",
+     "ru": "Гули Зард",
+     "en": "Гули Зард"
     },
     "durationSec": 2992,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-02-09-0013.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-02-09-0013.mp3",
+    "date": "2018-02-09",
+    "guest": {
+     "name": "Гули Зард",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-14",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Шоираи Раҳимҷон (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Шоираи Раҳимҷон (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Шоираи Раҳимҷон (қисми 1 ва 2)"
+     "tg": "Шоираи Раҳимҷон",
+     "ru": "Шоираи Раҳимҷон",
+     "en": "Шоираи Раҳимҷон"
     },
     "durationSec": 3543,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-02-17-0014.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-02-17-0014.mp3",
+    "date": "2018-02-17",
+    "guest": {
+     "name": "Шоираи Раҳимҷон",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-15",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Хуршед Атовулло (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Хуршед Атовулло (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Хуршед Атовулло (қисми 1 ва 2)"
+     "tg": "Хуршед Атовулло",
+     "ru": "Хуршед Атовулло",
+     "en": "Хуршед Атовулло"
     },
     "durationSec": 3261,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-02-24-0015.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-02-24-0015.mp3",
+    "date": "2018-02-24",
+    "guest": {
+     "name": "Хуршед Атовулло",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-16",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Ҷумҳур Ҷаъфаров (қисми 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Ҷумҳур Ҷаъфаров (қисми 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Ҷумҳур Ҷаъфаров (қисми 2)"
+     "tg": "Ҷумҳур Ҷаъфаров",
+     "ru": "Ҷумҳур Ҷаъфаров",
+     "en": "Ҷумҳур Ҷаъфаров"
     },
     "durationSec": 893,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-03-10-0016.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-03-10-0016.mp3",
+    "date": "2018-03-10",
+    "guest": {
+     "name": "Ҷумҳур Ҷаъфаров",
+     "parts": [
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-17",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Орзу Исоев (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Орзу Исоев (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Орзу Исоев (қисми 1 ва 2)"
+     "tg": "Орзу Исоев",
+     "ru": "Орзу Исоев",
+     "en": "Орзу Исоев"
     },
     "durationSec": 2441,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-03-17-0017.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-03-17-0017.mp3",
+    "date": "2018-03-17",
+    "guest": {
+     "name": "Орзу Исоев",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-18",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Сурайёи Шуҷоат (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Сурайёи Шуҷоат (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Сурайёи Шуҷоат (қисми 1 ва 2)"
+     "tg": "Сурайёи Шуҷоат",
+     "ru": "Сурайёи Шуҷоат",
+     "en": "Сурайёи Шуҷоат"
     },
     "durationSec": 3124,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-03-24-0018.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-03-24-0018.mp3",
+    "date": "2018-03-24",
+    "guest": {
+     "name": "Сурайёи Шуҷоат",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-19",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Сайрам Бақозода (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Сайрам Бақозода (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Сайрам Бақозода (қисми 1 ва 2)"
+     "tg": "Сайрам Бақозода",
+     "ru": "Сайрам Бақозода",
+     "en": "Сайрам Бақозода"
     },
     "durationSec": 3163,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-03-31-0019.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-03-31-0019.mp3",
+    "date": "2018-03-31",
+    "guest": {
+     "name": "Сайрам Бақозода",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-20",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Шаҳобиддини Ҳақназар (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Шаҳобиддини Ҳақназар (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Шаҳобиддини Ҳақназар (қисми 1 ва 2)"
+     "tg": "Шаҳобиддини Ҳақназар",
+     "ru": "Шаҳобиддини Ҳақназар",
+     "en": "Шаҳобиддини Ҳақназар"
     },
     "durationSec": 3823,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-04-14-0020.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-04-14-0020.mp3",
+    "date": "2018-04-14",
+    "guest": {
+     "name": "Шаҳобиддини Ҳақназар",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-21",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Қироншоҳ Шарифзода (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Қироншоҳ Шарифзода (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Қироншоҳ Шарифзода (қисми 1 ва 2)"
+     "tg": "Қироншоҳ Шарифзода",
+     "ru": "Қироншоҳ Шарифзода",
+     "en": "Қироншоҳ Шарифзода"
     },
     "durationSec": 2990,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-04-21-0021.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-04-21-0021.mp3",
+    "date": "2018-04-21",
+    "guest": {
+     "name": "Қироншоҳ Шарифзода",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-22",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Раҷаби Мирзо (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Раҷаби Мирзо (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Раҷаби Мирзо (қисми 1 ва 2)"
+     "tg": "Раҷаби Мирзо",
+     "ru": "Раҷаби Мирзо",
+     "en": "Раҷаби Мирзо"
     },
     "durationSec": 3326,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-05-12-0022.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-05-12-0022.mp3",
+    "date": "2018-05-12",
+    "guest": {
+     "name": "Раҷаби Мирзо",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-23",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Ҷумъа Мирзо (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Ҷумъа Мирзо (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Ҷумъа Мирзо (қисми 1 ва 2)"
+     "tg": "Ҷумъа Мирзо",
+     "ru": "Ҷумъа Мирзо",
+     "en": "Ҷумъа Мирзо"
     },
     "durationSec": 3850,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-05-19-0023.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-05-19-0023.mp3",
+    "date": "2018-05-19",
+    "guest": {
+     "name": "Ҷумъа Мирзо",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-24",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Абдулазиз Восиев (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Абдулазиз Восиев (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Абдулазиз Восиев (қисми 1 ва 2)"
+     "tg": "Абдулазиз Восиев",
+     "ru": "Абдулазиз Восиев",
+     "en": "Абдулазиз Восиев"
     },
     "durationSec": 3102,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-05-25-0024.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-05-25-0024.mp3",
+    "date": "2018-05-25",
+    "guest": {
+     "name": "Абдулазиз Восиев",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-25",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Cайфулло Салим (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Cайфулло Салим (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Cайфулло Салим (қисми 1 ва 2)"
+     "tg": "Сайфулло Салим",
+     "ru": "Сайфулло Салим",
+     "en": "Сайфулло Салим"
     },
     "durationSec": 3494,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-06-09-0025.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-06-09-0025.mp3",
+    "date": "2018-06-09",
+    "guest": {
+     "name": "Сайфулло Салим",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-26",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Латофат Кенҷаева (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Латофат Кенҷаева (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Латофат Кенҷаева (қисми 1 ва 2)"
+     "tg": "Латофат Кенҷаева",
+     "ru": "Латофат Кенҷаева",
+     "en": "Латофат Кенҷаева"
     },
     "durationSec": 3815,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-06-16-0026.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-06-16-0026.mp3",
+    "date": "2018-06-16",
+    "guest": {
+     "name": "Латофат Кенҷаева",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-27",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Ҳаёт Неъмати Самарқандӣ (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Ҳаёт Неъмати Самарқандӣ (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Ҳаёт Неъмати Самарқандӣ (қисми 1 ва 2)"
+     "tg": "Ҳаёт Неъмати Самарқандӣ",
+     "ru": "Ҳаёт Неъмати Самарқандӣ",
+     "en": "Ҳаёт Неъмати Самарқандӣ"
     },
     "durationSec": 2637,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-06-23-0027.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-06-23-0027.mp3",
+    "date": "2018-06-23",
+    "guest": {
+     "name": "Ҳаёт Неъмати Самарқандӣ",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-28",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Ҳаёт Неъмати Самарқандӣ (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Ҳаёт Неъмати Самарқандӣ (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Ҳаёт Неъмати Самарқандӣ (қисми 1 ва 2)"
+     "tg": "Иршод Сулаймонӣ",
+     "ru": "Иршод Сулаймонӣ",
+     "en": "Иршод Сулаймонӣ"
     },
-    "durationSec": 2637,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-06-23-0028.mp3"
+    "durationSec": 2556,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-06-29-0029.mp3",
+    "date": "2018-06-29",
+    "guest": {
+     "name": "Иршод Сулаймонӣ",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-29",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Иршод Сулаймонӣ (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Иршод Сулаймонӣ (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Иршод Сулаймонӣ (қисми 1 ва 2)"
+     "tg": "Суҳроб Зиё",
+     "ru": "Суҳроб Зиё",
+     "en": "Суҳроб Зиё"
     },
-    "durationSec": 2556,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-06-29-0029.mp3"
+    "durationSec": 2373,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-07-27-0030.mp3",
+    "date": "2018-07-27",
+    "guest": {
+     "name": "Суҳроб Зиё",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-30",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Суҳроб Зиё (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Суҳроб Зиё (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Суҳроб Зиё (қисми 1 ва 2)"
+     "tg": "Лутфуллои Азиз",
+     "ru": "Лутфуллои Азиз",
+     "en": "Лутфуллои Азиз"
     },
-    "durationSec": 2373,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-07-27-0030.mp3"
+    "durationSec": 3142,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-08-04-0031.mp3",
+    "date": "2018-08-04",
+    "guest": {
+     "name": "Лутфуллои Азиз",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-31",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Лутфуллои Азиз (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Лутфуллои Азиз (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Лутфуллои Азиз (қисми 1 ва 2)"
+     "tg": "Адолати Мирзо",
+     "ru": "Адолати Мирзо",
+     "en": "Адолати Мирзо"
     },
-    "durationSec": 3142,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-08-04-0031.mp3"
+    "durationSec": 2808,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-08-10-0032.mp3",
+    "date": "2018-08-10",
+    "guest": {
+     "name": "Адолати Мирзо",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-32",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Адолати Мирзо (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Адолати Мирзо (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Адолати Мирзо (қисми 1 ва 2)"
+     "tg": "Саидҷаъфар Ашуров",
+     "ru": "Саидҷаъфар Ашуров",
+     "en": "Саидҷаъфар Ашуров"
     },
-    "durationSec": 2808,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-08-10-0032.mp3"
+    "durationSec": 2817,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-08-18-0033.mp3",
+    "date": "2018-08-18",
+    "guest": {
+     "name": "Саидҷаъфар Ашуров",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-33",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Саидҷаъфар Ашуров (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Саидҷаъфар Ашуров (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Саидҷаъфар Ашуров (қисми 1 ва 2)"
+     "tg": "Бахтиёр Ҳамдамов",
+     "ru": "Бахтиёр Ҳамдамов",
+     "en": "Бахтиёр Ҳамдамов"
     },
-    "durationSec": 2817,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-08-18-0033.mp3"
+    "durationSec": 3674,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-09-01-0034.mp3",
+    "date": "2018-09-01",
+    "guest": {
+     "name": "Бахтиёр Ҳамдамов",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-34",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Бахтиёр Ҳамдамов (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Бахтиёр Ҳамдамов (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Бахтиёр Ҳамдамов (қисми 1 ва 2)"
+     "tg": "Наргис Қосимова",
+     "ru": "Наргис Қосимова",
+     "en": "Наргис Қосимова"
     },
-    "durationSec": 3674,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-09-01-0034.mp3"
+    "durationSec": 3086,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-09-08-0035.mp3",
+    "date": "2018-09-08",
+    "guest": {
+     "name": "Наргис Қосимова",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-35",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Наргис Қосимова (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Наргис Қосимова (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Наргис Қосимова (қисми 1 ва 2)"
+     "tg": "Ашрафи Афзал",
+     "ru": "Ашрафи Афзал",
+     "en": "Ашрафи Афзал"
     },
-    "durationSec": 3086,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-09-08-0035.mp3"
+    "durationSec": 2428,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-09-14-0036.mp3",
+    "date": "2018-09-14",
+    "guest": {
+     "name": "Ашрафи Афзал",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-36",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Ашрафи Афзал (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Ашрафи Афзал (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Ашрафи Афзал (қисми 1 ва 2)"
+     "tg": "Мазҳаби Ҷумъа",
+     "ru": "Мазҳаби Ҷумъа",
+     "en": "Мазҳаби Ҷумъа"
     },
-    "durationSec": 2428,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-09-14-0036.mp3"
+    "durationSec": 3112,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-09-22-0037.mp3",
+    "date": "2018-09-22",
+    "guest": {
+     "name": "Мазҳаби Ҷумъа",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-37",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Мазҳаби Ҷумъа (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Мазҳаби Ҷумъа (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Мазҳаби Ҷумъа (қисми 1 ва 2)"
+     "tg": "Хуршеди Ҳамдам",
+     "ru": "Хуршеди Ҳамдам",
+     "en": "Хуршеди Ҳамдам"
     },
-    "durationSec": 3112,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-09-22-0037.mp3"
+    "durationSec": 2795,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-10-20-0038.mp3",
+    "date": "2018-10-20",
+    "guest": {
+     "name": "Хуршеди Ҳамдам",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-38",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Хуршеди Ҳамдам (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Хуршеди Ҳамдам (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Хуршеди Ҳамдам (қисми 1 ва 2)"
+     "tg": "Ҷовид Муқим",
+     "ru": "Ҷовид Муқим",
+     "en": "Ҷовид Муқим"
     },
-    "durationSec": 2795,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-10-20-0038.mp3"
+    "durationSec": 2779,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-10-27-0039.mp3",
+    "date": "2018-10-27",
+    "guest": {
+     "name": "Ҷовид Муқим",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-39",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Ҷовид Муқим (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Ҷовид Муқим (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Ҷовид Муқим (қисми 1 ва 2)"
+     "tg": "Робияи Холмирзо",
+     "ru": "Робияи Холмирзо",
+     "en": "Робияи Холмирзо"
     },
-    "durationSec": 2779,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-10-27-0039.mp3"
+    "durationSec": 3199,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-11-03-0040.mp3",
+    "date": "2018-11-03",
+    "guest": {
+     "name": "Робияи Холмирзо",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-40",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Робияи Холмирзо (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Робияи Холмирзо (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Робияи Холмирзо (қисми 1 ва 2)"
+     "tg": "Маҳмадалии Мақсадулло",
+     "ru": "Маҳмадалии Мақсадулло",
+     "en": "Маҳмадалии Мақсадулло"
     },
-    "durationSec": 3199,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-11-03-0040.mp3"
+    "durationSec": 1709,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-11-17-0041.mp3",
+    "date": "2018-11-17",
+    "guest": {
+     "name": "Маҳмадалии Мақсадулло",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-41",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Маҳмадалии Мақсадулло (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Маҳмадалии Мақсадулло (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Маҳмадалии Мақсадулло (қисми 1 ва 2)"
+     "tg": "Зеваршоҳи Муҳаммад",
+     "ru": "Зеваршоҳи Муҳаммад",
+     "en": "Зеваршоҳи Муҳаммад"
     },
-    "durationSec": 1709,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-11-17-0041.mp3"
+    "durationSec": 2561,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-11-24-0042.mp3",
+    "date": "2018-11-24",
+    "guest": {
+     "name": "Зеваршоҳи Муҳаммад",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-42",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Зеваршоҳи Муҳаммад (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Зеваршоҳи Муҳаммад (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Зеваршоҳи Муҳаммад (қисми 1 ва 2)"
+     "tg": "Маҳин Даврон",
+     "ru": "Маҳин Даврон",
+     "en": "Маҳин Даврон"
     },
-    "durationSec": 2561,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-11-24-0042.mp3"
+    "durationSec": 2422,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-12-01-0043.mp3",
+    "date": "2018-12-01",
+    "guest": {
+     "name": "Маҳин Даврон",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-43",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Маҳин Даврон (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Маҳин Даврон (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Маҳин Даврон (қисми 1 ва 2)"
+     "tg": "Носирҷон Маъмурзода",
+     "ru": "Носирҷон Маъмурзода",
+     "en": "Носирҷон Маъмурзода"
     },
-    "durationSec": 2422,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-12-01-0043.mp3"
+    "durationSec": 3754,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-12-08-0044.mp3",
+    "date": "2018-12-08",
+    "guest": {
+     "name": "Носирҷон Маъмурзода",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-44",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Носирҷон Маъмурзода (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Носирҷон Маъмурзода (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Носирҷон Маъмурзода (қисми 1 ва 2)"
+     "tg": "Умед Шарифзода",
+     "ru": "Умед Шарифзода",
+     "en": "Умед Шарифзода"
     },
-    "durationSec": 3754,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-12-08-0044.mp3"
+    "durationSec": 2798,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-12-22-0045.mp3",
+    "date": "2018-12-22",
+    "guest": {
+     "name": "Умед Шарифзода",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-45",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Умед Шарифзода (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Умед Шарифзода (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Умед Шарифзода (қисми 1 ва 2)"
+     "tg": "Афшин Муқим",
+     "ru": "Афшин Муқим",
+     "en": "Афшин Муқим"
     },
-    "durationSec": 2798,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-12-22-0045.mp3"
+    "durationSec": 2855,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-12-28-0046.mp3",
+    "date": "2018-12-28",
+    "guest": {
+     "name": "Афшин Муқим",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-46",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Афшин Муқим (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Афшин Муқим (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Афшин Муқим (қисми 1 ва 2)"
+     "tg": "Гулчеҳра Сатторзода",
+     "ru": "Гулчеҳра Сатторзода",
+     "en": "Гулчеҳра Сатторзода"
     },
-    "durationSec": 2855,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-12-28-0046.mp3"
+    "durationSec": 2270,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-01-11-0047.mp3",
+    "date": "2019-01-11",
+    "guest": {
+     "name": "Гулчеҳра Сатторзода",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-47",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Гулчеҳра Сатторзода (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Гулчеҳра Сатторзода (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Гулчеҳра Сатторзода (қисми 1 ва 2)"
+     "tg": "Далер Мерганов",
+     "ru": "Далер Мерганов",
+     "en": "Далер Мерганов"
     },
-    "durationSec": 2270,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-01-11-0047.mp3"
+    "durationSec": 3859,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-01-26-0048.mp3",
+    "date": "2019-01-26",
+    "guest": {
+     "name": "Далер Мерганов",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-48",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Далер Мерганов (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Далер Мерганов (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Далер Мерганов (қисми 1 ва 2)"
+     "tg": "Садбарг Боқиева",
+     "ru": "Садбарг Боқиева",
+     "en": "Садбарг Боқиева"
     },
-    "durationSec": 3859,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-01-26-0048.mp3"
+    "durationSec": 3043,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-02-02-0049.mp3",
+    "date": "2019-02-02",
+    "guest": {
+     "name": "Садбарг Боқиева",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-49",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Садбарг Боқиева (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Садбарг Боқиева (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Садбарг Боқиева (қисми 1 ва 2)"
+     "tg": "Беҳруз Шукруллоев",
+     "ru": "Беҳруз Шукруллоев",
+     "en": "Беҳруз Шукруллоев"
     },
-    "durationSec": 3043,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-02-02-0049.mp3"
+    "durationSec": 3486,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-02-15-0050.mp3",
+    "date": "2019-02-15",
+    "guest": {
+     "name": "Беҳруз Шукруллоев",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-50",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Беҳруз Шукруллоев (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Беҳруз Шукруллоев (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Беҳруз Шукруллоев (қисми 1 ва 2)"
+     "tg": "Аҳмадшоҳ Комилзода",
+     "ru": "Аҳмадшоҳ Комилзода",
+     "en": "Аҳмадшоҳ Комилзода"
     },
-    "durationSec": 3486,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-02-15-0050.mp3"
+    "durationSec": 2344,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-02-22-0052.mp3",
+    "date": "2019-02-22",
+    "guest": {
+     "name": "Аҳмадшоҳ Комилзода",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-51",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Беҳруз Шукруллоев (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Беҳруз Шукруллоев (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Беҳруз Шукруллоев (қисми 1 ва 2)"
+     "tg": "Умедҷон Аҳмадзода",
+     "ru": "Умедҷон Аҳмадзода",
+     "en": "Умедҷон Аҳмадзода"
     },
-    "durationSec": 3486,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-02-15-0051.mp3"
+    "durationSec": 2683,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-02-22-0053.mp3",
+    "date": "2019-02-22",
+    "guest": {
+     "name": "Умедҷон Аҳмадзода",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-52",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Аҳмадшоҳ Комилзода (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Аҳмадшоҳ Комилзода (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Аҳмадшоҳ Комилзода (қисми 1 ва 2)"
+     "tg": "Шаҳноз Комилзода",
+     "ru": "Шаҳноз Комилзода",
+     "en": "Шаҳноз Комилзода"
     },
-    "durationSec": 2344,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-02-22-0052.mp3"
+    "durationSec": 2565,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-03-09-0054.mp3",
+    "date": "2019-03-09",
+    "guest": {
+     "name": "Шаҳноз Комилзода",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-53",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Умедҷон Аҳмадзода (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Умедҷон Аҳмадзода (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Умедҷон Аҳмадзода (қисми 1 ва 2)"
+     "tg": "Суҳробшоҳи Фаррухшоҳ",
+     "ru": "Суҳробшоҳи Фаррухшоҳ",
+     "en": "Суҳробшоҳи Фаррухшоҳ"
     },
-    "durationSec": 2683,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-02-22-0053.mp3"
+    "durationSec": 3392,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-03-23-0055.mp3",
+    "date": "2019-03-23",
+    "guest": {
+     "name": "Суҳробшоҳи Фаррухшоҳ",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-54",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Шаҳноз Комилзода (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Шаҳноз Комилзода (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Шаҳноз Комилзода (қисми 1 ва 2)"
+     "tg": "Искандар Мирзоев",
+     "ru": "Искандар Мирзоев",
+     "en": "Искандар Мирзоев"
     },
-    "durationSec": 2565,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-03-09-0054.mp3"
+    "durationSec": 3601,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-03-29-0056.mp3",
+    "date": "2019-03-29",
+    "guest": {
+     "name": "Искандар Мирзоев",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-55",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Суҳробшоҳи Фаррухшоҳ (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Суҳробшоҳи Фаррухшоҳ (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Суҳробшоҳи Фаррухшоҳ (қисми 1 ва 2)"
+     "tg": "Дидор Саъдуллоев",
+     "ru": "Дидор Саъдуллоев",
+     "en": "Дидор Саъдуллоев"
     },
-    "durationSec": 3392,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-03-23-0055.mp3"
+    "durationSec": 3212,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-04-13-0057.mp3",
+    "date": "2019-04-13",
+    "guest": {
+     "name": "Дидор Саъдуллоев",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-56",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Искандар Мирзоев (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Искандар Мирзоев (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Искандар Мирзоев (қисми 1 ва 2)"
+     "tg": "Абдувоҳиди Зевар",
+     "ru": "Абдувоҳиди Зевар",
+     "en": "Абдувоҳиди Зевар"
     },
-    "durationSec": 3601,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-03-29-0056.mp3"
+    "durationSec": 3456,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-04-19-0058.mp3",
+    "date": "2019-04-19",
+    "guest": {
+     "name": "Абдувоҳиди Зевар",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-57",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Дидор Саъдуллоев (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Дидор Саъдуллоев (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Дидор Саъдуллоев (қисми 1 ва 2)"
+     "tg": "Карим Аминӣ ва Назарии Парёнӣ",
+     "ru": "Карим Аминӣ ва Назарии Парёнӣ",
+     "en": "Карим Аминӣ ва Назарии Парёнӣ"
     },
-    "durationSec": 3212,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-04-13-0057.mp3"
+    "durationSec": 3088,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-05-03-0059.mp3",
+    "date": "2019-05-03",
+    "guest": {
+     "name": "Карим Аминӣ ва Назарии Парёнӣ",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-58",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Абдувоҳиди Зевар (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Абдувоҳиди Зевар (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Абдувоҳиди Зевар (қисми 1 ва 2)"
+     "tg": "Ҳафиз Раҳмон",
+     "ru": "Ҳафиз Раҳмон",
+     "en": "Ҳафиз Раҳмон"
     },
-    "durationSec": 3456,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-04-19-0058.mp3"
+    "durationSec": 3410,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-05-11-0060.mp3",
+    "date": "2019-05-11",
+    "guest": {
+     "name": "Ҳафиз Раҳмон",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-59",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Карим Аминӣ ва Назарии Парёнӣ (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Карим Аминӣ ва Назарии Парёнӣ (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Карим Аминӣ ва Назарии Парёнӣ (қисми 1 ва 2)"
+     "tg": "Фурқати Низом",
+     "ru": "Фурқати Низом",
+     "en": "Фурқати Низом"
     },
-    "durationSec": 3088,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-05-03-0059.mp3"
+    "durationSec": 2667,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-05-25-0061.mp3",
+    "date": "2019-05-25",
+    "guest": {
+     "name": "Фурқати Низом",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-60",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Ҳафиз Раҳмон (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Ҳафиз Раҳмон (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Ҳафиз Раҳмон (қисми 1 ва 2)"
+     "tg": "Худоёри Валӣ",
+     "ru": "Худоёри Валӣ",
+     "en": "Худоёри Валӣ"
     },
-    "durationSec": 3410,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-05-11-0060.mp3"
+    "durationSec": 3060,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-06-01-0062.mp3",
+    "date": "2019-06-01",
+    "guest": {
+     "name": "Худоёри Валӣ",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-61",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Фурқати Низом (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Фурқати Низом (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Фурқати Низом (қисми 1 ва 2)"
+     "tg": "Гулнора Амиршоева",
+     "ru": "Гулнора Амиршоева",
+     "en": "Гулнора Амиршоева"
     },
-    "durationSec": 2667,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-05-25-0061.mp3"
+    "durationSec": 3015,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-06-08-0063.mp3",
+    "date": "2019-06-08",
+    "guest": {
+     "name": "Гулнора Амиршоева",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-62",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Худоёри Валӣ (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Худоёри Валӣ (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Худоёри Валӣ (қисми 1 ва 2)"
+     "tg": "Султони Ҳамад",
+     "ru": "Султони Ҳамад",
+     "en": "Султони Ҳамад"
     },
-    "durationSec": 3060,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-06-01-0062.mp3"
+    "durationSec": 3172,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-06-28-0064.mp3",
+    "date": "2019-06-28",
+    "guest": {
+     "name": "Султони Ҳамад",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-63",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Гулнора Амиршоева (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Гулнора Амиршоева (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Гулнора Амиршоева (қисми 1 ва 2)"
+     "tg": "Сайидмухтор Боқизода",
+     "ru": "Сайидмухтор Боқизода",
+     "en": "Сайидмухтор Боқизода"
     },
-    "durationSec": 3015,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-06-08-0063.mp3"
+    "durationSec": 2981,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-07-06-0065.mp3",
+    "date": "2019-07-06",
+    "guest": {
+     "name": "Сайидмухтор Боқизода",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-64",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Султони Ҳамад (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Султони Ҳамад (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Султони Ҳамад (қисми 1 ва 2)"
+     "tg": "Адибаи Азиз",
+     "ru": "Адибаи Азиз",
+     "en": "Адибаи Азиз"
     },
-    "durationSec": 3172,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-06-28-0064.mp3"
+    "durationSec": 3194,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-07-12-0066.mp3",
+    "date": "2019-07-12",
+    "guest": {
+     "name": "Адибаи Азиз",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-65",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Сайидмухтор Боқизода (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Сайидмухтор Боқизода (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Сайидмухтор Боқизода (қисми 1 ва 2)"
+     "tg": "Насрулло Туйчизода",
+     "ru": "Насрулло Туйчизода",
+     "en": "Насрулло Туйчизода"
     },
-    "durationSec": 2981,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-07-06-0065.mp3"
+    "durationSec": 3117,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-07-20-0067.mp3",
+    "date": "2019-07-20",
+    "guest": {
+     "name": "Насрулло Туйчизода",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-66",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Адибаи Азиз (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Адибаи Азиз (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Адибаи Азиз (қисми 1 ва 2)"
+     "tg": "Нуриддин Қаршибоев",
+     "ru": "Нуриддин Қаршибоев",
+     "en": "Нуриддин Қаршибоев"
     },
-    "durationSec": 3194,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-07-12-0066.mp3"
+    "durationSec": 3067,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-07-27-0068.mp3",
+    "date": "2019-07-27",
+    "guest": {
+     "name": "Нуриддин Қаршибоев",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-67",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Насрулло Туйчизода (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Насрулло Туйчизода (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Насрулло Туйчизода (қисми 1 ва 2)"
+     "tg": "Манижа Анварӣ (Ахмедова)",
+     "ru": "Манижа Анварӣ (Ахмедова)",
+     "en": "Манижа Анварӣ (Ахмедова)"
     },
-    "durationSec": 3117,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-07-20-0067.mp3"
+    "durationSec": 3713,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-08-03-0069.mp3",
+    "date": "2019-08-03",
+    "guest": {
+     "name": "Манижа Анварӣ (Ахмедова)",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-68",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Нуриддин Қаршибоев (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Нуриддин Қаршибоев (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Нуриддин Қаршибоев (қисми 1 ва 2)"
+     "tg": "Акрами Санг",
+     "ru": "Акрами Санг",
+     "en": "Акрами Санг"
     },
-    "durationSec": 3067,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-07-27-0068.mp3"
+    "durationSec": 3971,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-08-09-0070.mp3",
+    "date": "2019-08-09",
+    "guest": {
+     "name": "Акрами Санг",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-69",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Манижа Анварӣ (Ахмедова) (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Манижа Анварӣ (Ахмедова) (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Манижа Анварӣ (Ахмедова) (қисми 1 ва 2)"
+     "tg": "Нарзуллои Латиф",
+     "ru": "Нарзуллои Латиф",
+     "en": "Нарзуллои Латиф"
     },
-    "durationSec": 3713,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-08-03-0069.mp3"
+    "durationSec": 4067,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-08-24-0071.mp3",
+    "date": "2019-08-24",
+    "guest": {
+     "name": "Нарзуллои Латиф",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-70",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Акрами Санг (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Акрами Санг (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Акрами Санг (қисми 1 ва 2)"
+     "tg": "Аҳлиддини Тоҳир",
+     "ru": "Аҳлиддини Тоҳир",
+     "en": "Аҳлиддини Тоҳир"
     },
-    "durationSec": 3971,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-08-09-0070.mp3"
+    "durationSec": 3176,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-08-30-0072.mp3",
+    "date": "2019-08-30",
+    "guest": {
+     "name": "Аҳлиддини Тоҳир",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-71",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Нарзуллои Латиф (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Нарзуллои Латиф (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Нарзуллои Латиф (қисми 1 ва 2)"
+     "tg": "Нур Табаров",
+     "ru": "Нур Табаров",
+     "en": "Нур Табаров"
     },
-    "durationSec": 4067,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-08-24-0071.mp3"
+    "durationSec": 2497,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-11-02-0073.mp3",
+    "date": "2019-11-02",
+    "guest": {
+     "name": "Нур Табаров",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-72",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Аҳлиддини Тоҳир (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Аҳлиддини Тоҳир (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Аҳлиддини Тоҳир (қисми 1 ва 2)"
+     "tg": "Ҷумъа Қудус",
+     "ru": "Ҷумъа Қудус",
+     "en": "Ҷумъа Қудус"
     },
-    "durationSec": 3176,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-08-30-0072.mp3"
+    "durationSec": 3795,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-11-16-0074.mp3",
+    "date": "2019-11-16",
+    "guest": {
+     "name": "Ҷумъа Қудус",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-73",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Нур Табаров (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Нур Табаров (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Нур Табаров (қисми 1 ва 2)"
+     "tg": "Фахриддини Холбек",
+     "ru": "Фахриддини Холбек",
+     "en": "Фахриддини Холбек"
     },
-    "durationSec": 2497,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-11-02-0073.mp3"
+    "durationSec": 4318,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-11-23-0075.mp3",
+    "date": "2019-11-23",
+    "guest": {
+     "name": "Фахриддини Холбек",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-74",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Ҷумъа Қудус (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Ҷумъа Қудус (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Ҷумъа Қудус (қисми 1 ва 2)"
+     "tg": "Зайниддин Орифӣ",
+     "ru": "Зайниддин Орифӣ",
+     "en": "Зайниддин Орифӣ"
     },
-    "durationSec": 3795,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-11-16-0074.mp3"
+    "durationSec": 3403,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-11-29-0076.mp3",
+    "date": "2019-11-29",
+    "guest": {
+     "name": "Зайниддин Орифӣ",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-75",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Фахриддини Холбек (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Фахриддини Холбек (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Фахриддини Холбек (қисми 1 ва 2)"
+     "tg": "Наргис Раҳматшоева",
+     "ru": "Наргис Раҳматшоева",
+     "en": "Наргис Раҳматшоева"
     },
-    "durationSec": 4318,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-11-23-0075.mp3"
+    "durationSec": 2940,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-12-21-0077.mp3",
+    "date": "2019-12-21",
+    "guest": {
+     "name": "Наргис Раҳматшоева",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-76",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Зайниддин Орифӣ (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Зайниддин Орифӣ (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Зайниддин Орифӣ (қисми 1 ва 2)"
+     "tg": "Ҷонибек Асрориён",
+     "ru": "Ҷонибек Асрориён",
+     "en": "Ҷонибек Асрориён"
     },
-    "durationSec": 3403,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-11-29-0076.mp3"
+    "durationSec": 4695,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-12-28-0078.mp3",
+    "date": "2019-12-28",
+    "guest": {
+     "name": "Ҷонибек Асрориён",
+     "parts": [
+      1,
+      2,
+      3
+     ]
+    }
    },
    {
     "id": "press-klub-77",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Наргис Раҳматшоева (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Наргис Раҳматшоева (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Наргис Раҳматшоева (қисми 1 ва 2)"
+     "tg": "Рустами Ваҳҳоб",
+     "ru": "Рустами Ваҳҳоб",
+     "en": "Рустами Ваҳҳоб"
     },
-    "durationSec": 2940,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-12-21-0077.mp3"
+    "durationSec": 2893,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-01-11-0079.mp3",
+    "date": "2020-01-11",
+    "guest": {
+     "name": "Рустами Ваҳҳоб",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-78",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Ҷонибек Асрориён (қисми 1, 2 ва 3)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Ҷонибек Асрориён (қисми 1, 2 ва 3)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Ҷонибек Асрориён (қисми 1, 2 ва 3)"
+     "tg": "Шуҳрат Давлатшоев",
+     "ru": "Шуҳрат Давлатшоев",
+     "en": "Шуҳрат Давлатшоев"
     },
-    "durationSec": 4695,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-12-28-0078.mp3"
+    "durationSec": 3294,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-01-31-0080.mp3",
+    "date": "2020-01-31",
+    "guest": {
+     "name": "Шуҳрат Давлатшоев",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-79",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Рустами Ваҳҳоб (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Рустами Ваҳҳоб (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Рустами Ваҳҳоб (қисми 1 ва 2)"
+     "tg": "Фурқат Саидов",
+     "ru": "Фурқат Саидов",
+     "en": "Фурқат Саидов"
     },
-    "durationSec": 2893,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-01-11-0079.mp3"
+    "durationSec": 3521,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-02-22-0081.mp3",
+    "date": "2020-02-22",
+    "guest": {
+     "name": "Фурқат Саидов",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-80",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Шуҳрат Давлатшоев (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Шуҳрат Давлатшоев (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Шуҳрат Давлатшоев (қисми 1 ва 2)"
+     "tg": "Зайнуриддин Заҳайризода",
+     "ru": "Зайнуриддин Заҳайризода",
+     "en": "Зайнуриддин Заҳайризода"
     },
-    "durationSec": 3294,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-01-31-0080.mp3"
+    "durationSec": 3121,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-02-28-0082.mp3",
+    "date": "2020-02-28",
+    "guest": {
+     "name": "Зайнуриддин Заҳайризода",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-81",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Фурқат Саидов (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Фурқат Саидов (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Фурқат Саидов (қисми 1 ва 2)"
+     "tg": "Ибодулло Одинаи Мафтун",
+     "ru": "Ибодулло Одинаи Мафтун",
+     "en": "Ибодулло Одинаи Мафтун"
     },
-    "durationSec": 3521,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-02-22-0081.mp3"
+    "durationSec": 2824,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-03-07-0083.mp3",
+    "date": "2020-03-07",
+    "guest": {
+     "name": "Ибодулло Одинаи Мафтун",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-82",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Зайнуриддин Заҳайризода (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Зайнуриддин Заҳайризода (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Зайнуриддин Заҳайризода (қисми 1 ва 2)"
+     "tg": "Убайдулло Раҷабов",
+     "ru": "Убайдулло Раҷабов",
+     "en": "Убайдулло Раҷабов"
     },
-    "durationSec": 3121,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-02-28-0082.mp3"
+    "durationSec": 4513,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-03-14-0084.mp3",
+    "date": "2020-03-14",
+    "guest": {
+     "name": "Убайдулло Раҷабов",
+     "parts": [
+      1,
+      2,
+      3
+     ]
+    }
    },
    {
     "id": "press-klub-83",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Ибодулло Одинаи Мафтун (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Ибодулло Одинаи Мафтун (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Ибодулло Одинаи Мафтун (қисми 1 ва 2)"
+     "tg": "Илҳом Маҳкамов",
+     "ru": "Илҳом Маҳкамов",
+     "en": "Илҳом Маҳкамов"
     },
-    "durationSec": 2824,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-03-07-0083.mp3"
+    "durationSec": 3397,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-03-28-0085.mp3",
+    "date": "2020-03-28",
+    "guest": {
+     "name": "Илҳом Маҳкамов",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-84",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Убайдулло Раҷабов (қисми 1,2 ва 3)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Убайдулло Раҷабов (қисми 1,2 ва 3)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Убайдулло Раҷабов (қисми 1,2 ва 3)"
+     "tg": "Саидабону Раҳимова",
+     "ru": "Саидабону Раҳимова",
+     "en": "Саидабону Раҳимова"
     },
-    "durationSec": 4513,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-03-14-0084.mp3"
+    "durationSec": 2647,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-04-11-0086.mp3",
+    "date": "2020-04-11",
+    "guest": {
+     "name": "Саидабону Раҳимова",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-85",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Илҳом Маҳкамов (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Илҳом Маҳкамов (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Илҳом Маҳкамов (қисми 1 ва 2)"
+     "tg": "Рафоат Абдусаломова",
+     "ru": "Рафоат Абдусаломова",
+     "en": "Рафоат Абдусаломова"
     },
-    "durationSec": 3397,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-03-28-0085.mp3"
+    "durationSec": 3409,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-04-18-0087.mp3",
+    "date": "2020-04-18",
+    "guest": {
+     "name": "Рафоат Абдусаломова",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-86",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Саидабону Раҳимова (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Саидабону Раҳимова (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Саидабону Раҳимова (қисми 1 ва 2)"
+     "tg": "Таҳмина Раҷабова",
+     "ru": "Таҳмина Раҷабова",
+     "en": "Таҳмина Раҷабова"
     },
-    "durationSec": 2647,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-04-11-0086.mp3"
+    "durationSec": 3304,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-04-18-0088.mp3",
+    "date": "2020-04-18",
+    "guest": {
+     "name": "Таҳмина Раҷабова",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-87",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Рафоат Абдусаломова (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Рафоат Абдусаломова (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Рафоат Абдусаломова (қисми 1 ва 2)"
+     "tg": "Завқибек Саидаминӣ",
+     "ru": "Завқибек Саидаминӣ",
+     "en": "Завқибек Саидаминӣ"
     },
-    "durationSec": 3409,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-04-18-0087.mp3"
+    "durationSec": 2706,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-04-25-0089.mp3",
+    "date": "2020-04-25",
+    "guest": {
+     "name": "Завқибек Саидаминӣ",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-88",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Таҳмина Раҷабова (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Таҳмина Раҷабова (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Таҳмина Раҷабова (қисми 1 ва 2)"
+     "tg": "Иброҳим Усмонов",
+     "ru": "Иброҳим Усмонов",
+     "en": "Иброҳим Усмонов"
     },
-    "durationSec": 3304,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-04-18-0088.mp3"
+    "durationSec": 5348,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-04-25-0090.mp3",
+    "date": "2020-04-25",
+    "guest": {
+     "name": "Иброҳим Усмонов",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-89",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Завқибек Саидаминӣ (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Завқибек Саидаминӣ (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Завқибек Саидаминӣ (қисми 1 ва 2)"
+     "tg": "Парвона Аҳрорӣ",
+     "ru": "Парвона Аҳрорӣ",
+     "en": "Парвона Аҳрорӣ"
     },
-    "durationSec": 2706,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-04-25-0089.mp3"
+    "durationSec": 3499,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-05-02-0091.mp3",
+    "date": "2020-05-02",
+    "guest": {
+     "name": "Парвона Аҳрорӣ",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-90",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Иброҳим Усмонов (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Иброҳим Усмонов (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Иброҳим Усмонов (қисми 1 ва 2)"
+     "tg": "Субҳон Ҷалилов",
+     "ru": "Субҳон Ҷалилов",
+     "en": "Субҳон Ҷалилов"
     },
-    "durationSec": 5348,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-04-25-0090.mp3"
+    "durationSec": 6193,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-05-30-0092.mp3",
+    "date": "2020-05-30",
+    "guest": {
+     "name": "Субҳон Ҷалилов",
+     "parts": [
+      1,
+      2,
+      3
+     ]
+    }
    },
    {
     "id": "press-klub-91",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Парвона Аҳрорӣ (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Парвона Аҳрорӣ (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Парвона Аҳрорӣ (қисми 1 ва 2)"
+     "tg": "Бобоҷони Шафеъ",
+     "ru": "Бобоҷони Шафеъ",
+     "en": "Бобоҷони Шафеъ"
     },
-    "durationSec": 3499,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-05-02-0091.mp3"
+    "durationSec": 5128,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-06-12-0093.mp3",
+    "date": "2020-06-12",
+    "guest": {
+     "name": "Бобоҷони Шафеъ",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-92",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Субҳон Ҷалилов (қисми 1, 2 ва 3)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Субҳон Ҷалилов (қисми 1, 2 ва 3)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Субҳон Ҷалилов (қисми 1, 2 ва 3)"
+     "tg": "Ато Ҳамдам",
+     "ru": "Ато Ҳамдам",
+     "en": "Ато Ҳамдам"
     },
-    "durationSec": 6193,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-05-30-0092.mp3"
+    "durationSec": 5686,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-06-19-0095.mp3",
+    "date": "2020-06-19",
+    "guest": {
+     "name": "Ато Ҳамдам",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-93",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Бобоҷони Шафеъ (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Бобоҷони Шафеъ (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Бобоҷони Шафеъ (қисми 1 ва 2)"
+     "tg": "Ҷамила Ҳусейнова",
+     "ru": "Ҷамила Ҳусейнова",
+     "en": "Ҷамила Ҳусейнова"
     },
-    "durationSec": 5128,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-06-12-0093.mp3"
+    "durationSec": 2762,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-06-27-0096.mp3",
+    "date": "2020-06-27",
+    "guest": {
+     "name": "Ҷамила Ҳусейнова",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-94",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Бобоҷони Шафеъ (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Бобоҷони Шафеъ (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Бобоҷони Шафеъ (қисми 1 ва 2)"
+     "tg": "Нуралӣ Хоркашев",
+     "ru": "Нуралӣ Хоркашев",
+     "en": "Нуралӣ Хоркашев"
     },
-    "durationSec": 5128,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-06-12-0094.mp3"
+    "durationSec": 3960,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-07-04-0097.mp3",
+    "date": "2020-07-04",
+    "guest": {
+     "name": "Нуралӣ Хоркашев",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-95",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Ато Ҳамдам (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Ато Ҳамдам (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Ато Ҳамдам (қисми 1 ва 2)"
+     "tg": "Нурулло Исобоев",
+     "ru": "Нурулло Исобоев",
+     "en": "Нурулло Исобоев"
     },
-    "durationSec": 5686,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-06-19-0095.mp3"
+    "durationSec": 2656,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-07-10-0098.mp3",
+    "date": "2020-07-10",
+    "guest": {
+     "name": "Нурулло Исобоев",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-96",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Ҷамила Ҳусейнова (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Ҷамила Ҳусейнова (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Ҷамила Ҳусейнова (қисми 1 ва 2)"
+     "tg": "Тоҷинисои Азиз",
+     "ru": "Тоҷинисои Азиз",
+     "en": "Тоҷинисои Азиз"
     },
-    "durationSec": 2762,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-06-27-0096.mp3"
+    "durationSec": 4036,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-07-18-0099.mp3",
+    "date": "2020-07-18",
+    "guest": {
+     "name": "Тоҷинисои Азиз",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-97",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Нуралӣ Хоркашев (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Нуралӣ Хоркашев (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Нуралӣ Хоркашев (қисми 1 ва 2)"
+     "tg": "Абдурауф Муродӣ",
+     "ru": "Абдурауф Муродӣ",
+     "en": "Абдурауф Муродӣ"
     },
-    "durationSec": 3960,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-07-04-0097.mp3"
+    "durationSec": 3282,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-07-24-0100.mp3",
+    "date": "2020-07-24",
+    "guest": {
+     "name": "Абдурауф Муродӣ",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-98",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Нурулло Исобоев (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Нурулло Исобоев (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Нурулло Исобоев (қисми 1 ва 2)"
+     "tg": "Сангин Гулов",
+     "ru": "Сангин Гулов",
+     "en": "Сангин Гулов"
     },
-    "durationSec": 2656,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-07-10-0098.mp3"
+    "durationSec": 4011,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-08-22-0101.mp3",
+    "date": "2020-08-22",
+    "guest": {
+     "name": "Сангин Гулов",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-99",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Тоҷинисои Азиз (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Тоҷинисои Азиз (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Тоҷинисои Азиз (қисми 1 ва 2)"
+     "tg": "Эмомалӣ Тоҳиров",
+     "ru": "Эмомалӣ Тоҳиров",
+     "en": "Эмомалӣ Тоҳиров"
     },
-    "durationSec": 4036,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-07-18-0099.mp3"
+    "durationSec": 2950,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-08-29-0102.mp3",
+    "date": "2020-08-29",
+    "guest": {
+     "name": "Эмомалӣ Тоҳиров",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-100",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Абдурауф Муродӣ (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Абдурауф Муродӣ (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Абдурауф Муродӣ (қисми 1 ва 2)"
+     "tg": "Хуршед Назаров",
+     "ru": "Хуршед Назаров",
+     "en": "Хуршед Назаров"
     },
-    "durationSec": 3282,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-07-24-0100.mp3"
+    "durationSec": 3404,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-09-05-0103.mp3",
+    "date": "2020-09-05",
+    "guest": {
+     "name": "Хуршед Назаров",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-101",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Сангин Гулов (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Сангин Гулов (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Сангин Гулов (қисми 1 ва 2)"
+     "tg": "Раҳматуллои Шералӣ",
+     "ru": "Раҳматуллои Шералӣ",
+     "en": "Раҳматуллои Шералӣ"
     },
-    "durationSec": 4011,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-08-22-0101.mp3"
+    "durationSec": 3849,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-09-12-0104.mp3",
+    "date": "2020-09-12",
+    "guest": {
+     "name": "Раҳматуллои Шералӣ",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-102",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Эмомалӣ Тоҳиров (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Эмомалӣ Тоҳиров (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Эмомалӣ Тоҳиров (қисми 1 ва 2)"
+     "tg": "Қутбиддин Мухторӣ",
+     "ru": "Қутбиддин Мухторӣ",
+     "en": "Қутбиддин Мухторӣ"
     },
-    "durationSec": 2950,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-08-29-0102.mp3"
+    "durationSec": 3172,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-09-26-0105.mp3",
+    "date": "2020-09-26",
+    "guest": {
+     "name": "Қутбиддин Мухторӣ",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-103",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Хуршед Назаров (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Хуршед Назаров (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Хуршед Назаров (қисми 1 ва 2)"
+     "tg": "Саъди Маҳдӣ",
+     "ru": "Саъди Маҳдӣ",
+     "en": "Саъди Маҳдӣ"
     },
-    "durationSec": 3404,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-09-05-0103.mp3"
+    "durationSec": 3826,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-10-03-0106.mp3",
+    "date": "2020-10-03",
+    "guest": {
+     "name": "Саъди Маҳдӣ",
+     "parts": [
+      1,
+      2,
+      3
+     ]
+    }
    },
    {
     "id": "press-klub-104",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Раҳматуллои Шералӣ (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Раҳматуллои Шералӣ (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Раҳматуллои Шералӣ (қисми 1 ва 2)"
+     "tg": "Абдумалик Қодиров",
+     "ru": "Абдумалик Қодиров",
+     "en": "Абдумалик Қодиров"
     },
-    "durationSec": 3849,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-09-12-0104.mp3"
+    "durationSec": 3083,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-10-16-0107.mp3",
+    "date": "2020-10-16",
+    "guest": {
+     "name": "Абдумалик Қодиров",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-105",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Қутбиддин Мухторӣ (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Қутбиддин Мухторӣ (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Қутбиддин Мухторӣ (қисми 1 ва 2)"
+     "tg": "Ёқубҷон Абдуманонзода",
+     "ru": "Ёқубҷон Абдуманонзода",
+     "en": "Ёқубҷон Абдуманонзода"
     },
-    "durationSec": 3172,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-09-26-0105.mp3"
+    "durationSec": 2848,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-10-17-0108.mp3",
+    "date": "2020-10-17",
+    "guest": {
+     "name": "Ёқубҷон Абдуманонзода",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-106",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Cаъди Маҳдӣ (қисми 1, 2 ва 3)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Cаъди Маҳдӣ (қисми 1, 2 ва 3)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Cаъди Маҳдӣ (қисми 1, 2 ва 3)"
+     "tg": "Абдуқаюм Қаюмзод",
+     "ru": "Абдуқаюм Қаюмзод",
+     "en": "Абдуқаюм Қаюмзод"
     },
-    "durationSec": 3826,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-10-03-0106.mp3"
+    "durationSec": 2228,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-10-23-0109.mp3",
+    "date": "2020-10-23",
+    "guest": {
+     "name": "Абдуқаюм Қаюмзод",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-107",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Абдумалик Қодиров (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Абдумалик Қодиров (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Абдумалик Қодиров (қисми 1 ва 2)"
+     "tg": "Олга Тутубалина",
+     "ru": "Олга Тутубалина",
+     "en": "Олга Тутубалина"
     },
-    "durationSec": 3083,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-10-16-0107.mp3"
+    "durationSec": 2198,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-10-31-0110.mp3",
+    "date": "2020-10-31",
+    "guest": {
+     "name": "Олга Тутубалина",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-108",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Ёқубҷон Абдуманонзода (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Ёқубҷон Абдуманонзода (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Ёқубҷон Абдуманонзода (қисми 1 ва 2)"
+     "tg": "Раҳматулло Камолов",
+     "ru": "Раҳматулло Камолов",
+     "en": "Раҳматулло Камолов"
     },
-    "durationSec": 2848,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-10-17-0108.mp3"
+    "durationSec": 2367,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-11-07-0111.mp3",
+    "date": "2020-11-07",
+    "guest": {
+     "name": "Раҳматулло Камолов",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-109",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Абдуқаюм Қаюмзод (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Абдуқаюм Қаюмзод (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Абдуқаюм Қаюмзод (қисми 1 ва 2)"
+     "tg": "Бобоҷон Икромов",
+     "ru": "Бобоҷон Икромов",
+     "en": "Бобоҷон Икромов"
     },
-    "durationSec": 2228,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-10-23-0109.mp3"
+    "durationSec": 4599,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-11-27-0112.mp3",
+    "date": "2020-11-27",
+    "guest": {
+     "name": "Бобоҷон Икромов",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-110",
     "title": {
-     "tg": "\"Пресс Клуб\" бо ҳузури Олга Тутубалина (қисми 1 ва 2 )",
-     "ru": "\"Пресс Клуб\" бо ҳузури Олга Тутубалина (қисми 1 ва 2 )",
-     "en": "\"Пресс Клуб\" бо ҳузури Олга Тутубалина (қисми 1 ва 2 )"
+     "tg": "Аъзам Акбаров",
+     "ru": "Аъзам Акбаров",
+     "en": "Аъзам Акбаров"
     },
-    "durationSec": 2198,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-10-31-0110.mp3"
+    "durationSec": 3223,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-12-05-0113.mp3",
+    "date": "2020-12-05",
+    "guest": {
+     "name": "Аъзам Акбаров",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-111",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Раҳматулло Камолов (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Раҳматулло Камолов (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Раҳматулло Камолов (қисми 1 ва 2)"
+     "tg": "Хуршед Улмасов",
+     "ru": "Хуршед Улмасов",
+     "en": "Хуршед Улмасов"
     },
-    "durationSec": 2367,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-11-07-0111.mp3"
+    "durationSec": 3385,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-12-19-0114.mp3",
+    "date": "2020-12-19",
+    "guest": {
+     "name": "Хуршед Улмасов",
+     "parts": [
+      1,
+      2,
+      3
+     ]
+    }
    },
    {
     "id": "press-klub-112",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Бобоҷон Икромов (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Бобоҷон Икромов (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Бобоҷон Икромов (қисми 1 ва 2)"
+     "tg": "Абдураҳмон Пулотов",
+     "ru": "Абдураҳмон Пулотов",
+     "en": "Абдураҳмон Пулотов"
     },
-    "durationSec": 4599,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-11-27-0112.mp3"
+    "durationSec": 3453,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-01-02-0115.mp3",
+    "date": "2021-01-02",
+    "guest": {
+     "name": "Абдураҳмон Пулотов",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-113",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Аъзам Акбаров (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Аъзам Акбаров (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Аъзам Акбаров (қисми 1 ва 2)"
+     "tg": "Ҷони Сафарзод",
+     "ru": "Ҷони Сафарзод",
+     "en": "Ҷони Сафарзод"
     },
-    "durationSec": 3223,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-12-05-0113.mp3"
+    "durationSec": 2908,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-01-09-0116.mp3",
+    "date": "2021-01-09",
+    "guest": {
+     "name": "Ҷони Сафарзод",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-114",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Хуршед Улмасов (қисми 1, 2 ва 3)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Хуршед Улмасов (қисми 1, 2 ва 3)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Хуршед Улмасов (қисми 1, 2 ва 3)"
+     "tg": "Нозир Ёдгорӣ",
+     "ru": "Нозир Ёдгорӣ",
+     "en": "Нозир Ёдгорӣ"
     },
-    "durationSec": 3385,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-12-19-0114.mp3"
+    "durationSec": 2573,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-01-16-0117.mp3",
+    "date": "2021-01-16",
+    "guest": {
+     "name": "Нозир Ёдгорӣ",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-115",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Абдураҳмон Пулотов (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Абдураҳмон Пулотов (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Абдураҳмон Пулотов (қисми 1 ва 2)"
+     "tg": "Зиё Абдулло",
+     "ru": "Зиё Абдулло",
+     "en": "Зиё Абдулло"
     },
-    "durationSec": 3453,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-01-02-0115.mp3"
+    "durationSec": 2709,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-01-23-0118.mp3",
+    "date": "2021-01-23",
+    "guest": {
+     "name": "Зиё Абдулло",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-116",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Ҷони Сафарзод (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Ҷони Сафарзод (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Ҷони Сафарзод (қисми 1 ва 2)"
+     "tg": "Мардони Муҳаммад",
+     "ru": "Мардони Муҳаммад",
+     "en": "Мардони Муҳаммад"
     },
-    "durationSec": 2908,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-01-09-0116.mp3"
+    "durationSec": 3473,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-02-06-0119.mp3",
+    "date": "2021-02-06",
+    "guest": {
+     "name": "Мардони Муҳаммад",
+     "parts": [
+      1,
+      2,
+      3
+     ]
+    }
    },
    {
     "id": "press-klub-117",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Нозир Ёдгорӣ (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Нозир Ёдгорӣ (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Нозир Ёдгорӣ (қисми 1 ва 2)"
+     "tg": "Фируза Сатторӣ",
+     "ru": "Фируза Сатторӣ",
+     "en": "Фируза Сатторӣ"
     },
-    "durationSec": 2573,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-01-16-0117.mp3"
+    "durationSec": 3297,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-02-13-0120.mp3",
+    "date": "2021-02-13",
+    "guest": {
+     "name": "Фируза Сатторӣ",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-118",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Зиё Абдулло (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Зиё Абдулло (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Зиё Абдулло (қисми 1 ва 2)"
+     "tg": "Насиба Гулямова",
+     "ru": "Насиба Гулямова",
+     "en": "Насиба Гулямова"
     },
-    "durationSec": 2709,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-01-23-0118.mp3"
+    "durationSec": 2562,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-03-06-0121.mp3",
+    "date": "2021-03-06",
+    "guest": {
+     "name": "Насиба Гулямова",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-119",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Мардони Муҳаммад (қисми 1, 2 ва 3)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Мардони Муҳаммад (қисми 1, 2 ва 3)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Мардони Муҳаммад (қисми 1, 2 ва 3)"
+     "tg": "Гулчеҳра Фозилова",
+     "ru": "Гулчеҳра Фозилова",
+     "en": "Гулчеҳра Фозилова"
     },
-    "durationSec": 3473,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-02-06-0119.mp3"
+    "durationSec": 2583,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-03-13-0122.mp3",
+    "date": "2021-03-13",
+    "guest": {
+     "name": "Гулчеҳра Фозилова",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-120",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Фируза Сатторӣ (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Фируза Сатторӣ (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Фируза Сатторӣ (қисми 1 ва 2)"
+     "tg": "Наби Юсуф",
+     "ru": "Наби Юсуф",
+     "en": "Наби Юсуф"
     },
-    "durationSec": 3297,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-02-13-0120.mp3"
+    "durationSec": 3375,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-03-20-0123.mp3",
+    "date": "2021-03-20",
+    "guest": {
+     "name": "Наби Юсуф",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-121",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Насиба Гулямова (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Насиба Гулямова (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Насиба Гулямова (қисми 1 ва 2)"
+     "tg": "Рустами Раҳматулло",
+     "ru": "Рустами Раҳматулло",
+     "en": "Рустами Раҳматулло"
     },
-    "durationSec": 2562,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-03-06-0121.mp3"
+    "durationSec": 3758,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-04-03-0124.mp3",
+    "date": "2021-04-03",
+    "guest": {
+     "name": "Рустами Раҳматулло",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-122",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Гулчеҳра Фозилова (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Гулчеҳра Фозилова (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Гулчеҳра Фозилова (қисми 1 ва 2)"
+     "tg": "Муҳайё Нозимова",
+     "ru": "Муҳайё Нозимова",
+     "en": "Муҳайё Нозимова"
     },
-    "durationSec": 2583,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-03-13-0122.mp3"
+    "durationSec": 3129,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-05-15-0125.mp3",
+    "date": "2021-05-15",
+    "guest": {
+     "name": "Муҳайё Нозимова",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-123",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Наби Юсуф (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Наби Юсуф (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Наби Юсуф (қисми 1 ва 2)"
+     "tg": "Фаррух Зиёзода",
+     "ru": "Фаррух Зиёзода",
+     "en": "Фаррух Зиёзода"
     },
-    "durationSec": 3375,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-03-20-0123.mp3"
+    "durationSec": 2382,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-05-29-0126.mp3",
+    "date": "2021-05-29",
+    "guest": {
+     "name": "Фаррух Зиёзода",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-124",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Рустами Раҳматулло (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Рустами Раҳматулло (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Рустами Раҳматулло (қисми 1 ва 2)"
+     "tg": "Парда Ҳабиб",
+     "ru": "Парда Ҳабиб",
+     "en": "Парда Ҳабиб"
     },
-    "durationSec": 3758,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-04-03-0124.mp3"
+    "durationSec": 3681,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-06-12-0127.mp3",
+    "date": "2021-06-12",
+    "guest": {
+     "name": "Парда Ҳабиб",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-125",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Муҳайё Нозимова (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Муҳайё Нозимова (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Муҳайё Нозимова (қисми 1 ва 2)"
+     "tg": "Фирузаи Саид",
+     "ru": "Фирузаи Саид",
+     "en": "Фирузаи Саид"
     },
-    "durationSec": 3129,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-05-15-0125.mp3"
+    "durationSec": 2549,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-06-19-0128.mp3",
+    "date": "2021-06-19",
+    "guest": {
+     "name": "Фирузаи Саид",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-126",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Фаррух Зиёзода (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Фаррух Зиёзода (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Фаррух Зиёзода (қисми 1 ва 2)"
+     "tg": "Маҳмадулло Табарӣ",
+     "ru": "Маҳмадулло Табарӣ",
+     "en": "Маҳмадулло Табарӣ"
     },
-    "durationSec": 2382,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-05-29-0126.mp3"
+    "durationSec": 2928,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-06-26-0129.mp3",
+    "date": "2021-06-26",
+    "guest": {
+     "name": "Маҳмадулло Табарӣ",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-127",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Парда Ҳабиб (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Парда Ҳабиб (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Парда Ҳабиб (қисми 1 ва 2)"
+     "tg": "Хилватшоҳи Маҳмуд",
+     "ru": "Хилватшоҳи Маҳмуд",
+     "en": "Хилватшоҳи Маҳмуд"
     },
-    "durationSec": 3681,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-06-12-0127.mp3"
+    "durationSec": 3340,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-06-28-0130.mp3",
+    "date": "2021-06-28",
+    "guest": {
+     "name": "Хилватшоҳи Маҳмуд",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-128",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Фирузаи Саид (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Фирузаи Саид (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Фирузаи Саид (қисми 1 ва 2)"
+     "tg": "Зиёвиддин Нурзод",
+     "ru": "Зиёвиддин Нурзод",
+     "en": "Зиёвиддин Нурзод"
     },
-    "durationSec": 2549,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-06-19-0128.mp3"
+    "durationSec": 3150,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-07-10-0131.mp3",
+    "date": "2021-07-10",
+    "guest": {
+     "name": "Зиёвиддин Нурзод",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-129",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Маҳмадулло Табарӣ (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Маҳмадулло Табарӣ (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Маҳмадулло Табарӣ (қисми 1 ва 2)"
+     "tg": "Қурбоналӣ Раҳмонзода",
+     "ru": "Қурбоналӣ Раҳмонзода",
+     "en": "Қурбоналӣ Раҳмонзода"
     },
-    "durationSec": 2928,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-06-26-0129.mp3"
+    "durationSec": 3018,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-07-17-0132.mp3",
+    "date": "2021-07-17",
+    "guest": {
+     "name": "Қурбоналӣ Раҳмонзода",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-130",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Хилватшоҳи Маҳмуд (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Хилватшоҳи Маҳмуд (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Хилватшоҳи Маҳмуд (қисми 1 ва 2)"
+     "tg": "Ҳотами Ҳомид",
+     "ru": "Ҳотами Ҳомид",
+     "en": "Ҳотами Ҳомид"
     },
-    "durationSec": 3340,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-06-28-0130.mp3"
+    "durationSec": 3406,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-07-17-0133.mp3",
+    "date": "2021-07-17",
+    "guest": {
+     "name": "Ҳотами Ҳомид",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-131",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Зиёвиддин Нурзод (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Зиёвиддин Нурзод (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Зиёвиддин Нурзод (қисми 1 ва 2)"
+     "tg": "Абдураҳмон Раҳмонов",
+     "ru": "Абдураҳмон Раҳмонов",
+     "en": "Абдураҳмон Раҳмонов"
     },
-    "durationSec": 3150,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-07-10-0131.mp3"
+    "durationSec": 3000,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-08-07-0134.mp3",
+    "date": "2021-08-07",
+    "guest": {
+     "name": "Абдураҳмон Раҳмонов",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-132",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Қурбоналӣ Раҳмонзода (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Қурбоналӣ Раҳмонзода (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Қурбоналӣ Раҳмонзода (қисми 1 ва 2)"
+     "tg": "Абдуқодири Рустам",
+     "ru": "Абдуқодири Рустам",
+     "en": "Абдуқодири Рустам"
     },
-    "durationSec": 3018,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-07-17-0132.mp3"
+    "durationSec": 2684,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-09-13-0135.mp3",
+    "date": "2021-09-13",
+    "guest": {
+     "name": "Абдуқодири Рустам",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-133",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Ҳотами Ҳомид (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Ҳотами Ҳомид (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Ҳотами Ҳомид (қисми 1 ва 2)"
+     "tg": "Амир Исаев",
+     "ru": "Амир Исаев",
+     "en": "Амир Исаев"
     },
-    "durationSec": 3406,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-07-17-0133.mp3"
+    "durationSec": 3238,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-09-25-0136.mp3",
+    "date": "2021-09-25",
+    "guest": {
+     "name": "Амир Исаев",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-134",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Абдураҳмон Раҳмонов (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Абдураҳмон Раҳмонов (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Абдураҳмон Раҳмонов (қисми 1 ва 2)"
+     "tg": "Субҳон Аъзамзод",
+     "ru": "Субҳон Аъзамзод",
+     "en": "Субҳон Аъзамзод"
     },
-    "durationSec": 3000,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-08-07-0134.mp3"
+    "durationSec": 3507,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-10-02-0137.mp3",
+    "date": "2021-10-02",
+    "guest": {
+     "name": "Субҳон Аъзамзод",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-135",
     "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Абдуқодири Рустам (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Абдуқодири Рустам (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Абдуқодири Рустам (қисми 1 ва 2)"
+     "tg": "Саидэҳсон Ҷалолиён",
+     "ru": "Саидэҳсон Ҷалолиён",
+     "en": "Саидэҳсон Ҷалолиён"
     },
-    "durationSec": 2684,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-09-13-0135.mp3"
+    "durationSec": 2625,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-10-12-0138.mp3",
+    "date": "2021-10-12",
+    "guest": {
+     "name": "Саидэҳсон Ҷалолиён",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-136",
     "title": {
-     "tg": "Пресс Клуб бо Амир Исаев (қисми 1 ва 2 )",
-     "ru": "Пресс Клуб бо Амир Исаев (қисми 1 ва 2 )",
-     "en": "Пресс Клуб бо Амир Исаев (қисми 1 ва 2 )"
+     "tg": "Осим Орифпур",
+     "ru": "Осим Орифпур",
+     "en": "Осим Орифпур"
     },
-    "durationSec": 3238,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-09-25-0136.mp3"
+    "durationSec": 2673,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-11-15-0139.mp3",
+    "date": "2021-11-15",
+    "guest": {
+     "name": "Осим Орифпур",
+     "role": {
+      "tg": "Рӯзноманигор",
+      "ru": "Журналист",
+      "en": "Journalist"
+     }
+    }
    },
    {
     "id": "press-klub-137",
     "title": {
-     "tg": "\"Пресс-Клуб\" бо ҳузури Субҳон Аъзамзод (Қисми 1 ва 2)",
-     "ru": "\"Пресс-Клуб\" бо ҳузури Субҳон Аъзамзод (Қисми 1 ва 2)",
-     "en": "\"Пресс-Клуб\" бо ҳузури Субҳон Аъзамзод (Қисми 1 ва 2)"
+     "tg": "Заринаи Хушвахт",
+     "ru": "Заринаи Хушвахт",
+     "en": "Заринаи Хушвахт"
     },
-    "durationSec": 3507,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-10-02-0137.mp3"
+    "durationSec": 2933,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-11-23-0140.mp3",
+    "date": "2021-11-23",
+    "guest": {
+     "name": "Заринаи Хушвахт",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-138",
     "title": {
-     "tg": "\"Пресс-Клуб\" бо ҳузури Саидэҳсон Ҷалолиён (қисми 1 ва 2)",
-     "ru": "\"Пресс-Клуб\" бо ҳузури Саидэҳсон Ҷалолиён (қисми 1 ва 2)",
-     "en": "\"Пресс-Клуб\" бо ҳузури Саидэҳсон Ҷалолиён (қисми 1 ва 2)"
+     "tg": "Шамсулло Фозилов",
+     "ru": "Шамсулло Фозилов",
+     "en": "Шамсулло Фозилов"
     },
-    "durationSec": 2625,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-10-12-0138.mp3"
+    "durationSec": 3052,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-12-27-0141.mp3",
+    "date": "2021-12-27",
+    "guest": {
+     "name": "Шамсулло Фозилов",
+     "role": {
+      "tg": "Рӯзноманигор",
+      "ru": "Журналист",
+      "en": "Journalist"
+     }
+    }
    },
    {
     "id": "press-klub-139",
     "title": {
-     "tg": "\"Пресс-Клуб\" бо ҳузури рӯзноманигор Осим Орифпур",
-     "ru": "\"Пресс-Клуб\" бо ҳузури рӯзноманигор Осим Орифпур",
-     "en": "\"Пресс-Клуб\" бо ҳузури рӯзноманигор Осим Орифпур"
+     "tg": "Зураб Кокоев",
+     "ru": "Зураб Кокоев",
+     "en": "Зураб Кокоев"
     },
-    "durationSec": 2673,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-11-15-0139.mp3"
+    "durationSec": 2176,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-12-27-0142.mp3",
+    "date": "2021-12-27",
+    "guest": {
+     "name": "Зураб Кокоев",
+     "role": {
+      "tg": "Коргардони садо",
+      "ru": "Звукорежиссёр",
+      "en": "Sound director"
+     }
+    }
    },
    {
     "id": "press-klub-140",
     "title": {
-     "tg": "\"Пресс-Клуб\" - қисми 1 ва 2 бо Заринаи Хушвахт",
-     "ru": "\"Пресс-Клуб\" - қисми 1 ва 2 бо Заринаи Хушвахт",
-     "en": "\"Пресс-Клуб\" - қисми 1 ва 2 бо Заринаи Хушвахт"
+     "tg": "Баҳманёр Нодиров",
+     "ru": "Баҳманёр Нодиров",
+     "en": "Баҳманёр Нодиров"
     },
-    "durationSec": 2933,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-11-23-0140.mp3"
+    "durationSec": 2847,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2022-03-22-0143.mp3",
+    "date": "2022-03-22",
+    "guest": {
+     "name": "Баҳманёр Нодиров",
+     "parts": [
+      1,
+      2
+     ]
+    }
    },
    {
     "id": "press-klub-141",
     "title": {
-     "tg": "\"Пресс-Клуб\" бо рӯзноманигор Шамсулло Фозилов",
-     "ru": "\"Пресс-Клуб\" бо рӯзноманигор Шамсулло Фозилов",
-     "en": "\"Пресс-Клуб\" бо рӯзноманигор Шамсулло Фозилов"
-    },
-    "durationSec": 3052,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-12-27-0141.mp3"
-   },
-   {
-    "id": "press-klub-142",
-    "title": {
-     "tg": "\"Пресс-Клуб\" бо ҳузури коргардони садо Зураб Кокоев",
-     "ru": "\"Пресс-Клуб\" бо ҳузури коргардони садо Зураб Кокоев",
-     "en": "\"Пресс-Клуб\" бо ҳузури коргардони садо Зураб Кокоев"
-    },
-    "durationSec": 2176,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-12-27-0142.mp3"
-   },
-   {
-    "id": "press-klub-143",
-    "title": {
-     "tg": "\"Пресс Клуб\"- бо ҳузури Баҳманёр Нодиров (қисми 1 ва 2)",
-     "ru": "\"Пресс Клуб\"- бо ҳузури Баҳманёр Нодиров (қисми 1 ва 2)",
-     "en": "\"Пресс Клуб\"- бо ҳузури Баҳманёр Нодиров (қисми 1 ва 2)"
-    },
-    "durationSec": 2847,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2022-03-22-0143.mp3"
-   },
-   {
-    "id": "press-klub-144",
-    "title": {
-     "tg": "ПРЕСС КЛУБ бо Дилшод Алсамадов (9-10-уми апрели 2022)",
-     "ru": "ПРЕСС КЛУБ бо Дилшод Алсамадов (9-10-уми апрели 2022)",
-     "en": "ПРЕСС КЛУБ бо Дилшод Алсамадов (9-10-уми апрели 2022)"
+     "tg": "Дилшод Алсамадов",
+     "ru": "Дилшод Алсамадов",
+     "en": "Дилшод Алсамадов"
     },
     "durationSec": 3433,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2022-04-09-0144.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2022-04-09-0144.mp3",
+    "date": "2022-04-09",
+    "guest": {
+     "name": "Дилшод Алсамадов"
+    }
    }
   ],
   "rating": 0,
@@ -12007,7 +13019,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 1"
     },
     "durationSec": 317,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-14-0001.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-14-0001.mp3",
+    "date": "2017-11-14"
    },
    {
     "id": "moliyai-man-2",
@@ -12017,7 +13030,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 2"
     },
     "durationSec": 300,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-15-0002.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-15-0002.mp3",
+    "date": "2017-11-15"
    },
    {
     "id": "moliyai-man-3",
@@ -12027,7 +13041,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 3"
     },
     "durationSec": 217,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-16-0003.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-16-0003.mp3",
+    "date": "2017-11-16"
    },
    {
     "id": "moliyai-man-4",
@@ -12037,7 +13052,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 6"
     },
     "durationSec": 485,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-16-0004.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-16-0004.mp3",
+    "date": "2017-11-16"
    },
    {
     "id": "moliyai-man-5",
@@ -12047,7 +13063,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 4"
     },
     "durationSec": 389,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-17-0005.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-17-0005.mp3",
+    "date": "2017-11-17"
    },
    {
     "id": "moliyai-man-6",
@@ -12057,7 +13074,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 7"
     },
     "durationSec": 426,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-17-0006.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-17-0006.mp3",
+    "date": "2017-11-17"
    },
    {
     "id": "moliyai-man-7",
@@ -12067,7 +13085,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 8"
     },
     "durationSec": 421,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-18-0007.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-18-0007.mp3",
+    "date": "2017-11-18"
    },
    {
     "id": "moliyai-man-8",
@@ -12077,7 +13096,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 9"
     },
     "durationSec": 397,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-18-0008.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-18-0008.mp3",
+    "date": "2017-11-18"
    },
    {
     "id": "moliyai-man-9",
@@ -12087,7 +13107,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 10"
     },
     "durationSec": 300,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-19-0009.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-19-0009.mp3",
+    "date": "2017-11-19"
    },
    {
     "id": "moliyai-man-10",
@@ -12097,7 +13118,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 11"
     },
     "durationSec": 199,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-20-0010.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-20-0010.mp3",
+    "date": "2017-11-20"
    },
    {
     "id": "moliyai-man-11",
@@ -12107,7 +13129,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 12"
     },
     "durationSec": 265,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-21-0011.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-21-0011.mp3",
+    "date": "2017-11-21"
    },
    {
     "id": "moliyai-man-12",
@@ -12117,7 +13140,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 15"
     },
     "durationSec": 244,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-01-01-0012.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-01-01-0012.mp3",
+    "date": "2018-01-01"
    },
    {
     "id": "moliyai-man-13",
@@ -12127,7 +13151,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 16"
     },
     "durationSec": 421,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-01-02-0013.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-01-02-0013.mp3",
+    "date": "2018-01-02"
    },
    {
     "id": "moliyai-man-14",
@@ -12137,7 +13162,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 18"
     },
     "durationSec": 251,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-01-04-0014.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-01-04-0014.mp3",
+    "date": "2018-01-04"
    },
    {
     "id": "moliyai-man-15",
@@ -12147,7 +13173,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 18"
     },
     "durationSec": 252,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-01-0015.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-01-0015.mp3",
+    "date": "2018-02-01"
    },
    {
     "id": "moliyai-man-16",
@@ -12157,7 +13184,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 19"
     },
     "durationSec": 224,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-02-0016.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-02-0016.mp3",
+    "date": "2018-02-02"
    },
    {
     "id": "moliyai-man-17",
@@ -12167,7 +13195,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 20"
     },
     "durationSec": 331,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-03-0017.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-03-0017.mp3",
+    "date": "2018-02-03"
    },
    {
     "id": "moliyai-man-18",
@@ -12177,7 +13206,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 21"
     },
     "durationSec": 484,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-04-0018.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-04-0018.mp3",
+    "date": "2018-02-04"
    },
    {
     "id": "moliyai-man-19",
@@ -12187,7 +13217,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 22"
     },
     "durationSec": 526,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-05-0019.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-05-0019.mp3",
+    "date": "2018-02-05"
    },
    {
     "id": "moliyai-man-20",
@@ -12197,7 +13228,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 23"
     },
     "durationSec": 461,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-07-0020.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-07-0020.mp3",
+    "date": "2018-02-07"
    },
    {
     "id": "moliyai-man-21",
@@ -12207,7 +13239,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 24"
     },
     "durationSec": 407,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-08-0021.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-08-0021.mp3",
+    "date": "2018-02-08"
    },
    {
     "id": "moliyai-man-22",
@@ -12217,7 +13250,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 25"
     },
     "durationSec": 300,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-08-0022.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-08-0022.mp3",
+    "date": "2018-02-08"
    },
    {
     "id": "moliyai-man-23",
@@ -12227,7 +13261,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 26"
     },
     "durationSec": 275,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-09-0023.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-09-0023.mp3",
+    "date": "2018-02-09"
    },
    {
     "id": "moliyai-man-24",
@@ -12237,7 +13272,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 27"
     },
     "durationSec": 255,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-10-0024.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-10-0024.mp3",
+    "date": "2018-02-10"
    },
    {
     "id": "moliyai-man-25",
@@ -12247,7 +13283,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 28"
     },
     "durationSec": 150,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-11-0025.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-11-0025.mp3",
+    "date": "2018-02-11"
    },
    {
     "id": "moliyai-man-26",
@@ -12257,7 +13294,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 31"
     },
     "durationSec": 343,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-14-0026.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-14-0026.mp3",
+    "date": "2018-02-14"
    },
    {
     "id": "moliyai-man-27",
@@ -12267,7 +13305,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 32"
     },
     "durationSec": 291,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-15-0027.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-15-0027.mp3",
+    "date": "2018-02-15"
    },
    {
     "id": "moliyai-man-28",
@@ -12277,7 +13316,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 34"
     },
     "durationSec": 244,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-17-0028.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-17-0028.mp3",
+    "date": "2018-02-17"
    },
    {
     "id": "moliyai-man-29",
@@ -12287,7 +13327,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 35"
     },
     "durationSec": 226,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-18-0029.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-18-0029.mp3",
+    "date": "2018-02-18"
    },
    {
     "id": "moliyai-man-30",
@@ -12297,7 +13338,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 36"
     },
     "durationSec": 128,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-20-0030.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-20-0030.mp3",
+    "date": "2018-02-20"
    },
    {
     "id": "moliyai-man-31",
@@ -12307,7 +13349,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 37"
     },
     "durationSec": 251,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-21-0031.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-21-0031.mp3",
+    "date": "2018-02-21"
    },
    {
     "id": "moliyai-man-32",
@@ -12317,7 +13360,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 38"
     },
     "durationSec": 313,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-22-0032.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-22-0032.mp3",
+    "date": "2018-02-22"
    },
    {
     "id": "moliyai-man-33",
@@ -12327,7 +13371,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 39"
     },
     "durationSec": 167,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-23-0033.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-23-0033.mp3",
+    "date": "2018-02-23"
    },
    {
     "id": "moliyai-man-34",
@@ -12337,7 +13382,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 40"
     },
     "durationSec": 258,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-25-0034.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-25-0034.mp3",
+    "date": "2018-02-25"
    },
    {
     "id": "moliyai-man-35",
@@ -12347,7 +13393,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 41"
     },
     "durationSec": 358,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-01-0035.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-01-0035.mp3",
+    "date": "2018-03-01"
    },
    {
     "id": "moliyai-man-36",
@@ -12357,7 +13404,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 42"
     },
     "durationSec": 240,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-02-0036.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-02-0036.mp3",
+    "date": "2018-03-02"
    },
    {
     "id": "moliyai-man-37",
@@ -12367,7 +13415,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 43"
     },
     "durationSec": 236,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-03-0037.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-03-0037.mp3",
+    "date": "2018-03-03"
    },
    {
     "id": "moliyai-man-38",
@@ -12377,7 +13426,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 44"
     },
     "durationSec": 385,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-04-0038.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-04-0038.mp3",
+    "date": "2018-03-04"
    },
    {
     "id": "moliyai-man-39",
@@ -12387,7 +13437,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 45"
     },
     "durationSec": 280,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-05-0039.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-05-0039.mp3",
+    "date": "2018-03-05"
    },
    {
     "id": "moliyai-man-40",
@@ -12397,7 +13448,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 46"
     },
     "durationSec": 238,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-05-0040.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-05-0040.mp3",
+    "date": "2018-03-05"
    },
    {
     "id": "moliyai-man-41",
@@ -12407,7 +13459,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 47"
     },
     "durationSec": 396,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-09-0041.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-09-0041.mp3",
+    "date": "2018-03-09"
    },
    {
     "id": "moliyai-man-42",
@@ -12417,7 +13470,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 48"
     },
     "durationSec": 278,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-10-0042.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-10-0042.mp3",
+    "date": "2018-03-10"
    },
    {
     "id": "moliyai-man-43",
@@ -12427,7 +13481,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 49"
     },
     "durationSec": 331,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-12-0043.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-12-0043.mp3",
+    "date": "2018-03-12"
    },
    {
     "id": "moliyai-man-44",
@@ -12437,7 +13492,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 50"
     },
     "durationSec": 135,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-14-0044.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-14-0044.mp3",
+    "date": "2018-03-14"
    },
    {
     "id": "moliyai-man-45",
@@ -12447,7 +13503,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 51"
     },
     "durationSec": 288,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-15-0045.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-15-0045.mp3",
+    "date": "2018-03-15"
    },
    {
     "id": "moliyai-man-46",
@@ -12457,7 +13514,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 52"
     },
     "durationSec": 282,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-15-0046.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-15-0046.mp3",
+    "date": "2018-03-15"
    },
    {
     "id": "moliyai-man-47",
@@ -12467,7 +13525,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 53"
     },
     "durationSec": 328,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-16-0047.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-16-0047.mp3",
+    "date": "2018-03-16"
    },
    {
     "id": "moliyai-man-48",
@@ -12477,7 +13536,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 54"
     },
     "durationSec": 162,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-17-0048.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-17-0048.mp3",
+    "date": "2018-03-17"
    },
    {
     "id": "moliyai-man-49",
@@ -12487,7 +13547,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 55"
     },
     "durationSec": 242,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-18-0049.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-18-0049.mp3",
+    "date": "2018-03-18"
    },
    {
     "id": "moliyai-man-50",
@@ -12497,7 +13558,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 56"
     },
     "durationSec": 262,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-19-0050.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-19-0050.mp3",
+    "date": "2018-03-19"
    },
    {
     "id": "moliyai-man-51",
@@ -12507,7 +13569,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 57"
     },
     "durationSec": 324,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-20-0051.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-20-0051.mp3",
+    "date": "2018-03-20"
    },
    {
     "id": "moliyai-man-52",
@@ -12517,7 +13580,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 58"
     },
     "durationSec": 219,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-21-0052.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-21-0052.mp3",
+    "date": "2018-03-21"
    },
    {
     "id": "moliyai-man-53",
@@ -12527,7 +13591,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 59"
     },
     "durationSec": 296,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-22-0053.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-22-0053.mp3",
+    "date": "2018-03-22"
    },
    {
     "id": "moliyai-man-54",
@@ -12537,7 +13602,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 60"
     },
     "durationSec": 321,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-23-0054.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-23-0054.mp3",
+    "date": "2018-03-23"
    },
    {
     "id": "moliyai-man-55",
@@ -12547,7 +13613,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 61"
     },
     "durationSec": 344,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-24-0055.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-24-0055.mp3",
+    "date": "2018-03-24"
    },
    {
     "id": "moliyai-man-56",
@@ -12557,7 +13624,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 62"
     },
     "durationSec": 250,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-25-0056.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-25-0056.mp3",
+    "date": "2018-03-25"
    },
    {
     "id": "moliyai-man-57",
@@ -12567,7 +13635,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 63"
     },
     "durationSec": 424,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-26-0057.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-26-0057.mp3",
+    "date": "2018-03-26"
    },
    {
     "id": "moliyai-man-58",
@@ -12577,7 +13646,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 64"
     },
     "durationSec": 383,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-27-0058.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-27-0058.mp3",
+    "date": "2018-03-27"
    },
    {
     "id": "moliyai-man-59",
@@ -12587,7 +13657,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 65"
     },
     "durationSec": 300,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-28-0059.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-28-0059.mp3",
+    "date": "2018-03-28"
    },
    {
     "id": "moliyai-man-60",
@@ -12597,7 +13668,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 30"
     },
     "durationSec": 252,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2019-02-13-0060.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2019-02-13-0060.mp3",
+    "date": "2019-02-13"
    },
    {
     "id": "moliyai-man-61",
@@ -12607,7 +13679,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман (1). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ"
     },
     "durationSec": 317,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-01-0061.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-01-0061.mp3",
+    "date": "2020-11-01"
    },
    {
     "id": "moliyai-man-62",
@@ -12617,7 +13690,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман (2). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ"
     },
     "durationSec": 300,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-02-0062.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-02-0062.mp3",
+    "date": "2020-11-02"
    },
    {
     "id": "moliyai-man-63",
@@ -12627,7 +13701,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман (3). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ"
     },
     "durationSec": 217,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-03-0063.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-03-0063.mp3",
+    "date": "2020-11-03"
    },
    {
     "id": "moliyai-man-64",
@@ -12637,7 +13712,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман (4). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ"
     },
     "durationSec": 252,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-04-0064.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-04-0064.mp3",
+    "date": "2020-11-04"
    },
    {
     "id": "moliyai-man-65",
@@ -12647,7 +13723,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман (6). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват"
     },
     "durationSec": 331,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-06-0065.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-06-0065.mp3",
+    "date": "2020-11-06"
    },
    {
     "id": "moliyai-man-66",
@@ -12657,7 +13734,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман (7). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват"
     },
     "durationSec": 484,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-07-0066.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-07-0066.mp3",
+    "date": "2020-11-07"
    },
    {
     "id": "moliyai-man-67",
@@ -12667,7 +13745,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман (8). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват"
     },
     "durationSec": 526,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-08-0067.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-08-0067.mp3",
+    "date": "2020-11-08"
    },
    {
     "id": "moliyai-man-68",
@@ -12677,7 +13756,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман (9). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват"
     },
     "durationSec": 461,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-09-0068.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-09-0068.mp3",
+    "date": "2020-11-09"
    },
    {
     "id": "moliyai-man-69",
@@ -12687,7 +13767,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман (10). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват"
     },
     "durationSec": 407,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-10-0069.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-10-0069.mp3",
+    "date": "2020-11-10"
    },
    {
     "id": "moliyai-man-70",
@@ -12697,7 +13778,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман (11). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват"
     },
     "durationSec": 300,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-11-0070.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-11-0070.mp3",
+    "date": "2020-11-11"
    },
    {
     "id": "moliyai-man-71",
@@ -12707,7 +13789,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман (12). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват"
     },
     "durationSec": 275,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-11-0071.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-11-0071.mp3",
+    "date": "2020-11-11"
    },
    {
     "id": "moliyai-man-72",
@@ -12717,7 +13800,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман (13). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват"
     },
     "durationSec": 255,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-13-0072.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-13-0072.mp3",
+    "date": "2020-11-13"
    },
    {
     "id": "moliyai-man-73",
@@ -12727,7 +13811,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман (14). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват"
     },
     "durationSec": 150,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-14-0073.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-14-0073.mp3",
+    "date": "2020-11-14"
    },
    {
     "id": "moliyai-man-74",
@@ -12737,7 +13822,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман (15). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват"
     },
     "durationSec": 346,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-15-0074.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-15-0074.mp3",
+    "date": "2020-11-15"
    },
    {
     "id": "moliyai-man-75",
@@ -12747,7 +13833,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 5"
     },
     "durationSec": 460,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2021-07-14-0075.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2021-07-14-0075.mp3",
+    "date": "2021-07-14"
    },
    {
     "id": "moliyai-man-76",
@@ -12757,7 +13844,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 17"
     },
     "durationSec": 128,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2021-07-29-0076.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2021-07-29-0076.mp3",
+    "date": "2021-07-29"
    },
    {
     "id": "moliyai-man-77",
@@ -12767,7 +13855,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 33"
     },
     "durationSec": 184,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2021-08-05-0077.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2021-08-05-0077.mp3",
+    "date": "2021-08-05"
    },
    {
     "id": "moliyai-man-78",
@@ -12777,7 +13866,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 29"
     },
     "durationSec": 173,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2021-08-12-0078.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2021-08-12-0078.mp3",
+    "date": "2021-08-12"
    },
    {
     "id": "moliyai-man-79",
@@ -12787,7 +13877,8 @@ export const generatedWorks: Work[] = [
      "en": "Молияи ман 66"
     },
     "durationSec": 235,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2021-08-21-0079.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2021-08-21-0079.mp3",
+    "date": "2021-08-21"
    }
   ],
   "rating": 0,
@@ -12835,7 +13926,8 @@ export const generatedWorks: Work[] = [
      "en": "Пайроха-5-12-12-2021"
     },
     "durationSec": 118,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/payrokha-kudakona/2021-12-11-0001.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/payrokha-kudakona/2021-12-11-0001.mp3",
+    "date": "2021-12-11"
    },
    {
     "id": "payrokha-2",
@@ -12845,7 +13937,8 @@ export const generatedWorks: Work[] = [
      "en": "Пайроха-2-12-12-2021"
     },
     "durationSec": 244,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/payrokha-kudakona/2021-12-12-0002.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/payrokha-kudakona/2021-12-12-0002.mp3",
+    "date": "2021-12-12"
    },
    {
     "id": "payrokha-3",
@@ -12855,7 +13948,8 @@ export const generatedWorks: Work[] = [
      "en": "Пайроха-1-13-12-2021"
     },
     "durationSec": 308,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/payrokha-kudakona/2021-12-13-0003.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/payrokha-kudakona/2021-12-13-0003.mp3",
+    "date": "2021-12-13"
    },
    {
     "id": "payrokha-4",
@@ -12865,7 +13959,8 @@ export const generatedWorks: Work[] = [
      "en": "Пайроха-3-13-12-2021"
     },
     "durationSec": 201,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/payrokha-kudakona/2021-12-13-0004.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/payrokha-kudakona/2021-12-13-0004.mp3",
+    "date": "2021-12-13"
    },
    {
     "id": "payrokha-5",
@@ -12875,7 +13970,8 @@ export const generatedWorks: Work[] = [
      "en": "Пайроха-4-13-12-2021"
     },
     "durationSec": 114,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/payrokha-kudakona/2021-12-13-0005.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/payrokha-kudakona/2021-12-13-0005.mp3",
+    "date": "2021-12-13"
    },
    {
     "id": "payrokha-6",
@@ -12885,7 +13981,8 @@ export const generatedWorks: Work[] = [
      "en": "Пайроха-6-14-12-2021"
     },
     "durationSec": 139,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/payrokha-kudakona/2021-12-14-0006.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/payrokha-kudakona/2021-12-14-0006.mp3",
+    "date": "2021-12-14"
    },
    {
     "id": "payrokha-7",
@@ -12895,7 +13992,8 @@ export const generatedWorks: Work[] = [
      "en": "Пайроха-7-14-12-2021"
     },
     "durationSec": 110,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/payrokha-kudakona/2021-12-14-0007.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/payrokha-kudakona/2021-12-14-0007.mp3",
+    "date": "2021-12-14"
    },
    {
     "id": "payrokha-8",
@@ -12905,7 +14003,8 @@ export const generatedWorks: Work[] = [
      "en": "Пайроха-8-14-12-2021"
     },
     "durationSec": 118,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/payrokha-kudakona/2021-12-14-0008.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/payrokha-kudakona/2021-12-14-0008.mp3",
+    "date": "2021-12-14"
    },
    {
     "id": "payrokha-9",
@@ -12915,7 +14014,8 @@ export const generatedWorks: Work[] = [
      "en": "Пайроха-9-14-12-2021"
     },
     "durationSec": 87,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/payrokha-kudakona/2021-12-14-0009.mp3"
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/payrokha-kudakona/2021-12-14-0009.mp3",
+    "date": "2021-12-14"
    }
   ],
   "rating": 0,
@@ -13395,4 +14495,20 @@ export const generatedCollections: Collection[] = [
    "motif": "waves"
   }
  }
+];
+
+/** Files left out as exact duplicates (a saved copy that still lists them is not hand-edited). */
+export const generatedRetiredAudio: string[] = [
+ "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/025.mp3",
+ "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/027.mp3",
+ "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/029.mp3",
+ "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/031.mp3",
+ "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/033.mp3",
+ "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/035.mp3",
+ "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/artur-konan-doyl-sherlok-kholms/037.mp3",
+ "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sultoni-hamad-ahmad-zohir-va-musiqii-gharb/006.mp3",
+ "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sultoni-hamad-ahmad-zohir-va-musiqii-gharb/008.mp3",
+ "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-06-23-0028.mp3",
+ "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-02-15-0051.mp3",
+ "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-06-12-0094.mp3"
 ];

@@ -1,6 +1,7 @@
 import { LuDownload, LuInfo, LuPause, LuPlay, LuStar } from 'react-icons/lu';
 import { AddToPlaylist } from '../components/AddToPlaylist';
 import { AudioCard } from '../components/AudioCard';
+import { GuestList } from '../components/GuestList';
 import { Cover } from '../components/Cover';
 import { EmptyState, FavoriteButton, Reveal, WaveBars } from '../components/ui';
 import { useI18n } from '../context/I18nContext';
@@ -32,6 +33,7 @@ export default function WorkPage({ id }: { id: string }) {
     );
 
   const playable = isPlayable(work);
+  const hasGuests = work.chapters.some((c) => c.guest);
   const current = player.isCurrent(work.id);
   const playing = current && player.playing;
   const pos = lib.getPosition(work.id);
@@ -120,6 +122,8 @@ export default function WorkPage({ id }: { id: string }) {
         </div>
       </header>
 
+      {hasGuests && <GuestList work={work} />}
+
       {/* About + contents */}
       <Reveal className="light mt-24 py-20 sm:py-24">
         <div className="wrap grid grid-cols-1 gap-16 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-24">
@@ -132,7 +136,7 @@ export default function WorkPage({ id }: { id: string }) {
               </blockquote>
             )}
           </div>
-          <div>
+          {!hasGuests && <div>
             <h2 className="text-sm text-ink/50">
               {t.work.chapters} <span className="tabular-nums">({work.chapters.length})</span>
             </h2>
@@ -159,7 +163,7 @@ export default function WorkPage({ id }: { id: string }) {
                     {c.audio && (
                       <a
                         href={c.audio}
-                        download={`sado-khona-demo-${work.id}-${i + 1}.mp3`}
+                        download={`sado-khona-${work.id}-${i + 1}.mp3`}
                         onClick={() => lib.addDownload(work.id, i)}
                         aria-label={`${t.work.download}: ${l(c.title)}`}
                         title={t.work.download}
@@ -172,9 +176,10 @@ export default function WorkPage({ id }: { id: string }) {
                 );
               })}
             </ol>
-          </div>
+          </div>}
         </div>
       </Reveal>
+
 
       {/* Author */}
       {author && (

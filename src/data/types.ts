@@ -46,8 +46,22 @@ export interface Chapter {
   title: L10n;
   /** Nominal length of the full chapter in the finished audiobook (seconds). */
   durationSec: number;
-  /** Relative URL of the playable file, only when audioStatus = 'demo'. */
+  /** URL of the playable file (R2 for real recordings, a relative path for test sounds). */
   audio?: string;
+  /** Broadcast date (programmes). */
+  date?: string;
+  /** Interview programmes (Press Club): the guest of this episode. */
+  guest?: Guest;
+}
+
+export interface Guest {
+  name: string;
+  /** Short note, e.g. "journalist". */
+  role?: L10n;
+  /** Photo URL; until there is one, the site shows the guest's initials. */
+  photo?: string;
+  /** Parts of the original broadcast contained in this file, e.g. [1, 2]. */
+  parts?: number[];
 }
 
 export interface Author {

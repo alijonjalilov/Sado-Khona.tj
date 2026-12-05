@@ -15,12 +15,47 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from catalog_meta import AUTHORS, BOOKS, PROGRAMS, BOOK_SOURCE, NARRATOR, COLLECTIONS, L  # noqa: E402
 
+GUEST_SHOWS = {'press-klub'}
+# Guest name -> photo URL (fill in when photos are uploaded).
+GUEST_PHOTOS = {}
+
 OUT = os.path.join(os.path.dirname(__file__), '..', 'src', 'data', 'catalog.generated.ts')
 
 
 def clean(t):
     t = html.unescape(t or '').replace('\xa0', ' ')
     return re.sub(r'\s+', ' ', t).strip()
+
+
+LAT2CYR = str.maketrans({'C': 'С', 'c': 'с'})
+ROLES = {
+    'рӯзноманигор': {'tg': 'Рӯзноманигор', 'ru': 'Журналист', 'en': 'Journalist'},
+    'коргардони садо': {'tg': 'Коргардони садо', 'ru': 'Звукорежиссёр', 'en': 'Sound director'},
+}
+
+
+def parse_guest(title):
+    """'"Пресс Клуб"- бо ҳузури Ворис (қисми 1 ва 2)' -> {'name': 'Ворис', 'parts': [1, 2]}"""
+    t = clean(title)
+    parts = []
+    m = re.search(r'қисми\s*([\d,\sва]+)', t, re.I)
+    if m:
+        parts = [int(n) for n in re.findall(r'\d+', m.group(1))]
+    t = re.sub(r'\((?:[^()]*қисми[^()]*|[^()]*\d{4}[^()]*)\)', '', t, flags=re.I)  # (қисми 1 ва 2), (9-10-уми апрели 2022)
+    t = re.sub(r'қисми\s*[\d,\sва]+', '', t, flags=re.I)
+    t = re.sub(r'НАШРИ\s*№\s*\d+', '', t)
+    m = re.search(r'\bбо\s+(?:ҳузури\s+)?(.+)$', t)
+    name = (m.group(1) if m else t).strip(' -–"«»')
+    role = None
+    for k, v in ROLES.items():
+        if name.lower().startswith(k + ' '):
+            name, role = name[len(k) + 1:], v
+    g = {'name': re.sub(r'\s+', ' ', name.translate(LAT2CYR)).strip()}
+    if role:
+        g['role'] = role
+    if parts:
+        g['parts'] = parts
+    return g
 
 
 def main(r2_path, cat_path):
@@ -32,12 +67,24 @@ def main(r2_path, cat_path):
             by_folder.setdefault(x['folder'], []).append(x)
 
     works = []
+    retired = []
     unknown = sorted(set(by_folder) - set(BOOKS) - set(PROGRAMS))
     if unknown:
         print('No metadata for (skipped):', *unknown, sep='\n  ')
 
     def build(folder, wid, author, title, cat, moods, cover, short, editors, kind):
         items = sorted(by_folder[folder], key=lambda x: (x['order'], x['date']))
+        # The feed has a few files published twice (same size, same length): keep one.
+        seen, unique = set(), []
+        for x in items:
+            meta = titles.get(x['guid'], {})
+            sig = (meta.get('size_bytes'), x.get('duration_sec'), clean(meta.get('title') or x['title']))
+            if meta.get('size_bytes') and sig in seen:
+                retired.append(x['url'])
+                continue
+            seen.add(sig)
+            unique.append(x)
+        items = unique
         chapters = []
         for i, x in enumerate(items, 1):
             if kind == 'audiobook':
@@ -46,7 +93,16 @@ def main(r2_path, cat_path):
             else:
                 raw = clean(titles.get(x['guid'], {}).get('title') or x['title'])
                 t = L(raw, raw, raw)
-            chapters.append({'id': f'{wid}-{i}', 'title': t, 'durationSec': int(x.get('duration_sec') or 0), 'audio': x['url']})
+            ch = {'id': f'{wid}-{i}', 'title': t, 'durationSec': int(x.get('duration_sec') or 0), 'audio': x['url']}
+            if kind == 'podcast':
+                ch['date'] = x['date']
+            if wid in GUEST_SHOWS:
+                g = parse_guest(titles.get(x['guid'], {}).get('title') or x['title'])
+                if g['name'] in GUEST_PHOTOS:
+                    g['photo'] = GUEST_PHOTOS[g['name']]
+                ch['guest'] = g
+                ch['title'] = L(g['name'], g['name'], g['name'])
+            chapters.append(ch)
         total = sum(c['durationSec'] for c in chapters)
         w = {
             'id': wid, 'type': kind, 'title': title, 'coverTitle': title['tg'], 'authorId': author,
@@ -84,7 +140,9 @@ def main(r2_path, cat_path):
         "import type { Author, Collection, Work } from './types';\n\n"
         f"export const generatedWorks: Work[] = {dump(works)};\n\n"
         f"export const generatedAuthors: Author[] = {dump(authors)};\n\n"
-        f"export const generatedCollections: Collection[] = {dump(collections)};\n"
+        f"export const generatedCollections: Collection[] = {dump(collections)};\n\n"
+        "/** Files left out as exact duplicates (a saved copy that still lists them is not hand-edited). */\n"
+        f"export const generatedRetiredAudio: string[] = {dump(retired)};\n"
     )
     open(OUT, 'w', encoding='utf-8').write(src)
     eps = sum(len(w['chapters']) for w in works)

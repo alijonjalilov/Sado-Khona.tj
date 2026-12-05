@@ -68,7 +68,9 @@ const ru: Dict = {
   work: {
     about: 'О произведении', chapters: 'Содержание', author: 'Об авторе', similar: 'Похожее', voice: 'Голос',
     resume: 'Продолжить с', listen: 'Слушать', notFound: 'Произведение не найдено.', chapterDemo: 'демо',
-    download: 'Скачать демо-звук',
+    download: 'Скачать',
+    guests: 'Гости программы', guestsFind: 'Найти гостя', guestsNone: 'Такого гостя нет.',
+    part: 'Часть {n}', parts: 'Части {n}', and: 'и',
   },
   discover: {
     title: 'Discover', intro: 'Не знаете, что послушать? Начните со времени или настроения.',

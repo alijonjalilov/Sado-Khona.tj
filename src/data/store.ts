@@ -13,6 +13,7 @@ import { load, save } from '../lib/storage';
 import { authors } from './authors';
 import { curatedCollections, rebuildMoodCollections } from './collections';
 import type { Author, Collection, L10n, Lang } from './types';
+import { generatedRetiredAudio } from './catalog.generated';
 import { bindSite, DEFAULT_SITE, type SiteSettings } from './site';
 import { works } from './works';
 
@@ -166,9 +167,10 @@ function mergeNewUploads(s: ContentState): ContentState {
   const saved = new Map(s.works.map((w) => [w.id, w]));
   const works = s.works.map((w) => {
     const fresh = SEED.works.find((x) => x.id === w.id);
-    if (!fresh || fresh.chapters.length <= w.chapters.length) return w;
-    const freshAudio = new Set(fresh.chapters.map((c) => c.audio));
+    if (!fresh) return w;
+    const freshAudio = new Set([...fresh.chapters.map((c) => c.audio), ...generatedRetiredAudio]);
     if (!w.chapters.every((c) => !c.audio || freshAudio.has(c.audio))) return w; // admin changed the parts by hand
+    if (JSON.stringify(w.chapters) === JSON.stringify(fresh.chapters)) return w;
     return { ...w, chapters: clone(fresh.chapters), durationMin: fresh.durationMin, sessionMin: fresh.sessionMin, addedAt: fresh.addedAt };
   });
   const added = SEED.works.filter((x) => !saved.has(x.id) && !known.has(x.id));
