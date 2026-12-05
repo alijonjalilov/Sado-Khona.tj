@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { LuPause, LuPlay, LuSearch } from 'react-icons/lu';
+import { LuPlay, LuSearch } from 'react-icons/lu';
 import { useI18n } from '../context/I18nContext';
 import { usePlayer } from '../context/PlayerContext';
 import { isPlayable } from '../data/works';
@@ -13,19 +13,17 @@ const initials = (name: string) =>
 
 const date = (d?: string) => (d ? d.split('-').reverse().join('.') : '');
 
-/** Guest photo in the site's arch frame; initials until a photo is added. */
-function GuestPortrait({ ch }: { ch: Chapter }) {
+/** Small round avatar: the guest's photo, or initials until a photo is added. */
+function GuestAvatar({ ch, on }: { ch: Chapter; on: boolean }) {
   const g = ch.guest!;
   return (
-    <div className="relative aspect-[4/5] w-full overflow-hidden bg-graphite" style={{ clipPath: 'url(#guest-arch)' }}>
+    <span className={`relative inline-flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-full bg-graphite ring-1 transition-colors ${on ? 'ring-red-soft' : 'ring-cream/10 group-hover:ring-cream/40'}`}>
       {g.photo ? (
-        <img src={g.photo} alt="" loading="lazy" className="h-full w-full object-cover grayscale transition-[filter] duration-500 group-hover:grayscale-0" />
+        <img src={g.photo} alt="" loading="lazy" className="h-full w-full object-cover" />
       ) : (
-        <span className="flex h-full w-full items-end justify-center pb-[18%] font-serif text-[clamp(2.2rem,5vw,3.2rem)] text-cream/25" aria-hidden="true">
-          {initials(g.name)}
-        </span>
+        <span className="font-serif text-[1.05rem] text-cream/45" aria-hidden="true">{initials(g.name)}</span>
       )}
-    </div>
+    </span>
   );
 }
 
@@ -69,43 +67,34 @@ export function GuestList({ work }: { work: Work }) {
         </label>
       </div>
 
-      <svg width="0" height="0" className="absolute" aria-hidden="true">
-        <clipPath id="guest-arch" clipPathUnits="objectBoundingBox">
-          <path d="M0 1 V0.36 C0 0.2 0.24 0.11 0.5 0 C0.76 0.11 1 0.2 1 0.36 V1 Z" />
-        </clipPath>
-      </svg>
       {list.length === 0 ? (
         <p className="mt-10 font-serif text-xl text-cream/60">{t.work.guestsNone}</p>
       ) : (
-        <ul className="mt-10 grid grid-cols-2 gap-x-5 gap-y-10 sm:grid-cols-3 sm:gap-x-8 lg:grid-cols-4 xl:grid-cols-5">
+        <ul className="mt-8 grid grid-cols-1 gap-x-10 md:grid-cols-2 xl:grid-cols-3">
           {list.map(({ c, i }) => {
             const on = current && player.chapterIndex === i;
             const g = c.guest!;
-            const meta = [partsLabel(g.parts), formatDuration(Math.round(c.durationSec / 60), t)].filter(Boolean).join(' · ');
+            const meta = [date(c.date), partsLabel(g.parts), formatDuration(Math.round(c.durationSec / 60), t)].filter(Boolean).join(' · ');
             return (
-              <li key={c.id}>
+              <li key={c.id} className="border-t border-cream/10">
                 <button
                   type="button"
                   disabled={!playable}
                   onClick={() => (on ? player.toggle() : player.play(work, i, 0))}
                   aria-label={`${on && player.playing ? t.common.pause : t.common.play}: ${g.name}`}
-                  className="group block w-full text-left disabled:cursor-default"
+                  className="group flex w-full items-center gap-4 py-3.5 text-left disabled:cursor-default"
                 >
-                  <div className="relative">
-                    <GuestPortrait ch={c} />
-                    {playable && (
-                      <span className={`absolute bottom-3 right-3 inline-flex h-10 w-10 items-center justify-center rounded-full transition-all duration-300 ${on ? 'bg-red text-paper' : 'bg-cream text-ink opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100'}`}>
-                        {on && player.playing ? <LuPause size={16} /> : <LuPlay size={16} className="translate-x-[1px]" />}
-                      </span>
-                    )}
-                  </div>
-                  <p className={`mt-4 font-serif text-[1.2rem] leading-snug ${on ? 'text-red-soft' : 'group-hover:underline group-hover:underline-offset-4'}`}>
-                    {on && <WaveBars active={player.playing} className="mr-2 text-red-soft" />}
-                    {g.name}
-                  </p>
-                  {g.role && <p className="mt-0.5 text-[0.8rem] text-cream/60">{l(g.role)}</p>}
-                  <p className="mt-1.5 text-[0.75rem] tabular-nums text-cream/45">{date(c.date)}</p>
-                  {meta && <p className="text-[0.75rem] text-cream/45">{meta}</p>}
+                  <GuestAvatar ch={c} on={on} />
+                  <span className="min-w-0 flex-1">
+                    <span className={`block truncate font-serif text-[1.1rem] leading-snug ${on ? 'text-red-soft' : 'group-hover:underline group-hover:underline-offset-4'}`}>{g.name}</span>
+                    {g.role && <span className="block truncate text-[0.78rem] text-cream/60">{l(g.role)}</span>}
+                    <span className="block truncate text-[0.75rem] tabular-nums text-cream/45">{meta}</span>
+                  </span>
+                  {playable && (
+                    <span className={`inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full transition-colors ${on ? 'bg-red text-paper' : 'border border-cream/20 text-cream/70 group-hover:border-cream group-hover:text-cream'}`}>
+                      {on && player.playing ? <WaveBars active className="text-paper" /> : <LuPlay size={14} className="translate-x-[1px]" />}
+                    </span>
+                  )}
                 </button>
               </li>
             );
