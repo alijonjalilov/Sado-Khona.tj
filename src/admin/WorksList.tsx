@@ -10,7 +10,7 @@ import { Link, setQuery, useLocation } from '../lib/router';
 import { useAdmin } from './AdminApp';
 import { btnPrimary, input, PageHead, useConfirm } from './ui';
 
-export const TYPE_RU: Record<ContentType, string> = { audiobook: 'Аудиокнига', podcast: 'Подкаст', lecture: 'Лекция', story: 'Аудиоистория' };
+export const TYPE_RU: Record<ContentType, string> = { audiobook: 'Аудиокнига', podcast: 'Подкаст', story: 'Аудиоистория' };
 
 export function WorksList() {
   useI18n();
@@ -42,7 +42,7 @@ export function WorksList() {
     <>
       <PageHead
         title="Материалы"
-        sub={`Аудиокниги, подкасты, лекции и аудиоистории — ${works.length}`}
+        sub={`Аудиокниги и подкасты — ${works.length}`}
         actions={
           <Link to="/admin/works/new" className={btnPrimary}>
             <LuPlus size={16} /> Добавить материал
@@ -56,7 +56,7 @@ export function WorksList() {
           <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Название или автор" className={`${input} pl-9`} />
         </label>
         <div className="scroll-row gap-1.5 pb-0">
-          {([null, 'audiobook', 'podcast', 'lecture', 'story'] as (ContentType | null)[]).map((tp) => (
+          {([null, 'audiobook', 'podcast', 'story'] as (ContentType | null)[]).map((tp) => (
             <button key={tp ?? 'all'} type="button" aria-pressed={type === tp} onClick={() => setQuery({ type: tp })} className="chip h-9 shrink-0 text-[0.82rem]">
               {tp ? TYPE_RU[tp] : 'Все'}
             </button>

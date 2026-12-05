@@ -1,7 +1,7 @@
 export type Lang = 'tg' | 'ru' | 'en';
 export type L10n = Record<Lang, string>;
 
-export type ContentType = 'audiobook' | 'podcast' | 'lecture' | 'story';
+export type ContentType = 'audiobook' | 'podcast' | 'story';
 
 export type CategoryId =
   | 'literature'
@@ -72,7 +72,7 @@ export interface Work {
   about: L10n;
   quote?: L10n;
   durationMin: number;
-  /** Typical length of one sitting: a chapter, an episode or a lecture part (minutes). */
+  /** Typical length of one sitting: a chapter, an episode or a part (minutes). */
   sessionMin: number;
   chapters: Chapter[];
   rating: number;

@@ -10,7 +10,7 @@ import { btnPrimary, input, LANGS, PageHead } from './ui';
 const GROUP_RU: Record<string, string> = {
   brand: 'Бренд и слоганы', nav: 'Меню', hero: 'Первый экран', home: 'Главная', categories: 'Категории', types: 'Типы', typesPlural: 'Типы (мн. число)',
   workLang: 'Языки записи', moods: 'Настроения', common: 'Общие надписи', catalog: 'Каталог', audiobooks: 'Аудиокниги', podcasts: 'Подкасты',
-  lectures: 'Лекции', collections: 'Коллекции', work: 'Страница материала', discover: 'Discover', library: 'Моя библиотека', player: 'Плеер',
+  collections: 'Коллекции', work: 'Страница материала', discover: 'Discover', library: 'Моя библиотека', player: 'Плеер',
   search: 'Поиск', about: 'О проекте', footer: 'Подвал', toast: 'Уведомления', meta: 'SEO: заголовки и описания', profile: 'Профиль', langName: 'Название языка',
 };
 

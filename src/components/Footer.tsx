@@ -11,7 +11,7 @@ export function Footer() {
       title: t.footer.explore,
       links: [
         ['/catalog', t.nav.catalog], ['/audiobooks', t.nav.audiobooks], ['/podcasts', t.nav.podcasts],
-        ['/lectures', t.nav.lecturesFull], ['/collections', t.nav.collections],
+        ['/collections', t.nav.collections],
       ],
     },
     {

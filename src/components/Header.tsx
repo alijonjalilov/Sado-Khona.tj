@@ -41,7 +41,6 @@ export function Header() {
     { to: '/catalog', label: t.nav.catalog },
     { to: '/podcasts', label: t.nav.podcasts },
     { to: '/audiobooks', label: t.nav.audiobooks },
-    { to: '/lectures', label: t.nav.lectures },
     { to: '/collections', label: t.nav.collections },
   ];
   const active = (to: string) => path === to || path.startsWith(to + '/');

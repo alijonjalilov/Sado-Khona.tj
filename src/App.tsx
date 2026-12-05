@@ -11,7 +11,6 @@ import CatalogPage from './pages/CatalogPage';
 import { CollectionDetailPage, CollectionsPage } from './pages/CollectionsPage';
 import DiscoverPage from './pages/DiscoverPage';
 import HomePage from './pages/HomePage';
-import LecturesPage from './pages/LecturesPage';
 import LibraryPage from './pages/LibraryPage';
 import { NotFoundPage, ProfilePage } from './pages/MiscPages';
 import PodcastsPage from './pages/PodcastsPage';
@@ -29,7 +28,6 @@ function Routes() {
     '/catalog': CatalogPage,
     '/audiobooks': AudiobooksPage,
     '/podcasts': PodcastsPage,
-    '/lectures': LecturesPage,
     '/collections': CollectionsPage,
     '/search': SearchPage,
     '/discover': DiscoverPage,

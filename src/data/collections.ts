@@ -58,7 +58,7 @@ const buildMoodCollections = (): Collection[] => (['reflect', 'relax', 'inspire'
     reflect: { tg: 'Китобҳо ва суҳбатҳо барои оромона фикр кардан.', ru: 'Книги и разговоры, после которых хочется помолчать.', en: 'Books and talks that leave you thinking.' },
     relax: { tg: 'Овозҳои ором, шеър ва афсонаҳо.', ru: 'Спокойные голоса, стихи и сказки.', en: 'Calm voices, poems and tales.' },
     inspire: { tg: 'Ҳикояҳо дар бораи ҷасорат ва кашфиёт.', ru: 'Истории о смелости и открытиях.', en: 'Stories of courage and discovery.' },
-    learn: { tg: 'Лексияҳо ва подкастҳо, ки чизи навро меомӯзонанд.', ru: 'Лекции и подкасты, которые учат новому.', en: 'Lectures and podcasts that teach something new.' },
+    learn: { tg: 'Китобҳо ва барномаҳо, ки чизи навро меомӯзонанд.', ru: 'Книги и программы, которые учат новому.', en: 'Books and programmes that teach something new.' },
     story: { tg: 'Достонҳо, қиссаҳо ва аудиоспектаклҳо.', ru: 'Эпосы, повести и аудиоспектакли.', en: 'Epics, tales and audio plays.' },
     road: { tg: 'Барои мошин, автобус ва қадамзанӣ.', ru: 'Для машины, автобуса и прогулки.', en: 'For the car, the bus and a long walk.' },
   }[m],

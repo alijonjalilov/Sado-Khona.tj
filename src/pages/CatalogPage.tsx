@@ -75,7 +75,7 @@ export default function CatalogPage() {
           label={t.catalog.type}
           value={f.type}
           onChange={(v) => setQuery({ type: v === 'all' ? null : v })}
-          options={[['all', t.common.all], ['audiobook', t.typesPlural.audiobook], ['podcast', t.typesPlural.podcast], ['lecture', t.typesPlural.lecture], ['story', t.typesPlural.story]]}
+          options={[['all', t.common.all], ['audiobook', t.typesPlural.audiobook], ['podcast', t.typesPlural.podcast], ['story', t.typesPlural.story]]}
         />
         <ChipRow
           label={t.catalog.category}
