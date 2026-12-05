@@ -16,6 +16,8 @@ sys.path.insert(0, os.path.dirname(__file__))
 from catalog_meta import AUTHORS, BOOKS, PROGRAMS, BOOK_SOURCE, NARRATOR, COLLECTIONS, L  # noqa: E402
 
 GUEST_SHOWS = {'press-klub'}
+# Guests whose episodes must not appear on the site at all.
+EXCLUDED_GUESTS = {'Абдуқодири Рустам'}
 # Guest name -> photo URL (fill in when photos are uploaded).
 GUEST_PHOTOS = {}
 
@@ -82,6 +84,9 @@ def main(r2_path, cat_path):
             if meta.get('size_bytes') and sig in seen:
                 retired.append(x['url'])
                 continue
+            if wid in GUEST_SHOWS and parse_guest(meta.get('title') or x['title'])['name'] in EXCLUDED_GUESTS:
+                retired.append(x['url'])
+                continue
             seen.add(sig)
             unique.append(x)
         items = unique
@@ -141,7 +146,7 @@ def main(r2_path, cat_path):
         f"export const generatedWorks: Work[] = {dump(works)};\n\n"
         f"export const generatedAuthors: Author[] = {dump(authors)};\n\n"
         f"export const generatedCollections: Collection[] = {dump(collections)};\n\n"
-        "/** Files left out as exact duplicates (a saved copy that still lists them is not hand-edited). */\n"
+        "/** Files left out (exact duplicates, excluded guests): a saved copy that still lists them gets the fresh list. */\n"
         f"export const generatedRetiredAudio: string[] = {dump(retired)};\n"
     )
     open(OUT, 'w', encoding='utf-8').write(src)
