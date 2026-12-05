@@ -13,6 +13,7 @@ import { load, save } from '../lib/storage';
 import { authors } from './authors';
 import { curatedCollections, rebuildMoodCollections } from './collections';
 import type { Author, Collection, L10n, Lang } from './types';
+import { bindSite, DEFAULT_SITE, type SiteSettings } from './site';
 import { works } from './works';
 
 export type HomeSectionId = 'editors' | 'popular' | 'categories' | 'moods' | 'new' | 'continue';
@@ -20,6 +21,8 @@ export interface HomeSettings {
   /** Fixed "pick of the day"; null = rotate daily among playable titles. */
   heroPickId: string | null;
   sections: { id: HomeSectionId; visible: boolean }[];
+  /** Access mode: open / listening off / closed (see site.ts). */
+  site?: SiteSettings;
 }
 
 export interface ContentState {
@@ -38,15 +41,17 @@ export interface ContentState {
 export const DEFAULT_HOME: HomeSettings = {
   heroPickId: null,
   sections: (['editors', 'popular', 'categories', 'moods', 'new', 'continue'] as HomeSectionId[]).map((id) => ({ id, visible: true })),
+  site: DEFAULT_SITE,
 };
 
 export const home: HomeSettings = structuredClone(DEFAULT_HOME);
+bindSite(home.site);
 
 const clone = <T,>(v: T): T => structuredClone(v);
 
 /* Pristine copies (seed) for "reset to demo data" and for text overrides. */
 /** Bump when the built-in catalogue is replaced wholesale (not on every regeneration). */
-export const SEED_TAG = 'real-2026-12';
+export const SEED_TAG = 'real-2026-12b';
 
 const SEED: ContentState = {
   seed: SEED_TAG,
@@ -105,6 +110,7 @@ function apply(s: ContentState) {
   authors.splice(0, authors.length, ...clone(s.authors));
   curatedCollections.splice(0, curatedCollections.length, ...clone(s.collections));
   Object.assign(home, clone(s.home));
+  bindSite(home.site);
   applyTexts(clone(s.texts));
   rebuildMoodCollections();
   version++;

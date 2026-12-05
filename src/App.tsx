@@ -1,5 +1,4 @@
 import type { ComponentType } from 'react';
-import { I18nProvider } from './context/I18nContext';
 import { LibraryProvider } from './context/LibraryContext';
 import { PlayerProvider } from './context/PlayerContext';
 import { ToastProvider } from './context/ToastContext';
@@ -19,6 +18,9 @@ import PodcastsPage from './pages/PodcastsPage';
 import SearchPage from './pages/SearchPage';
 import WorkPage from './pages/WorkPage';
 import AdminApp from './admin/AdminApp';
+import { ClosedScreen } from './components/SiteNotice';
+import { I18nProvider, useI18n } from './context/I18nContext';
+import { siteClosed } from './data/site';
 
 function Routes() {
   const { path } = useLocation();
@@ -47,7 +49,9 @@ function Routes() {
 /** The admin panel has its own layout; the rest of the site shares MainLayout. */
 function Root() {
   const { path } = useLocation();
+  useI18n(); // re-render when the content (and the site mode) changes
   if (path === '/admin' || path.startsWith('/admin/')) return <AdminApp />;
+  if (siteClosed()) return <ClosedScreen />;
   return (
     <MainLayout>
       <Routes />

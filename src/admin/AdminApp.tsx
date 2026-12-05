@@ -1,7 +1,7 @@
 /* Панель управления SADO-KHONA (#/admin). Интерфейс только на русском. */
 import { createContext, type ReactNode, useContext, useEffect, useState } from 'react';
 import {
-  LuBookOpen, LuExternalLink, LuEye, LuEyeOff, LuHouse, LuKeyRound, LuLanguages, LuLayers, LuLayoutDashboard, LuLoader, LuLogOut, LuServer, LuUsers,
+  LuBookOpen, LuExternalLink, LuEye, LuEyeOff, LuHouse, LuKeyRound, LuLanguages, LuLayers, LuLayoutDashboard, LuLoader, LuLock, LuLogOut, LuServer, LuUsers,
 } from 'react-icons/lu';
 import { IS_DEMO } from '../config';
 import { useToast } from '../context/ToastContext';
@@ -12,6 +12,7 @@ import { AuthorEditor, AuthorsList } from './AuthorsAdmin';
 import { CollectionEditor, CollectionsList } from './CollectionsAdmin';
 import { HomeAdmin } from './HomeAdmin';
 import { Overview } from './Overview';
+import { SiteAdmin } from './SiteAdmin';
 import { TextsAdmin } from './TextsAdmin';
 import { btnPrimary, ConfirmProvider, input } from './ui';
 import { WorkEditor } from './WorkEditor';
@@ -120,6 +121,7 @@ const NAV = [
   { to: '/admin/authors', label: 'Авторы', icon: LuUsers },
   { to: '/admin/collections', label: 'Коллекции', icon: LuLayers },
   { to: '/admin/home', label: 'Главная страница', icon: LuHouse },
+  { to: '/admin/site', label: 'Доступ к сайту', icon: LuLock },
   { to: '/admin/texts', label: 'Тексты и переводы', icon: LuLanguages },
 ];
 
@@ -194,6 +196,7 @@ function AdminRoutes() {
   if ((m = match('/admin/collections/:id', path))) return <CollectionEditor id={m.id} />;
   if (path === '/admin/home') return <HomeAdmin />;
   if (path === '/admin/texts') return <TextsAdmin />;
+  if (path === '/admin/site') return <SiteAdmin />;
   return <Overview />;
 }
 

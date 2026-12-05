@@ -20,9 +20,9 @@ export const generatedWorks: Work[] = [
    "en": "Everyone knew the murder would happen, and no one stopped it."
   },
   "about": {
-   "tg": "Ҳама медонистанд, ки куштор мешавад — ва ҳеҷ кас онро боз надошт. Сабт аз гуфтори адабии «Гулбоғи сухан» (радиои «Ватан»).",
-   "ru": "Все знали, что убийство случится, — и никто его не остановил. Запись литературной передачи «Гулбоғи сухан» (радио «Ватан»).",
-   "en": "Everyone knew the murder would happen, and no one stopped it. Recorded for the literary programme “Gulboghi sukhan” (Radio Vatan)."
+   "tg": "Ҳама медонистанд, ки куштор мешавад — ва ҳеҷ кас онро боз надошт. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Все знали, что убийство случится, — и никто его не остановил. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "Everyone knew the murder would happen, and no one stopped it. Recorded for the literary programme “Gulboghi sukhan”."
   },
   "durationMin": 247,
   "sessionMin": 14,
@@ -244,9 +244,9 @@ export const generatedWorks: Work[] = [
    "en": "The animals drive out the farmer and build an “equal” society."
   },
   "about": {
-   "tg": "Ҳайвонҳо соҳибро меронанд ва ҷомеаи «баробар» месозанд. Сабт аз гуфтори адабии «Гулбоғи сухан» (радиои «Ватан»).",
-   "ru": "Животные изгоняют хозяина и строят «равное» общество. Запись литературной передачи «Гулбоғи сухан» (радио «Ватан»).",
-   "en": "The animals drive out the farmer and build an “equal” society. Recorded for the literary programme “Gulboghi sukhan” (Radio Vatan)."
+   "tg": "Ҳайвонҳо соҳибро меронанд ва ҷомеаи «баробар» месозанд. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Животные изгоняют хозяина и строят «равное» общество. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "The animals drive out the farmer and build an “equal” society. Recorded for the literary programme “Gulboghi sukhan”."
   },
   "durationMin": 278,
   "sessionMin": 15,
@@ -479,9 +479,9 @@ export const generatedWorks: Work[] = [
    "en": "Reflections on raising a child, from the cradle to youth."
   },
   "about": {
-   "tg": "Андешаҳо дар бораи тарбияи кӯдак аз гаҳвора то ҷавонӣ. Сабт аз гуфтори адабии «Гулбоғи сухан» (радиои «Ватан»).",
-   "ru": "Размышления о воспитании ребёнка — от колыбели до юности. Запись литературной передачи «Гулбоғи сухан» (радио «Ватан»).",
-   "en": "Reflections on raising a child, from the cradle to youth. Recorded for the literary programme “Gulboghi sukhan” (Radio Vatan)."
+   "tg": "Андешаҳо дар бораи тарбияи кӯдак аз гаҳвора то ҷавонӣ. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Размышления о воспитании ребёнка — от колыбели до юности. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "Reflections on raising a child, from the cradle to youth. Recorded for the literary programme “Gulboghi sukhan”."
   },
   "durationMin": 248,
   "sessionMin": 14,
@@ -703,9 +703,9 @@ export const generatedWorks: Work[] = [
    "en": "A novel."
   },
   "about": {
-   "tg": "Роман. Сабт аз гуфтори адабии «Гулбоғи сухан» (радиои «Ватан»).",
-   "ru": "Роман. Запись литературной передачи «Гулбоғи сухан» (радио «Ватан»).",
-   "en": "A novel. Recorded for the literary programme “Gulboghi sukhan” (Radio Vatan)."
+   "tg": "Роман. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Роман. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "A novel. Recorded for the literary programme “Gulboghi sukhan”."
   },
   "durationMin": 538,
   "sessionMin": 15,
@@ -1117,9 +1117,9 @@ export const generatedWorks: Work[] = [
    "en": "A short story from the book “The Sogdian Legend”."
   },
   "about": {
-   "tg": "Ҳикоя, ки дар китоби «Ривояти суғдӣ» омадааст. Сабт аз гуфтори адабии «Гулбоғи сухан» (радиои «Ватан»).",
-   "ru": "Рассказ из книги «Согдийская легенда». Запись литературной передачи «Гулбоғи сухан» (радио «Ватан»).",
-   "en": "A short story from the book “The Sogdian Legend”. Recorded for the literary programme “Gulboghi sukhan” (Radio Vatan)."
+   "tg": "Ҳикоя, ки дар китоби «Ривояти суғдӣ» омадааст. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Рассказ из книги «Согдийская легенда». Запись литературной передачи «Гулбоғи сухан».",
+   "en": "A short story from the book “The Sogdian Legend”. Recorded for the literary programme “Gulboghi sukhan”."
   },
   "durationMin": 17,
   "sessionMin": 17,
@@ -1170,9 +1170,9 @@ export const generatedWorks: Work[] = [
    "en": "A historical novella about the courage of the Tajiks’ ancestors."
   },
   "about": {
-   "tg": "Қиссаи таърихӣ дар бораи ҷавонмардии гузаштагони тоҷикон. Сабт аз гуфтори адабии «Гулбоғи сухан» (радиои «Ватан»).",
-   "ru": "Историческая повесть о мужестве предков таджиков. Запись литературной передачи «Гулбоғи сухан» (радио «Ватан»).",
-   "en": "A historical novella about the courage of the Tajiks’ ancestors. Recorded for the literary programme “Gulboghi sukhan” (Radio Vatan)."
+   "tg": "Қиссаи таърихӣ дар бораи ҷавонмардии гузаштагони тоҷикон. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Историческая повесть о мужестве предков таджиков. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "A historical novella about the courage of the Tajiks’ ancestors. Recorded for the literary programme “Gulboghi sukhan”."
   },
   "durationMin": 308,
   "sessionMin": 15,
@@ -1425,9 +1425,9 @@ export const generatedWorks: Work[] = [
    "en": "Stories of the world’s most famous detective."
   },
   "about": {
-   "tg": "Ҳикояҳо дар бораи машҳуртарин детективи ҷаҳон. Сабт аз гуфтори адабии «Гулбоғи сухан» (радиои «Ватан»).",
-   "ru": "Рассказы о самом знаменитом сыщике в мире. Запись литературной передачи «Гулбоғи сухан» (радио «Ватан»).",
-   "en": "Stories of the world’s most famous detective. Recorded for the literary programme “Gulboghi sukhan” (Radio Vatan)."
+   "tg": "Ҳикояҳо дар бораи машҳуртарин детективи ҷаҳон. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Рассказы о самом знаменитом сыщике в мире. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "Stories of the world’s most famous detective. Recorded for the literary programme “Gulboghi sukhan”."
   },
   "durationMin": 1439,
   "sessionMin": 15,
@@ -2410,9 +2410,9 @@ export const generatedWorks: Work[] = [
    "en": "On the famous Afghan singer and the influence of Western music."
   },
   "about": {
-   "tg": "Дар бораи сарояндаи машҳури афғон ва таъсири мусиқии ғарб. Сабт аз гуфтори адабии «Гулбоғи сухан» (радиои «Ватан»).",
-   "ru": "О знаменитом афганском певце и влиянии западной музыки. Запись литературной передачи «Гулбоғи сухан» (радио «Ватан»).",
-   "en": "On the famous Afghan singer and the influence of Western music. Recorded for the literary programme “Gulboghi sukhan” (Radio Vatan)."
+   "tg": "Дар бораи сарояндаи машҳури афғон ва таъсири мусиқии ғарб. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "О знаменитом афганском певце и влиянии западной музыки. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "On the famous Afghan singer and the influence of Western music. Recorded for the literary programme “Gulboghi sukhan”."
   },
   "durationMin": 270,
   "sessionMin": 18,
@@ -2603,9 +2603,9 @@ export const generatedWorks: Work[] = [
    "en": "A story translated by Juyi Samarqandi."
   },
   "about": {
-   "tg": "Ҳикоя дар тарҷумаи Ҷуёи Самарқандӣ. Сабт аз гуфтори адабии «Гулбоғи сухан» (радиои «Ватан»).",
-   "ru": "Рассказ в переводе Джуйи Самарканди. Запись литературной передачи «Гулбоғи сухан» (радио «Ватан»).",
-   "en": "A story translated by Juyi Samarqandi. Recorded for the literary programme “Gulboghi sukhan” (Radio Vatan)."
+   "tg": "Ҳикоя дар тарҷумаи Ҷуёи Самарқандӣ. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Рассказ в переводе Джуйи Самарканди. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "A story translated by Juyi Samarqandi. Recorded for the literary programme “Gulboghi sukhan”."
   },
   "durationMin": 17,
   "sessionMin": 8,
@@ -2666,9 +2666,9 @@ export const generatedWorks: Work[] = [
    "en": "A novel about the lives of the women of one village."
   },
   "about": {
-   "tg": "Роман дар бораи тақдири занони як деҳа. Сабт аз гуфтори адабии «Гулбоғи сухан» (радиои «Ватан»).",
-   "ru": "Роман о судьбах женщин одного селения. Запись литературной передачи «Гулбоғи сухан» (радио «Ватан»).",
-   "en": "A novel about the lives of the women of one village. Recorded for the literary programme “Gulboghi sukhan” (Radio Vatan)."
+   "tg": "Роман дар бораи тақдири занони як деҳа. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Роман о судьбах женщин одного селения. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "A novel about the lives of the women of one village. Recorded for the literary programme “Gulboghi sukhan”."
   },
   "durationMin": 931,
   "sessionMin": 14,
@@ -3361,9 +3361,9 @@ export const generatedWorks: Work[] = [
    "en": "Aitmatov’s novel of conscience, cruelty and the wolves of the steppe."
   },
   "about": {
-   "tg": "Романи Айтматов дар бораи виҷдон, бераҳмӣ ва гургони дашт. Сабт аз гуфтори адабии «Гулбоғи сухан» (радиои «Ватан»).",
-   "ru": "Роман Айтматова о совести, жестокости и волках степи. Запись литературной передачи «Гулбоғи сухан» (радио «Ватан»).",
-   "en": "Aitmatov’s novel of conscience, cruelty and the wolves of the steppe. Recorded for the literary programme “Gulboghi sukhan” (Radio Vatan)."
+   "tg": "Романи Айтматов дар бораи виҷдон, бераҳмӣ ва гургони дашт. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Роман Айтматова о совести, жестокости и волках степи. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "Aitmatov’s novel of conscience, cruelty and the wolves of the steppe. Recorded for the literary programme “Gulboghi sukhan”."
   },
   "durationMin": 919,
   "sessionMin": 14,
@@ -4076,9 +4076,9 @@ export const generatedWorks: Work[] = [
    "en": "A work by Umari Sherkhon."
   },
   "about": {
-   "tg": "Асари Умари Шерхон. Сабт аз гуфтори адабии «Гулбоғи сухан» (радиои «Ватан»).",
-   "ru": "Произведение Умари Шерхона. Запись литературной передачи «Гулбоғи сухан» (радио «Ватан»).",
-   "en": "A work by Umari Sherkhon. Recorded for the literary programme “Gulboghi sukhan” (Radio Vatan)."
+   "tg": "Асари Умари Шерхон. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Произведение Умари Шерхона. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "A work by Umari Sherkhon. Recorded for the literary programme “Gulboghi sukhan”."
   },
   "durationMin": 8,
   "sessionMin": 8,
@@ -4129,9 +4129,9 @@ export const generatedWorks: Work[] = [
    "en": "Instructive tales from Persian-Tajik classical prose."
   },
   "about": {
-   "tg": "Достонҳои ибратомӯз аз осори классикии форсу тоҷик. Сабт аз гуфтори адабии «Гулбоғи сухан» (радиои «Ватан»).",
-   "ru": "Поучительные истории из персидско-таджикской классики. Запись литературной передачи «Гулбоғи сухан» (радио «Ватан»).",
-   "en": "Instructive tales from Persian-Tajik classical prose. Recorded for the literary programme “Gulboghi sukhan” (Radio Vatan)."
+   "tg": "Достонҳои ибратомӯз аз осори классикии форсу тоҷик. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Поучительные истории из персидско-таджикской классики. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "Instructive tales from Persian-Tajik classical prose. Recorded for the literary programme “Gulboghi sukhan”."
   },
   "durationMin": 14,
   "sessionMin": 14,
@@ -4183,9 +4183,9 @@ export const generatedWorks: Work[] = [
    "en": "A novella and stories, transcribed from the Persian script."
   },
   "about": {
-   "tg": "Қисса ва ҳикояҳо, баргардон аз хатти форсӣ. Сабт аз гуфтори адабии «Гулбоғи сухан» (радиои «Ватан»).",
-   "ru": "Повесть и рассказы, переложенные с персидской графики. Запись литературной передачи «Гулбоғи сухан» (радио «Ватан»).",
-   "en": "A novella and stories, transcribed from the Persian script. Recorded for the literary programme “Gulboghi sukhan” (Radio Vatan)."
+   "tg": "Қисса ва ҳикояҳо, баргардон аз хатти форсӣ. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Повесть и рассказы, переложенные с персидской графики. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "A novella and stories, transcribed from the Persian script. Recorded for the literary programme “Gulboghi sukhan”."
   },
   "durationMin": 764,
   "sessionMin": 13,
@@ -4817,9 +4817,9 @@ export const generatedWorks: Work[] = [
    "en": "Quatrains on life, time and joy."
   },
   "about": {
-   "tg": "Рубоиҳо дар бораи ҳаёт, вақт ва шодӣ. Сабт аз гуфтори адабии «Гулбоғи сухан» (радиои «Ватан»).",
-   "ru": "Четверостишия о жизни, времени и радости. Запись литературной передачи «Гулбоғи сухан» (радио «Ватан»).",
-   "en": "Quatrains on life, time and joy. Recorded for the literary programme “Gulboghi sukhan” (Radio Vatan)."
+   "tg": "Рубоиҳо дар бораи ҳаёт, вақт ва шодӣ. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Четверостишия о жизни, времени и радости. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "Quatrains on life, time and joy. Recorded for the literary programme “Gulboghi sukhan”."
   },
   "durationMin": 29,
   "sessionMin": 7,
@@ -4901,9 +4901,9 @@ export const generatedWorks: Work[] = [
    "en": "Accounts of the great Sufi masters."
   },
   "about": {
-   "tg": "Ривоятҳо дар бораи орифони бузург. Сабт аз гуфтори адабии «Гулбоғи сухан» (радиои «Ватан»).",
-   "ru": "Сказания о великих суфиях. Запись литературной передачи «Гулбоғи сухан» (радио «Ватан»).",
-   "en": "Accounts of the great Sufi masters. Recorded for the literary programme “Gulboghi sukhan” (Radio Vatan)."
+   "tg": "Ривоятҳо дар бораи орифони бузург. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Сказания о великих суфиях. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "Accounts of the great Sufi masters. Recorded for the literary programme “Gulboghi sukhan”."
   },
   "durationMin": 24,
   "sessionMin": 12,
@@ -4965,9 +4965,9 @@ export const generatedWorks: Work[] = [
    "en": "A novel."
   },
   "about": {
-   "tg": "Роман. Сабт аз гуфтори адабии «Гулбоғи сухан» (радиои «Ватан»).",
-   "ru": "Роман. Запись литературной передачи «Гулбоғи сухан» (радио «Ватан»).",
-   "en": "A novel. Recorded for the literary programme “Gulboghi sukhan” (Radio Vatan)."
+   "tg": "Роман. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Роман. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "A novel. Recorded for the literary programme “Gulboghi sukhan”."
   },
   "durationMin": 829,
   "sessionMin": 14,
@@ -5583,14 +5583,14 @@ export const generatedWorks: Work[] = [
   "category": "literature",
   "language": "tg",
   "short": {
-   "tg": "Китоби Ғамзатов дар бораи ватан, забон ва мардум.",
+   "tg": "Китоби Ғамзатов дар бораи зодгоҳ, забон ва мардум.",
    "ru": "Книга Гамзатова о родине, языке и людях.",
    "en": "Gamzatov’s book about homeland, language and people."
   },
   "about": {
-   "tg": "Китоби Ғамзатов дар бораи ватан, забон ва мардум. Сабт аз гуфтори адабии «Гулбоғи сухан» (радиои «Ватан»).",
-   "ru": "Книга Гамзатова о родине, языке и людях. Запись литературной передачи «Гулбоғи сухан» (радио «Ватан»).",
-   "en": "Gamzatov’s book about homeland, language and people. Recorded for the literary programme “Gulboghi sukhan” (Radio Vatan)."
+   "tg": "Китоби Ғамзатов дар бораи зодгоҳ, забон ва мардум. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Книга Гамзатова о родине, языке и людях. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "Gamzatov’s book about homeland, language and people. Recorded for the literary programme “Gulboghi sukhan”."
   },
   "durationMin": 40,
   "sessionMin": 13,
@@ -5662,9 +5662,9 @@ export const generatedWorks: Work[] = [
    "en": "A novel."
   },
   "about": {
-   "tg": "Роман. Сабт аз гуфтори адабии «Гулбоғи сухан» (радиои «Ватан»).",
-   "ru": "Роман. Запись литературной передачи «Гулбоғи сухан» (радио «Ватан»).",
-   "en": "A novel. Recorded for the literary programme “Gulboghi sukhan” (Radio Vatan)."
+   "tg": "Роман. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Роман. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "A novel. Recorded for the literary programme “Gulboghi sukhan”."
   },
   "durationMin": 91,
   "sessionMin": 15,

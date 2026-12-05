@@ -8,12 +8,13 @@ import { useLibrary } from '../context/LibraryContext';
 import { usePlayer } from '../context/PlayerContext';
 import { authorById } from '../data/authors';
 import { isPlayable, workById, works } from '../data/works';
+import { listeningClosed, siteMessage } from '../data/site';
 import { useMeta } from '../hooks/useMeta';
 import { formatDuration, formatTime } from '../lib/format';
 import { Link } from '../lib/router';
 
 export default function WorkPage({ id }: { id: string }) {
-  const { t, l } = useI18n();
+  const { t, l, lang } = useI18n();
   const player = usePlayer();
   const lib = useLibrary();
   const work = workById(id);
@@ -103,8 +104,17 @@ export default function WorkPage({ id }: { id: string }) {
             </p>
           ) : (
             <div role="status" className="mt-6 max-w-xl border-l-2 border-red-soft bg-graphite px-5 py-4">
-              <p className="font-serif text-lg">{t.common.soonTitle}</p>
-              <p className="mt-1 text-sm text-cream/65">{t.common.soonText}</p>
+              {listeningClosed() && work.audioStatus !== 'soon' ? (
+                <>
+                  <p className="font-serif text-lg">{siteMessage(lang).title}</p>
+                  {siteMessage(lang).text && <p className="mt-1 text-sm text-cream/65">{siteMessage(lang).text}</p>}
+                </>
+              ) : (
+                <>
+                  <p className="font-serif text-lg">{t.common.soonTitle}</p>
+                  <p className="mt-1 text-sm text-cream/65">{t.common.soonText}</p>
+                </>
+              )}
             </div>
           )}
         </div>

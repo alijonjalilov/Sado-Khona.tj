@@ -126,14 +126,14 @@ const en: Dict = {
       ['Respect for the listener’s time', 'No ads between chapters, and your place is always saved.'],
     ],
     demoTitle: 'About the recordings',
-    demoText: 'All books were recorded in Tajik for the literary programme “Gulboghi sukhan” on Radio Vatan, read by Subhon Jalilov. The catalogue is growing: new parts appear as they are uploaded.',
+    demoText: 'All books were recorded in Tajik for the literary programme “Gulboghi sukhan”, read by Subhon Jalilov. The catalogue is growing: new parts appear as they are uploaded.',
     domain: 'Future domain: SADO-KHONA.TJ',
     stats: { works: 'titles in the catalogue', languages: 'interface languages', hours: 'hours planned' },
   },
   footer: {
     about: 'A digital audio library: audiobooks, podcasts, lectures and programmes.',
     explore: 'Catalogue', project: 'Project', rights: '© 2026 SADO-KHONA. Demo version.',
-    demo: 'Recordings: “Gulboghi sukhan”, Radio Vatan. Read by Subhon Jalilov.',
+    demo: 'Recordings: “Gulboghi sukhan”. Read by Subhon Jalilov.',
   },
   toast: { copied: 'Copied' },
   meta: {

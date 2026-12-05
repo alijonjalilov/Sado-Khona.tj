@@ -6,6 +6,7 @@ import { usePlayer } from '../context/PlayerContext';
 import { useToast } from '../context/ToastContext';
 import type { Work } from '../data/types';
 import { isPlayable } from '../data/works';
+import { listeningClosed, siteMessage } from '../data/site';
 import { useReveal } from '../hooks/useReveal';
 import { formatDuration } from '../lib/format';
 import { Link } from '../lib/router';
@@ -68,7 +69,7 @@ export function Reveal({ children, className = '', as: As = 'section' }: { child
 
 /** Round play button for cards. If no audio exists it renders a quiet status label instead. */
 export function PlayControl({ work, size = 'md', light }: { work: Work; size?: 'sm' | 'md' | 'lg'; light?: boolean }) {
-  const { t, l } = useI18n();
+  const { t, l, lang } = useI18n();
   const player = usePlayer();
   const current = player.isCurrent(work.id);
   const playing = current && player.playing;
@@ -78,7 +79,7 @@ export function PlayControl({ work, size = 'md', light }: { work: Work; size?: '
   if (!isPlayable(work)) {
     return (
       <span className={`inline-flex h-7 items-center whitespace-nowrap rounded-full border px-3 text-[0.72rem] ${light ? 'border-ink/20 text-ink/60' : 'border-cream/20 text-cream/60'}`}>
-        {t.common.soon}
+        {listeningClosed() && work.audioStatus !== 'soon' ? siteMessage(lang).title : t.common.soon}
       </span>
     );
   }

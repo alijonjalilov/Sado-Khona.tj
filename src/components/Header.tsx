@@ -52,7 +52,7 @@ export function Header() {
         {t.nav.skip}
       </a>
       <header
-        className={`fixed inset-x-0 top-0 z-50 transition-[background,border-color,backdrop-filter] duration-300 ${
+        className={`fixed inset-x-0 top-[var(--banner-h,0px)] z-50 transition-[background,border-color,backdrop-filter] duration-300 ${
           scrolled || menu ? 'border-b border-cream/10 bg-ink/85 backdrop-blur-md' : 'border-b border-transparent bg-transparent'
         }`}
       >

@@ -4,6 +4,7 @@ import { Footer } from '../components/Footer';
 import { Header } from '../components/Header';
 import { MobileNav } from '../components/MobileNav';
 import { SearchOverlay } from '../components/Search';
+import { SiteBanner } from '../components/SiteNotice';
 import { usePlayer } from '../context/PlayerContext';
 import { useLocation, useScrollTopOnNavigate } from '../lib/router';
 
@@ -14,6 +15,7 @@ export function MainLayout({ children }: { children: ReactNode }) {
   useScrollTopOnNavigate();
   return (
     <>
+      <SiteBanner />
       <Header />
       <main id="main" key={path} className={`min-h-[70vh] animate-fade ${player.work ? 'pb-16 md:pb-24' : ''}`}>
         {children}

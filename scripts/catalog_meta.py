@@ -90,7 +90,7 @@ BOOKS = {
     "Сорбон — Ҷӯгӣ": ("sorbon", L("Ҷӯгӣ", "Джуги", "The Jughi"), "literature", ["story"], ("ink", "arch"),
         L("Роман.", "Роман.", "A novel."), False),
     "Расул Ғамзатов — Доғистони ман": ("gamzatov", L("Доғистони ман", "Мой Дагестан", "My Daghestan"), "literature", ["reflect", "inspire"], ("paper", "sun"),
-        L("Китоби Ғамзатов дар бораи ватан, забон ва мардум.", "Книга Гамзатова о родине, языке и людях.", "Gamzatov’s book about homeland, language and people."), False),
+        L("Китоби Ғамзатов дар бораи зодгоҳ, забон ва мардум.", "Книга Гамзатова о родине, языке и людях.", "Gamzatov’s book about homeland, language and people."), False),
     "Бахтиёр Муртазоев — Нақби Истиқлол": ("murtazoev", L("Нақби Истиқлол", "Туннель Истиклол", "The Istiqlol Tunnel"), "literature", ["story", "road"], ("graphite", "tunnel"),
         L("Роман.", "Роман.", "A novel."), False),
     "Ҷалол Икромӣ — Духтари оташ": ("ikromi", L("Духтари оташ", "Дочь огня", "Daughter of Fire"), "literature", ["story"], ("red", "sun"),
@@ -123,9 +123,9 @@ PROGRAMS = {
 }
 
 BOOK_SOURCE = L(
-    "Сабт аз гуфтори адабии «Гулбоғи сухан» (радиои «Ватан»).",
-    "Запись литературной передачи «Гулбоғи сухан» (радио «Ватан»).",
-    "Recorded for the literary programme “Gulboghi sukhan” (Radio Vatan).",
+    "Сабт аз гуфтори адабии «Гулбоғи сухан».",
+    "Запись литературной передачи «Гулбоғи сухан».",
+    "Recorded for the literary programme “Gulboghi sukhan”.",
 )
 NARRATOR = L("Ровӣ: Субҳон Ҷалилов", "Читает Субҳон Джалилов", "Read by Subhon Jalilov")
 
