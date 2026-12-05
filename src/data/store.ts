@@ -36,6 +36,8 @@ export interface ContentState {
   updatedAt: number;
   /** Which built-in catalogue the saved state was made from; a different one means the saved copy is stale. */
   seed?: string;
+  /** Ids of the built-in titles that existed when this copy was saved (to spot titles added later). */
+  seedIds?: string[];
 }
 
 export const DEFAULT_HOME: HomeSettings = {
@@ -118,7 +120,7 @@ function apply(s: ContentState) {
 }
 
 export function snapshot(): ContentState {
-  return { seed: SEED_TAG, version: 1, works: clone(works), authors: clone(authors), collections: clone(curatedCollections), home: clone(home), texts: clone(texts), updatedAt: Date.now() };
+  return { seed: SEED_TAG, seedIds: SEED.works.map((w) => w.id), version: 1, works: clone(works), authors: clone(authors), collections: clone(curatedCollections), home: clone(home), texts: clone(texts), updatedAt: Date.now() };
 }
 
 /* ── repositories ─────────────────────────────────────── */
@@ -154,12 +156,37 @@ class RemoteContentRepository implements ContentRepository {
 
 export const contentRepository: ContentRepository = API_URL ? new RemoteContentRepository() : new LocalContentRepository();
 
+/**
+ * The built-in catalogue is regenerated as more audio is uploaded. A copy saved in the panel earlier keeps
+ * the admin's edits, but must still pick up (a) titles added to the catalogue since, and (b) new parts of
+ * titles whose saved part list is a subset of the new one. Titles the admin deleted stay deleted.
+ */
+function mergeNewUploads(s: ContentState): ContentState {
+  const known = new Set(s.seedIds ?? s.works.map((w) => w.id));
+  const saved = new Map(s.works.map((w) => [w.id, w]));
+  const works = s.works.map((w) => {
+    const fresh = SEED.works.find((x) => x.id === w.id);
+    if (!fresh || fresh.chapters.length <= w.chapters.length) return w;
+    const freshAudio = new Set(fresh.chapters.map((c) => c.audio));
+    if (!w.chapters.every((c) => !c.audio || freshAudio.has(c.audio))) return w; // admin changed the parts by hand
+    return { ...w, chapters: clone(fresh.chapters), durationMin: fresh.durationMin, sessionMin: fresh.sessionMin, addedAt: fresh.addedAt };
+  });
+  const added = SEED.works.filter((x) => !saved.has(x.id) && !known.has(x.id));
+  const collections = s.collections.map((c) => {
+    const fresh = SEED.collections.find((x) => x.id === c.id);
+    const extra = fresh ? fresh.workIds.filter((id) => added.some((a) => a.id === id) && !c.workIds.includes(id)) : [];
+    return extra.length ? { ...c, workIds: [...c.workIds, ...extra] } : c;
+  });
+  const authors = [...s.authors, ...SEED.authors.filter((a) => !s.authors.some((x) => x.id === a.id) && added.some((w) => w.authorId === a.id))];
+  return { ...s, works: [...works, ...clone(added)], authors, collections, seedIds: SEED.works.map((w) => w.id) };
+}
+
 /** Load saved content once at start-up (falls back to the built-in demo catalogue). */
 export async function initContent() {
   try {
     const s = await contentRepository.load();
     // Saved copy made from the old demo catalogue → ignore it and show the real catalogue.
-    if (s && s.version === 1 && s.seed === SEED_TAG) apply({ ...SEED, ...s, home: { ...DEFAULT_HOME, ...s.home } });
+    if (s && s.version === 1 && s.seed === SEED_TAG) apply(mergeNewUploads({ ...SEED, ...s, home: { ...DEFAULT_HOME, ...s.home } }));
   } catch {
     /* keep demo catalogue */
   }

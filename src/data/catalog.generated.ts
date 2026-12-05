@@ -4080,11 +4080,51 @@ export const generatedWorks: Work[] = [
    "ru": "Произведение Умари Шерхона. Запись литературной передачи «Гулбоғи сухан».",
    "en": "A work by Umari Sherkhon. Recorded for the literary programme “Gulboghi sukhan”."
   },
-  "durationMin": 8,
-  "sessionMin": 8,
+  "durationMin": 463,
+  "sessionMin": 12,
   "chapters": [
    {
     "id": "umari-sherkhon-moliki-rohi-kur-1",
+    "title": {
+     "tg": "Қисми 1",
+     "ru": "Часть 1",
+     "en": "Part 1"
+    },
+    "durationSec": 646,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/001.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-2",
+    "title": {
+     "tg": "Қисми 2",
+     "ru": "Часть 2",
+     "en": "Part 2"
+    },
+    "durationSec": 894,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/002.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-3",
+    "title": {
+     "tg": "Қисми 3",
+     "ru": "Часть 3",
+     "en": "Part 3"
+    },
+    "durationSec": 597,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/003.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-4",
+    "title": {
+     "tg": "Қисми 4",
+     "ru": "Часть 4",
+     "en": "Part 4"
+    },
+    "durationSec": 720,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/004.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-5",
     "title": {
      "tg": "Қисми 5",
      "ru": "Часть 5",
@@ -4092,6 +4132,336 @@ export const generatedWorks: Work[] = [
     },
     "durationSec": 500,
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/005.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-6",
+    "title": {
+     "tg": "Қисми 6",
+     "ru": "Часть 6",
+     "en": "Part 6"
+    },
+    "durationSec": 783,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/006.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-7",
+    "title": {
+     "tg": "Қисми 7",
+     "ru": "Часть 7",
+     "en": "Part 7"
+    },
+    "durationSec": 630,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/007.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-8",
+    "title": {
+     "tg": "Қисми 8",
+     "ru": "Часть 8",
+     "en": "Part 8"
+    },
+    "durationSec": 868,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/008.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-9",
+    "title": {
+     "tg": "Қисми 9",
+     "ru": "Часть 9",
+     "en": "Part 9"
+    },
+    "durationSec": 992,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/009.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-10",
+    "title": {
+     "tg": "Қисми 10",
+     "ru": "Часть 10",
+     "en": "Part 10"
+    },
+    "durationSec": 866,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/010.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-11",
+    "title": {
+     "tg": "Қисми 11",
+     "ru": "Часть 11",
+     "en": "Part 11"
+    },
+    "durationSec": 867,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/011.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-12",
+    "title": {
+     "tg": "Қисми 12",
+     "ru": "Часть 12",
+     "en": "Part 12"
+    },
+    "durationSec": 489,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/012.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-13",
+    "title": {
+     "tg": "Қисми 13",
+     "ru": "Часть 13",
+     "en": "Part 13"
+    },
+    "durationSec": 649,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/013.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-14",
+    "title": {
+     "tg": "Қисми 14",
+     "ru": "Часть 14",
+     "en": "Part 14"
+    },
+    "durationSec": 908,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/014.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-15",
+    "title": {
+     "tg": "Қисми 15",
+     "ru": "Часть 15",
+     "en": "Part 15"
+    },
+    "durationSec": 795,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/015.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-16",
+    "title": {
+     "tg": "Қисми 16",
+     "ru": "Часть 16",
+     "en": "Part 16"
+    },
+    "durationSec": 893,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/016.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-17",
+    "title": {
+     "tg": "Қисми 17",
+     "ru": "Часть 17",
+     "en": "Part 17"
+    },
+    "durationSec": 792,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/017.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-18",
+    "title": {
+     "tg": "Қисми 18",
+     "ru": "Часть 18",
+     "en": "Part 18"
+    },
+    "durationSec": 532,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/018.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-19",
+    "title": {
+     "tg": "Қисми 19",
+     "ru": "Часть 19",
+     "en": "Part 19"
+    },
+    "durationSec": 840,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/019.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-20",
+    "title": {
+     "tg": "Қисми 20",
+     "ru": "Часть 20",
+     "en": "Part 20"
+    },
+    "durationSec": 865,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/020.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-21",
+    "title": {
+     "tg": "Қисми 21",
+     "ru": "Часть 21",
+     "en": "Part 21"
+    },
+    "durationSec": 847,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/021.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-22",
+    "title": {
+     "tg": "Қисми 22",
+     "ru": "Часть 22",
+     "en": "Part 22"
+    },
+    "durationSec": 550,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/022.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-23",
+    "title": {
+     "tg": "Қисми 23",
+     "ru": "Часть 23",
+     "en": "Part 23"
+    },
+    "durationSec": 720,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/023.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-24",
+    "title": {
+     "tg": "Қисми 24",
+     "ru": "Часть 24",
+     "en": "Part 24"
+    },
+    "durationSec": 577,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/024.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-25",
+    "title": {
+     "tg": "Қисми 25",
+     "ru": "Часть 25",
+     "en": "Part 25"
+    },
+    "durationSec": 455,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/025.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-26",
+    "title": {
+     "tg": "Қисми 26",
+     "ru": "Часть 26",
+     "en": "Part 26"
+    },
+    "durationSec": 948,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/026.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-27",
+    "title": {
+     "tg": "Қисми 27",
+     "ru": "Часть 27",
+     "en": "Part 27"
+    },
+    "durationSec": 808,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/027.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-28",
+    "title": {
+     "tg": "Қисми 28",
+     "ru": "Часть 28",
+     "en": "Part 28"
+    },
+    "durationSec": 730,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/028.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-29",
+    "title": {
+     "tg": "Қисми 29",
+     "ru": "Часть 29",
+     "en": "Part 29"
+    },
+    "durationSec": 825,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/029.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-30",
+    "title": {
+     "tg": "Қисми 30",
+     "ru": "Часть 30",
+     "en": "Part 30"
+    },
+    "durationSec": 720,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/030.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-31",
+    "title": {
+     "tg": "Қисми 31",
+     "ru": "Часть 31",
+     "en": "Part 31"
+    },
+    "durationSec": 846,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/031.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-32",
+    "title": {
+     "tg": "Қисми 32",
+     "ru": "Часть 32",
+     "en": "Part 32"
+    },
+    "durationSec": 490,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/032.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-33",
+    "title": {
+     "tg": "Қисми 33",
+     "ru": "Часть 33",
+     "en": "Part 33"
+    },
+    "durationSec": 440,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/033.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-34",
+    "title": {
+     "tg": "Қисми 34",
+     "ru": "Часть 34",
+     "en": "Part 34"
+    },
+    "durationSec": 801,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/034.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-35",
+    "title": {
+     "tg": "Қисми 35",
+     "ru": "Часть 35",
+     "en": "Part 35"
+    },
+    "durationSec": 1030,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/035.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-36",
+    "title": {
+     "tg": "Қисми 36",
+     "ru": "Часть 36",
+     "en": "Part 36"
+    },
+    "durationSec": 340,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/036.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-37",
+    "title": {
+     "tg": "Қисми 37",
+     "ru": "Часть 37",
+     "en": "Part 37"
+    },
+    "durationSec": 708,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/037.mp3"
+   },
+   {
+    "id": "umari-sherkhon-moliki-rohi-kur-38",
+    "title": {
+     "tg": "Қисми 38",
+     "ru": "Часть 38",
+     "en": "Part 38"
+    },
+    "durationSec": 847,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-sherkhon-moliki-rohi-kur/038.mp3"
    }
   ],
   "rating": 0,
@@ -4133,11 +4503,381 @@ export const generatedWorks: Work[] = [
    "ru": "Поучительные истории из персидско-таджикской классики. Запись литературной передачи «Гулбоғи сухан».",
    "en": "Instructive tales from Persian-Tajik classical prose. Recorded for the literary programme “Gulboghi sukhan”."
   },
-  "durationMin": 14,
-  "sessionMin": 14,
+  "durationMin": 637,
+  "sessionMin": 15,
   "chapters": [
    {
     "id": "sinbodnomai-zahiri-1",
+    "title": {
+     "tg": "Қисми 1",
+     "ru": "Часть 1",
+     "en": "Part 1"
+    },
+    "durationSec": 956,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/001.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-2",
+    "title": {
+     "tg": "Қисми 2",
+     "ru": "Часть 2",
+     "en": "Part 2"
+    },
+    "durationSec": 890,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/002.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-3",
+    "title": {
+     "tg": "Қисми 3",
+     "ru": "Часть 3",
+     "en": "Part 3"
+    },
+    "durationSec": 868,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/003.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-4",
+    "title": {
+     "tg": "Қисми 4",
+     "ru": "Часть 4",
+     "en": "Part 4"
+    },
+    "durationSec": 889,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/004.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-5",
+    "title": {
+     "tg": "Қисми 5",
+     "ru": "Часть 5",
+     "en": "Part 5"
+    },
+    "durationSec": 917,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/005.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-6",
+    "title": {
+     "tg": "Қисми 6",
+     "ru": "Часть 6",
+     "en": "Part 6"
+    },
+    "durationSec": 739,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/006.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-7",
+    "title": {
+     "tg": "Қисми 7",
+     "ru": "Часть 7",
+     "en": "Part 7"
+    },
+    "durationSec": 987,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/007.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-8",
+    "title": {
+     "tg": "Қисми 8",
+     "ru": "Часть 8",
+     "en": "Part 8"
+    },
+    "durationSec": 1016,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/008.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-9",
+    "title": {
+     "tg": "Қисми 9",
+     "ru": "Часть 9",
+     "en": "Part 9"
+    },
+    "durationSec": 921,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/009.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-10",
+    "title": {
+     "tg": "Қисми 10",
+     "ru": "Часть 10",
+     "en": "Part 10"
+    },
+    "durationSec": 638,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/010.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-11",
+    "title": {
+     "tg": "Қисми 11",
+     "ru": "Часть 11",
+     "en": "Part 11"
+    },
+    "durationSec": 920,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/011.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-12",
+    "title": {
+     "tg": "Қисми 12",
+     "ru": "Часть 12",
+     "en": "Part 12"
+    },
+    "durationSec": 643,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/012.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-13",
+    "title": {
+     "tg": "Қисми 13",
+     "ru": "Часть 13",
+     "en": "Part 13"
+    },
+    "durationSec": 916,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/013.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-14",
+    "title": {
+     "tg": "Қисми 14",
+     "ru": "Часть 14",
+     "en": "Part 14"
+    },
+    "durationSec": 932,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/014.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-15",
+    "title": {
+     "tg": "Қисми 15",
+     "ru": "Часть 15",
+     "en": "Part 15"
+    },
+    "durationSec": 697,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/015.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-16",
+    "title": {
+     "tg": "Қисми 16",
+     "ru": "Часть 16",
+     "en": "Part 16"
+    },
+    "durationSec": 974,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/016.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-17",
+    "title": {
+     "tg": "Қисми 17",
+     "ru": "Часть 17",
+     "en": "Part 17"
+    },
+    "durationSec": 912,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/017.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-18",
+    "title": {
+     "tg": "Қисми 18",
+     "ru": "Часть 18",
+     "en": "Part 18"
+    },
+    "durationSec": 911,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/018.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-19",
+    "title": {
+     "tg": "Қисми 19",
+     "ru": "Часть 19",
+     "en": "Part 19"
+    },
+    "durationSec": 927,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/019.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-20",
+    "title": {
+     "tg": "Қисми 20",
+     "ru": "Часть 20",
+     "en": "Part 20"
+    },
+    "durationSec": 755,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/020.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-21",
+    "title": {
+     "tg": "Қисми 21",
+     "ru": "Часть 21",
+     "en": "Part 21"
+    },
+    "durationSec": 994,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/021.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-22",
+    "title": {
+     "tg": "Қисми 22",
+     "ru": "Часть 22",
+     "en": "Part 22"
+    },
+    "durationSec": 923,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/022.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-23",
+    "title": {
+     "tg": "Қисми 23",
+     "ru": "Часть 23",
+     "en": "Part 23"
+    },
+    "durationSec": 926,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/023.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-24",
+    "title": {
+     "tg": "Қисми 24",
+     "ru": "Часть 24",
+     "en": "Part 24"
+    },
+    "durationSec": 843,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/024.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-25",
+    "title": {
+     "tg": "Қисми 25",
+     "ru": "Часть 25",
+     "en": "Part 25"
+    },
+    "durationSec": 739,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/025.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-26",
+    "title": {
+     "tg": "Қисми 26",
+     "ru": "Часть 26",
+     "en": "Part 26"
+    },
+    "durationSec": 918,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/026.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-27",
+    "title": {
+     "tg": "Қисми 27",
+     "ru": "Часть 27",
+     "en": "Part 27"
+    },
+    "durationSec": 1014,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/027.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-28",
+    "title": {
+     "tg": "Қисми 28",
+     "ru": "Часть 28",
+     "en": "Part 28"
+    },
+    "durationSec": 1008,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/028.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-29",
+    "title": {
+     "tg": "Қисми 29",
+     "ru": "Часть 29",
+     "en": "Part 29"
+    },
+    "durationSec": 1104,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/029.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-30",
+    "title": {
+     "tg": "Қисми 30",
+     "ru": "Часть 30",
+     "en": "Part 30"
+    },
+    "durationSec": 1009,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/030.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-31",
+    "title": {
+     "tg": "Қисми 31",
+     "ru": "Часть 31",
+     "en": "Part 31"
+    },
+    "durationSec": 1001,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/031.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-32",
+    "title": {
+     "tg": "Қисми 32",
+     "ru": "Часть 32",
+     "en": "Part 32"
+    },
+    "durationSec": 714,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/032.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-33",
+    "title": {
+     "tg": "Қисми 33",
+     "ru": "Часть 33",
+     "en": "Part 33"
+    },
+    "durationSec": 993,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/033.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-34",
+    "title": {
+     "tg": "Қисми 34",
+     "ru": "Часть 34",
+     "en": "Part 34"
+    },
+    "durationSec": 868,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/034.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-35",
+    "title": {
+     "tg": "Қисми 35",
+     "ru": "Часть 35",
+     "en": "Part 35"
+    },
+    "durationSec": 1002,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/035.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-36",
+    "title": {
+     "tg": "Қисми 36",
+     "ru": "Часть 36",
+     "en": "Part 36"
+    },
+    "durationSec": 922,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/036.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-37",
+    "title": {
+     "tg": "Қисми 37",
+     "ru": "Часть 37",
+     "en": "Part 37"
+    },
+    "durationSec": 1016,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/037.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-38",
     "title": {
      "tg": "Қисми 38",
      "ru": "Часть 38",
@@ -4145,6 +4885,46 @@ export const generatedWorks: Work[] = [
     },
     "durationSec": 854,
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/038.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-39",
+    "title": {
+     "tg": "Қисми 39",
+     "ru": "Часть 39",
+     "en": "Part 39"
+    },
+    "durationSec": 925,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/039.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-40",
+    "title": {
+     "tg": "Қисми 40",
+     "ru": "Часть 40",
+     "en": "Part 40"
+    },
+    "durationSec": 829,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/040.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-41",
+    "title": {
+     "tg": "Қисми 41",
+     "ru": "Часть 41",
+     "en": "Part 41"
+    },
+    "durationSec": 1117,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/041.mp3"
+   },
+   {
+    "id": "sinbodnomai-zahiri-42",
+    "title": {
+     "tg": "Қисми 42",
+     "ru": "Часть 42",
+     "en": "Part 42"
+    },
+    "durationSec": 1111,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sinbodnomai-zahiri/042.mp3"
    }
   ],
   "rating": 0,
@@ -4821,7 +5601,7 @@ export const generatedWorks: Work[] = [
    "ru": "Четверостишия о жизни, времени и радости. Запись литературной передачи «Гулбоғи сухан».",
    "en": "Quatrains on life, time and joy. Recorded for the literary programme “Gulboghi sukhan”."
   },
-  "durationMin": 29,
+  "durationMin": 55,
   "sessionMin": 7,
   "chapters": [
    {
@@ -4831,11 +5611,31 @@ export const generatedWorks: Work[] = [
      "ru": "Часть 1",
      "en": "Part 1"
     },
+    "durationSec": 364,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-khayyom-ruboiyot/001.mp3"
+   },
+   {
+    "id": "umari-khayyom-ruboiyot-2",
+    "title": {
+     "tg": "Қисми 1",
+     "ru": "Часть 1",
+     "en": "Part 1"
+    },
     "durationSec": 454,
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-khayyom-ruboiyot/002.mp3"
    },
    {
-    "id": "umari-khayyom-ruboiyot-2",
+    "id": "umari-khayyom-ruboiyot-3",
+    "title": {
+     "tg": "Қисми 2",
+     "ru": "Часть 2",
+     "en": "Part 2"
+    },
+    "durationSec": 413,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-khayyom-ruboiyot/003.mp3"
+   },
+   {
+    "id": "umari-khayyom-ruboiyot-4",
     "title": {
      "tg": "Қисми 2",
      "ru": "Часть 2",
@@ -4845,7 +5645,17 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-khayyom-ruboiyot/004.mp3"
    },
    {
-    "id": "umari-khayyom-ruboiyot-3",
+    "id": "umari-khayyom-ruboiyot-5",
+    "title": {
+     "tg": "Қисми 3",
+     "ru": "Часть 3",
+     "en": "Part 3"
+    },
+    "durationSec": 413,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-khayyom-ruboiyot/005.mp3"
+   },
+   {
+    "id": "umari-khayyom-ruboiyot-6",
     "title": {
      "tg": "Қисми 3",
      "ru": "Часть 3",
@@ -4855,7 +5665,17 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-khayyom-ruboiyot/006.mp3"
    },
    {
-    "id": "umari-khayyom-ruboiyot-4",
+    "id": "umari-khayyom-ruboiyot-7",
+    "title": {
+     "tg": "Қисми 4",
+     "ru": "Часть 4",
+     "en": "Part 4"
+    },
+    "durationSec": 365,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/umari-khayyom-ruboiyot/007.mp3"
+   },
+   {
+    "id": "umari-khayyom-ruboiyot-8",
     "title": {
      "tg": "Қисми 4",
      "ru": "Часть 4",
@@ -4905,11 +5725,51 @@ export const generatedWorks: Work[] = [
    "ru": "Сказания о великих суфиях. Запись литературной передачи «Гулбоғи сухан».",
    "en": "Accounts of the great Sufi masters. Recorded for the literary programme “Gulboghi sukhan”."
   },
-  "durationMin": 24,
+  "durationMin": 227,
   "sessionMin": 12,
   "chapters": [
    {
     "id": "fariduddini-attor-tazkirat-ul-avliyo-1",
+    "title": {
+     "tg": "Қисми 1",
+     "ru": "Часть 1",
+     "en": "Part 1"
+    },
+    "durationSec": 882,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/fariduddini-attor-tazkirat-ul-avliyo/001.mp3"
+   },
+   {
+    "id": "fariduddini-attor-tazkirat-ul-avliyo-2",
+    "title": {
+     "tg": "Қисми 2",
+     "ru": "Часть 2",
+     "en": "Part 2"
+    },
+    "durationSec": 749,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/fariduddini-attor-tazkirat-ul-avliyo/002.mp3"
+   },
+   {
+    "id": "fariduddini-attor-tazkirat-ul-avliyo-3",
+    "title": {
+     "tg": "Қисми 3",
+     "ru": "Часть 3",
+     "en": "Part 3"
+    },
+    "durationSec": 731,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/fariduddini-attor-tazkirat-ul-avliyo/003.mp3"
+   },
+   {
+    "id": "fariduddini-attor-tazkirat-ul-avliyo-4",
+    "title": {
+     "tg": "Қисми 4",
+     "ru": "Часть 4",
+     "en": "Part 4"
+    },
+    "durationSec": 515,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/fariduddini-attor-tazkirat-ul-avliyo/004.mp3"
+   },
+   {
+    "id": "fariduddini-attor-tazkirat-ul-avliyo-5",
     "title": {
      "tg": "Қисми 5",
      "ru": "Часть 5",
@@ -4919,7 +5779,47 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/fariduddini-attor-tazkirat-ul-avliyo/005.mp3"
    },
    {
-    "id": "fariduddini-attor-tazkirat-ul-avliyo-2",
+    "id": "fariduddini-attor-tazkirat-ul-avliyo-6",
+    "title": {
+     "tg": "Қисми 6",
+     "ru": "Часть 6",
+     "en": "Part 6"
+    },
+    "durationSec": 732,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/fariduddini-attor-tazkirat-ul-avliyo/006.mp3"
+   },
+   {
+    "id": "fariduddini-attor-tazkirat-ul-avliyo-7",
+    "title": {
+     "tg": "Қисми 7",
+     "ru": "Часть 7",
+     "en": "Part 7"
+    },
+    "durationSec": 732,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/fariduddini-attor-tazkirat-ul-avliyo/007.mp3"
+   },
+   {
+    "id": "fariduddini-attor-tazkirat-ul-avliyo-8",
+    "title": {
+     "tg": "Қисми 8",
+     "ru": "Часть 8",
+     "en": "Part 8"
+    },
+    "durationSec": 734,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/fariduddini-attor-tazkirat-ul-avliyo/008.mp3"
+   },
+   {
+    "id": "fariduddini-attor-tazkirat-ul-avliyo-9",
+    "title": {
+     "tg": "Қисми 9",
+     "ru": "Часть 9",
+     "en": "Part 9"
+    },
+    "durationSec": 785,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/fariduddini-attor-tazkirat-ul-avliyo/009.mp3"
+   },
+   {
+    "id": "fariduddini-attor-tazkirat-ul-avliyo-10",
     "title": {
      "tg": "Қисми 10",
      "ru": "Часть 10",
@@ -4927,6 +5827,96 @@ export const generatedWorks: Work[] = [
     },
     "durationSec": 731,
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/fariduddini-attor-tazkirat-ul-avliyo/010.mp3"
+   },
+   {
+    "id": "fariduddini-attor-tazkirat-ul-avliyo-11",
+    "title": {
+     "tg": "Қисми 11",
+     "ru": "Часть 11",
+     "en": "Part 11"
+    },
+    "durationSec": 796,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/fariduddini-attor-tazkirat-ul-avliyo/011.mp3"
+   },
+   {
+    "id": "fariduddini-attor-tazkirat-ul-avliyo-12",
+    "title": {
+     "tg": "Қисми 12",
+     "ru": "Часть 12",
+     "en": "Part 12"
+    },
+    "durationSec": 731,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/fariduddini-attor-tazkirat-ul-avliyo/012.mp3"
+   },
+   {
+    "id": "fariduddini-attor-tazkirat-ul-avliyo-13",
+    "title": {
+     "tg": "Қисми 13",
+     "ru": "Часть 13",
+     "en": "Part 13"
+    },
+    "durationSec": 731,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/fariduddini-attor-tazkirat-ul-avliyo/013.mp3"
+   },
+   {
+    "id": "fariduddini-attor-tazkirat-ul-avliyo-14",
+    "title": {
+     "tg": "Қисми 14",
+     "ru": "Часть 14",
+     "en": "Part 14"
+    },
+    "durationSec": 734,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/fariduddini-attor-tazkirat-ul-avliyo/014.mp3"
+   },
+   {
+    "id": "fariduddini-attor-tazkirat-ul-avliyo-15",
+    "title": {
+     "tg": "Қисми 15",
+     "ru": "Часть 15",
+     "en": "Part 15"
+    },
+    "durationSec": 509,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/fariduddini-attor-tazkirat-ul-avliyo/015.mp3"
+   },
+   {
+    "id": "fariduddini-attor-tazkirat-ul-avliyo-16",
+    "title": {
+     "tg": "Қисми 16",
+     "ru": "Часть 16",
+     "en": "Part 16"
+    },
+    "durationSec": 642,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/fariduddini-attor-tazkirat-ul-avliyo/016.mp3"
+   },
+   {
+    "id": "fariduddini-attor-tazkirat-ul-avliyo-17",
+    "title": {
+     "tg": "Қисми 17",
+     "ru": "Часть 17",
+     "en": "Part 17"
+    },
+    "durationSec": 874,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/fariduddini-attor-tazkirat-ul-avliyo/017.mp3"
+   },
+   {
+    "id": "fariduddini-attor-tazkirat-ul-avliyo-18",
+    "title": {
+     "tg": "Қисми 18",
+     "ru": "Часть 18",
+     "en": "Part 18"
+    },
+    "durationSec": 733,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/fariduddini-attor-tazkirat-ul-avliyo/018.mp3"
+   },
+   {
+    "id": "fariduddini-attor-tazkirat-ul-avliyo-19",
+    "title": {
+     "tg": "Қисми 19",
+     "ru": "Часть 19",
+     "en": "Part 19"
+    },
+    "durationSec": 546,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/fariduddini-attor-tazkirat-ul-avliyo/019.mp3"
    }
   ],
   "rating": 0,
@@ -5592,8 +6582,8 @@ export const generatedWorks: Work[] = [
    "ru": "Книга Гамзатова о родине, языке и людях. Запись литературной передачи «Гулбоғи сухан».",
    "en": "Gamzatov’s book about homeland, language and people. Recorded for the literary programme “Gulboghi sukhan”."
   },
-  "durationMin": 40,
-  "sessionMin": 13,
+  "durationMin": 584,
+  "sessionMin": 14,
   "chapters": [
    {
     "id": "rasul-ghamzatov-doghistoni-man-1",
@@ -5602,8 +6592,8 @@ export const generatedWorks: Work[] = [
      "ru": "Часть 1",
      "en": "Part 1"
     },
-    "durationSec": 660,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/040.mp3"
+    "durationSec": 707,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/001.mp3"
    },
    {
     "id": "rasul-ghamzatov-doghistoni-man-2",
@@ -5612,8 +6602,8 @@ export const generatedWorks: Work[] = [
      "ru": "Часть 2",
      "en": "Part 2"
     },
-    "durationSec": 798,
-    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/041.mp3"
+    "durationSec": 608,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/002.mp3"
    },
    {
     "id": "rasul-ghamzatov-doghistoni-man-3",
@@ -5621,6 +6611,396 @@ export const generatedWorks: Work[] = [
      "tg": "Қисми 3",
      "ru": "Часть 3",
      "en": "Part 3"
+    },
+    "durationSec": 730,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/003.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-4",
+    "title": {
+     "tg": "Қисми 4",
+     "ru": "Часть 4",
+     "en": "Part 4"
+    },
+    "durationSec": 915,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/004.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-5",
+    "title": {
+     "tg": "Қисми 5",
+     "ru": "Часть 5",
+     "en": "Part 5"
+    },
+    "durationSec": 840,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/005.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-6",
+    "title": {
+     "tg": "Қисми 6",
+     "ru": "Часть 6",
+     "en": "Part 6"
+    },
+    "durationSec": 799,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/006.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-7",
+    "title": {
+     "tg": "Қисми 7",
+     "ru": "Часть 7",
+     "en": "Part 7"
+    },
+    "durationSec": 915,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/007.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-8",
+    "title": {
+     "tg": "Қисми 8",
+     "ru": "Часть 8",
+     "en": "Part 8"
+    },
+    "durationSec": 799,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/008.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-9",
+    "title": {
+     "tg": "Қисми 9",
+     "ru": "Часть 9",
+     "en": "Part 9"
+    },
+    "durationSec": 839,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/009.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-10",
+    "title": {
+     "tg": "Қисми 10",
+     "ru": "Часть 10",
+     "en": "Part 10"
+    },
+    "durationSec": 799,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/010.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-11",
+    "title": {
+     "tg": "Қисми 11",
+     "ru": "Часть 11",
+     "en": "Part 11"
+    },
+    "durationSec": 757,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/011.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-12",
+    "title": {
+     "tg": "Қисми 12",
+     "ru": "Часть 12",
+     "en": "Part 12"
+    },
+    "durationSec": 800,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/012.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-13",
+    "title": {
+     "tg": "Қисми 13",
+     "ru": "Часть 13",
+     "en": "Part 13"
+    },
+    "durationSec": 718,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/013.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-14",
+    "title": {
+     "tg": "Қисми 14",
+     "ru": "Часть 14",
+     "en": "Part 14"
+    },
+    "durationSec": 800,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/014.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-15",
+    "title": {
+     "tg": "Қисми 15",
+     "ru": "Часть 15",
+     "en": "Part 15"
+    },
+    "durationSec": 800,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/015.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-16",
+    "title": {
+     "tg": "Қисми 16",
+     "ru": "Часть 16",
+     "en": "Part 16"
+    },
+    "durationSec": 802,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/016.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-17",
+    "title": {
+     "tg": "Қисми 17",
+     "ru": "Часть 17",
+     "en": "Part 17"
+    },
+    "durationSec": 894,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/017.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-18",
+    "title": {
+     "tg": "Қисми 18",
+     "ru": "Часть 18",
+     "en": "Part 18"
+    },
+    "durationSec": 799,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/018.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-19",
+    "title": {
+     "tg": "Қисми 19",
+     "ru": "Часть 19",
+     "en": "Part 19"
+    },
+    "durationSec": 803,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/019.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-20",
+    "title": {
+     "tg": "Қисми 20",
+     "ru": "Часть 20",
+     "en": "Part 20"
+    },
+    "durationSec": 881,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/020.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-21",
+    "title": {
+     "tg": "Қисми 21",
+     "ru": "Часть 21",
+     "en": "Part 21"
+    },
+    "durationSec": 842,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/021.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-22",
+    "title": {
+     "tg": "Қисми 22",
+     "ru": "Часть 22",
+     "en": "Part 22"
+    },
+    "durationSec": 1007,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/022.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-23",
+    "title": {
+     "tg": "Қисми 23",
+     "ru": "Часть 23",
+     "en": "Part 23"
+    },
+    "durationSec": 928,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/023.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-24",
+    "title": {
+     "tg": "Қисми 24",
+     "ru": "Часть 24",
+     "en": "Part 24"
+    },
+    "durationSec": 800,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/024.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-25",
+    "title": {
+     "tg": "Қисми 25",
+     "ru": "Часть 25",
+     "en": "Part 25"
+    },
+    "durationSec": 928,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/025.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-26",
+    "title": {
+     "tg": "Қисми 26",
+     "ru": "Часть 26",
+     "en": "Part 26"
+    },
+    "durationSec": 888,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/026.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-27",
+    "title": {
+     "tg": "Қисми 27",
+     "ru": "Часть 27",
+     "en": "Part 27"
+    },
+    "durationSec": 927,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/027.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-28",
+    "title": {
+     "tg": "Қисми 28",
+     "ru": "Часть 28",
+     "en": "Part 28"
+    },
+    "durationSec": 836,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/028.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-29",
+    "title": {
+     "tg": "Қисми 29",
+     "ru": "Часть 29",
+     "en": "Part 29"
+    },
+    "durationSec": 937,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/029.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-30",
+    "title": {
+     "tg": "Қисми 30",
+     "ru": "Часть 30",
+     "en": "Part 30"
+    },
+    "durationSec": 835,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/030.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-31",
+    "title": {
+     "tg": "Қисми 31",
+     "ru": "Часть 31",
+     "en": "Part 31"
+    },
+    "durationSec": 885,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/031.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-32",
+    "title": {
+     "tg": "Қисми 32",
+     "ru": "Часть 32",
+     "en": "Part 32"
+    },
+    "durationSec": 861,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/032.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-33",
+    "title": {
+     "tg": "Қисми 33",
+     "ru": "Часть 33",
+     "en": "Part 33"
+    },
+    "durationSec": 749,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/033.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-34",
+    "title": {
+     "tg": "Қисми 34",
+     "ru": "Часть 34",
+     "en": "Part 34"
+    },
+    "durationSec": 1044,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/034.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-35",
+    "title": {
+     "tg": "Қисми 35",
+     "ru": "Часть 35",
+     "en": "Part 35"
+    },
+    "durationSec": 652,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/035.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-36",
+    "title": {
+     "tg": "Қисми 36",
+     "ru": "Часть 36",
+     "en": "Part 36"
+    },
+    "durationSec": 799,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/036.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-37",
+    "title": {
+     "tg": "Қисми 37",
+     "ru": "Часть 37",
+     "en": "Part 37"
+    },
+    "durationSec": 894,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/037.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-38",
+    "title": {
+     "tg": "Қисми 38",
+     "ru": "Часть 38",
+     "en": "Part 38"
+    },
+    "durationSec": 843,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/038.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-39",
+    "title": {
+     "tg": "Қисми 39",
+     "ru": "Часть 39",
+     "en": "Part 39"
+    },
+    "durationSec": 986,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/039.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-40",
+    "title": {
+     "tg": "Қисми 40",
+     "ru": "Часть 40",
+     "en": "Part 40"
+    },
+    "durationSec": 660,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/040.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-41",
+    "title": {
+     "tg": "Қисми 41",
+     "ru": "Часть 41",
+     "en": "Part 41"
+    },
+    "durationSec": 798,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/041.mp3"
+   },
+   {
+    "id": "rasul-ghamzatov-doghistoni-man-42",
+    "title": {
+     "tg": "Қисми 42",
+     "ru": "Часть 42",
+     "en": "Part 42"
     },
     "durationSec": 915,
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/rasul-ghamzatov-doghistoni-man/042.mp3"
@@ -5666,11 +7046,401 @@ export const generatedWorks: Work[] = [
    "ru": "Роман. Запись литературной передачи «Гулбоғи сухан».",
    "en": "A novel. Recorded for the literary programme “Gulboghi sukhan”."
   },
-  "durationMin": 91,
+  "durationMin": 699,
   "sessionMin": 15,
   "chapters": [
    {
     "id": "bakhtiyor-murtazoev-naqbi-istiqlol-1",
+    "title": {
+     "tg": "Қисми 1",
+     "ru": "Часть 1",
+     "en": "Part 1"
+    },
+    "durationSec": 960,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/001.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-2",
+    "title": {
+     "tg": "Қисми 2",
+     "ru": "Часть 2",
+     "en": "Part 2"
+    },
+    "durationSec": 913,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/002.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-3",
+    "title": {
+     "tg": "Қисми 3",
+     "ru": "Часть 3",
+     "en": "Part 3"
+    },
+    "durationSec": 1041,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/003.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-4",
+    "title": {
+     "tg": "Қисми 4",
+     "ru": "Часть 4",
+     "en": "Part 4"
+    },
+    "durationSec": 861,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/004.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-5",
+    "title": {
+     "tg": "Қисми 5",
+     "ru": "Часть 5",
+     "en": "Part 5"
+    },
+    "durationSec": 923,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/005.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-6",
+    "title": {
+     "tg": "Қисми 6",
+     "ru": "Часть 6",
+     "en": "Part 6"
+    },
+    "durationSec": 950,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/006.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-7",
+    "title": {
+     "tg": "Қисми 7",
+     "ru": "Часть 7",
+     "en": "Part 7"
+    },
+    "durationSec": 846,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/007.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-8",
+    "title": {
+     "tg": "Қисми 8",
+     "ru": "Часть 8",
+     "en": "Part 8"
+    },
+    "durationSec": 922,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/008.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-9",
+    "title": {
+     "tg": "Қисми 9",
+     "ru": "Часть 9",
+     "en": "Part 9"
+    },
+    "durationSec": 927,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/009.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-10",
+    "title": {
+     "tg": "Қисми 10",
+     "ru": "Часть 10",
+     "en": "Part 10"
+    },
+    "durationSec": 925,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/010.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-11",
+    "title": {
+     "tg": "Қисми 11",
+     "ru": "Часть 11",
+     "en": "Part 11"
+    },
+    "durationSec": 765,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/011.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-12",
+    "title": {
+     "tg": "Қисми 12",
+     "ru": "Часть 12",
+     "en": "Part 12"
+    },
+    "durationSec": 892,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/012.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-13",
+    "title": {
+     "tg": "Қисми 13",
+     "ru": "Часть 13",
+     "en": "Part 13"
+    },
+    "durationSec": 897,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/013.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-14",
+    "title": {
+     "tg": "Қисми 14",
+     "ru": "Часть 14",
+     "en": "Part 14"
+    },
+    "durationSec": 853,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/014.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-15",
+    "title": {
+     "tg": "Қисми 15",
+     "ru": "Часть 15",
+     "en": "Part 15"
+    },
+    "durationSec": 898,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/015.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-16",
+    "title": {
+     "tg": "Қисми 16",
+     "ru": "Часть 16",
+     "en": "Part 16"
+    },
+    "durationSec": 877,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/016.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-17",
+    "title": {
+     "tg": "Қисми 17",
+     "ru": "Часть 17",
+     "en": "Part 17"
+    },
+    "durationSec": 1003,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/017.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-18",
+    "title": {
+     "tg": "Қисми 18",
+     "ru": "Часть 18",
+     "en": "Part 18"
+    },
+    "durationSec": 988,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/018.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-19",
+    "title": {
+     "tg": "Қисми 19",
+     "ru": "Часть 19",
+     "en": "Part 19"
+    },
+    "durationSec": 940,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/019.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-20",
+    "title": {
+     "tg": "Қисми 20",
+     "ru": "Часть 20",
+     "en": "Part 20"
+    },
+    "durationSec": 939,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/020.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-21",
+    "title": {
+     "tg": "Қисми 21",
+     "ru": "Часть 21",
+     "en": "Part 21"
+    },
+    "durationSec": 932,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/021.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-22",
+    "title": {
+     "tg": "Қисми 22",
+     "ru": "Часть 22",
+     "en": "Part 22"
+    },
+    "durationSec": 910,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/022.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-23",
+    "title": {
+     "tg": "Қисми 23",
+     "ru": "Часть 23",
+     "en": "Part 23"
+    },
+    "durationSec": 859,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/023.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-24",
+    "title": {
+     "tg": "Қисми 24",
+     "ru": "Часть 24",
+     "en": "Part 24"
+    },
+    "durationSec": 910,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/024.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-25",
+    "title": {
+     "tg": "Қисми 25",
+     "ru": "Часть 25",
+     "en": "Part 25"
+    },
+    "durationSec": 881,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/025.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-26",
+    "title": {
+     "tg": "Қисми 26",
+     "ru": "Часть 26",
+     "en": "Part 26"
+    },
+    "durationSec": 881,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/026.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-27",
+    "title": {
+     "tg": "Қисми 27",
+     "ru": "Часть 27",
+     "en": "Part 27"
+    },
+    "durationSec": 894,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/027.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-28",
+    "title": {
+     "tg": "Қисми 28",
+     "ru": "Часть 28",
+     "en": "Part 28"
+    },
+    "durationSec": 805,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/028.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-29",
+    "title": {
+     "tg": "Қисми 29",
+     "ru": "Часть 29",
+     "en": "Part 29"
+    },
+    "durationSec": 854,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/029.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-30",
+    "title": {
+     "tg": "Қисми 30",
+     "ru": "Часть 30",
+     "en": "Part 30"
+    },
+    "durationSec": 876,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/030.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-31",
+    "title": {
+     "tg": "Қисми 31",
+     "ru": "Часть 31",
+     "en": "Part 31"
+    },
+    "durationSec": 940,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/031.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-32",
+    "title": {
+     "tg": "Қисми 32",
+     "ru": "Часть 32",
+     "en": "Part 32"
+    },
+    "durationSec": 882,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/032.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-33",
+    "title": {
+     "tg": "Қисми 33",
+     "ru": "Часть 33",
+     "en": "Part 33"
+    },
+    "durationSec": 920,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/033.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-34",
+    "title": {
+     "tg": "Қисми 34",
+     "ru": "Часть 34",
+     "en": "Part 34"
+    },
+    "durationSec": 1015,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/034.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-35",
+    "title": {
+     "tg": "Қисми 35",
+     "ru": "Часть 35",
+     "en": "Part 35"
+    },
+    "durationSec": 951,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/035.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-36",
+    "title": {
+     "tg": "Қисми 36",
+     "ru": "Часть 36",
+     "en": "Part 36"
+    },
+    "durationSec": 879,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/036.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-37",
+    "title": {
+     "tg": "Қисми 37",
+     "ru": "Часть 37",
+     "en": "Part 37"
+    },
+    "durationSec": 948,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/037.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-38",
+    "title": {
+     "tg": "Қисми 38",
+     "ru": "Часть 38",
+     "en": "Part 38"
+    },
+    "durationSec": 899,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/038.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-39",
+    "title": {
+     "tg": "Қисми 39",
+     "ru": "Часть 39",
+     "en": "Part 39"
+    },
+    "durationSec": 960,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/039.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-40",
     "title": {
      "tg": "Қисми 40",
      "ru": "Часть 40",
@@ -5680,7 +7450,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/040.mp3"
    },
    {
-    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-2",
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-41",
     "title": {
      "tg": "Қисми 41",
      "ru": "Часть 41",
@@ -5690,7 +7460,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/041.mp3"
    },
    {
-    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-3",
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-42",
     "title": {
      "tg": "Қисми 42",
      "ru": "Часть 42",
@@ -5700,7 +7470,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/042.mp3"
    },
    {
-    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-4",
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-43",
     "title": {
      "tg": "Қисми 43",
      "ru": "Часть 43",
@@ -5710,7 +7480,17 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/043.mp3"
    },
    {
-    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-5",
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-44",
+    "title": {
+     "tg": "Қисми 44",
+     "ru": "Часть 44",
+     "en": "Part 44"
+    },
+    "durationSec": 974,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/044.mp3"
+   },
+   {
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-45",
     "title": {
      "tg": "Қисми 45",
      "ru": "Часть 45",
@@ -5720,7 +7500,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/bakhtiyor-murtazoev-naqbi-istiqlol/045.mp3"
    },
    {
-    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-6",
+    "id": "bakhtiyor-murtazoev-naqbi-istiqlol-46",
     "title": {
      "tg": "Қисми 46",
      "ru": "Часть 46",
@@ -5740,6 +7520,2973 @@ export const generatedWorks: Work[] = [
   "moods": [
    "story",
    "road"
+  ],
+  "audioStatus": "full",
+  "voice": {
+   "tg": "Ровӣ: Субҳон Ҷалилов",
+   "ru": "Читает Субҳон Джалилов",
+   "en": "Read by Subhon Jalilov"
+  }
+ },
+ {
+  "id": "jalol-ikromi-dukhtari-otash",
+  "type": "audiobook",
+  "title": {
+   "tg": "Духтари оташ",
+   "ru": "Дочь огня",
+   "en": "Daughter of Fire"
+  },
+  "coverTitle": "Духтари оташ",
+  "authorId": "ikromi",
+  "category": "literature",
+  "language": "tg",
+  "short": {
+   "tg": "Роман.",
+   "ru": "Роман.",
+   "en": "A novel."
+  },
+  "about": {
+   "tg": "Роман. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Роман. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "A novel. Recorded for the literary programme “Gulboghi sukhan”."
+  },
+  "durationMin": 1390,
+  "sessionMin": 13,
+  "chapters": [
+   {
+    "id": "jalol-ikromi-dukhtari-otash-1",
+    "title": {
+     "tg": "Қисми 1",
+     "ru": "Часть 1",
+     "en": "Part 1"
+    },
+    "durationSec": 805,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/001.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-2",
+    "title": {
+     "tg": "Қисми 2",
+     "ru": "Часть 2",
+     "en": "Part 2"
+    },
+    "durationSec": 877,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/002.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-3",
+    "title": {
+     "tg": "Қисми 3",
+     "ru": "Часть 3",
+     "en": "Part 3"
+    },
+    "durationSec": 877,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/003.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-4",
+    "title": {
+     "tg": "Қисми 4",
+     "ru": "Часть 4",
+     "en": "Part 4"
+    },
+    "durationSec": 919,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/004.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-5",
+    "title": {
+     "tg": "Қисми 5",
+     "ru": "Часть 5",
+     "en": "Part 5"
+    },
+    "durationSec": 798,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/005.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-6",
+    "title": {
+     "tg": "Қисми 6",
+     "ru": "Часть 6",
+     "en": "Part 6"
+    },
+    "durationSec": 766,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/006.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-7",
+    "title": {
+     "tg": "Қисми 7",
+     "ru": "Часть 7",
+     "en": "Part 7"
+    },
+    "durationSec": 697,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/007.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-8",
+    "title": {
+     "tg": "Қисми 8",
+     "ru": "Часть 8",
+     "en": "Part 8"
+    },
+    "durationSec": 798,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/008.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-9",
+    "title": {
+     "tg": "Қисми 9",
+     "ru": "Часть 9",
+     "en": "Part 9"
+    },
+    "durationSec": 754,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/009.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-10",
+    "title": {
+     "tg": "Қисми 10",
+     "ru": "Часть 10",
+     "en": "Part 10"
+    },
+    "durationSec": 776,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/010.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-11",
+    "title": {
+     "tg": "Қисми 11",
+     "ru": "Часть 11",
+     "en": "Part 11"
+    },
+    "durationSec": 750,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/011.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-12",
+    "title": {
+     "tg": "Қисми 12",
+     "ru": "Часть 12",
+     "en": "Part 12"
+    },
+    "durationSec": 815,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/012.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-13",
+    "title": {
+     "tg": "Қисми 13",
+     "ru": "Часть 13",
+     "en": "Part 13"
+    },
+    "durationSec": 717,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/013.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-14",
+    "title": {
+     "tg": "Қисми 14",
+     "ru": "Часть 14",
+     "en": "Part 14"
+    },
+    "durationSec": 732,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/014.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-15",
+    "title": {
+     "tg": "Қисми 15",
+     "ru": "Часть 15",
+     "en": "Part 15"
+    },
+    "durationSec": 727,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/015.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-16",
+    "title": {
+     "tg": "Қисми 16",
+     "ru": "Часть 16",
+     "en": "Part 16"
+    },
+    "durationSec": 823,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/016.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-17",
+    "title": {
+     "tg": "Қисми 17",
+     "ru": "Часть 17",
+     "en": "Part 17"
+    },
+    "durationSec": 748,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/017.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-18",
+    "title": {
+     "tg": "Қисми 18",
+     "ru": "Часть 18",
+     "en": "Part 18"
+    },
+    "durationSec": 769,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/018.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-19",
+    "title": {
+     "tg": "Қисми 19",
+     "ru": "Часть 19",
+     "en": "Part 19"
+    },
+    "durationSec": 717,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/019.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-20",
+    "title": {
+     "tg": "Қисми 20",
+     "ru": "Часть 20",
+     "en": "Part 20"
+    },
+    "durationSec": 709,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/020.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-21",
+    "title": {
+     "tg": "Қисми 21",
+     "ru": "Часть 21",
+     "en": "Part 21"
+    },
+    "durationSec": 825,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/021.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-22",
+    "title": {
+     "tg": "Қисми 22",
+     "ru": "Часть 22",
+     "en": "Part 22"
+    },
+    "durationSec": 810,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/022.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-23",
+    "title": {
+     "tg": "Қисми 23",
+     "ru": "Часть 23",
+     "en": "Part 23"
+    },
+    "durationSec": 776,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/023.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-24",
+    "title": {
+     "tg": "Қисми 24",
+     "ru": "Часть 24",
+     "en": "Part 24"
+    },
+    "durationSec": 761,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/024.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-25",
+    "title": {
+     "tg": "Қисми 25",
+     "ru": "Часть 25",
+     "en": "Part 25"
+    },
+    "durationSec": 847,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/025.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-26",
+    "title": {
+     "tg": "Қисми 26",
+     "ru": "Часть 26",
+     "en": "Part 26"
+    },
+    "durationSec": 837,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/026.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-27",
+    "title": {
+     "tg": "Қисми 26",
+     "ru": "Часть 26",
+     "en": "Part 26"
+    },
+    "durationSec": 745,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/027.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-28",
+    "title": {
+     "tg": "Қисми 27",
+     "ru": "Часть 27",
+     "en": "Part 27"
+    },
+    "durationSec": 800,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/028.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-29",
+    "title": {
+     "tg": "Қисми 28",
+     "ru": "Часть 28",
+     "en": "Part 28"
+    },
+    "durationSec": 745,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/029.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-30",
+    "title": {
+     "tg": "Қисми 29",
+     "ru": "Часть 29",
+     "en": "Part 29"
+    },
+    "durationSec": 728,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/030.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-31",
+    "title": {
+     "tg": "Қисми 30",
+     "ru": "Часть 30",
+     "en": "Part 30"
+    },
+    "durationSec": 686,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/031.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-32",
+    "title": {
+     "tg": "Қисми 31",
+     "ru": "Часть 31",
+     "en": "Part 31"
+    },
+    "durationSec": 773,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/032.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-33",
+    "title": {
+     "tg": "Қисми 32",
+     "ru": "Часть 32",
+     "en": "Part 32"
+    },
+    "durationSec": 773,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/033.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-34",
+    "title": {
+     "tg": "Қисми 33",
+     "ru": "Часть 33",
+     "en": "Part 33"
+    },
+    "durationSec": 773,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/034.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-35",
+    "title": {
+     "tg": "Қисми 34",
+     "ru": "Часть 34",
+     "en": "Part 34"
+    },
+    "durationSec": 876,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/035.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-36",
+    "title": {
+     "tg": "Қисми 35",
+     "ru": "Часть 35",
+     "en": "Part 35"
+    },
+    "durationSec": 785,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/036.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-37",
+    "title": {
+     "tg": "Қисми 36",
+     "ru": "Часть 36",
+     "en": "Part 36"
+    },
+    "durationSec": 855,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/037.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-38",
+    "title": {
+     "tg": "Қисми 37",
+     "ru": "Часть 37",
+     "en": "Part 37"
+    },
+    "durationSec": 785,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/038.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-39",
+    "title": {
+     "tg": "Қисми 38",
+     "ru": "Часть 38",
+     "en": "Part 38"
+    },
+    "durationSec": 797,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/039.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-40",
+    "title": {
+     "tg": "Қисми 39",
+     "ru": "Часть 39",
+     "en": "Part 39"
+    },
+    "durationSec": 810,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/040.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-41",
+    "title": {
+     "tg": "Қисми 40",
+     "ru": "Часть 40",
+     "en": "Part 40"
+    },
+    "durationSec": 799,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/041.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-42",
+    "title": {
+     "tg": "Қисми 41",
+     "ru": "Часть 41",
+     "en": "Part 41"
+    },
+    "durationSec": 770,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/042.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-43",
+    "title": {
+     "tg": "Қисми 42",
+     "ru": "Часть 42",
+     "en": "Part 42"
+    },
+    "durationSec": 861,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/043.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-44",
+    "title": {
+     "tg": "Қисми 43",
+     "ru": "Часть 43",
+     "en": "Part 43"
+    },
+    "durationSec": 787,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/044.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-45",
+    "title": {
+     "tg": "Қисми 44",
+     "ru": "Часть 44",
+     "en": "Part 44"
+    },
+    "durationSec": 796,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/045.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-46",
+    "title": {
+     "tg": "Қисми 45",
+     "ru": "Часть 45",
+     "en": "Part 45"
+    },
+    "durationSec": 779,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/046.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-47",
+    "title": {
+     "tg": "Қисми 46",
+     "ru": "Часть 46",
+     "en": "Part 46"
+    },
+    "durationSec": 875,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/047.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-48",
+    "title": {
+     "tg": "Қисми 47",
+     "ru": "Часть 47",
+     "en": "Part 47"
+    },
+    "durationSec": 883,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/048.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-49",
+    "title": {
+     "tg": "Қисми 48",
+     "ru": "Часть 48",
+     "en": "Part 48"
+    },
+    "durationSec": 907,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/049.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-50",
+    "title": {
+     "tg": "Қисми 49",
+     "ru": "Часть 49",
+     "en": "Part 49"
+    },
+    "durationSec": 779,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/050.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-51",
+    "title": {
+     "tg": "Қисми 50",
+     "ru": "Часть 50",
+     "en": "Part 50"
+    },
+    "durationSec": 718,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/051.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-52",
+    "title": {
+     "tg": "Қисми 51",
+     "ru": "Часть 51",
+     "en": "Part 51"
+    },
+    "durationSec": 816,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/052.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-53",
+    "title": {
+     "tg": "Қисми 52",
+     "ru": "Часть 52",
+     "en": "Part 52"
+    },
+    "durationSec": 723,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/053.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-54",
+    "title": {
+     "tg": "Қисми 53",
+     "ru": "Часть 53",
+     "en": "Part 53"
+    },
+    "durationSec": 789,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/054.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-55",
+    "title": {
+     "tg": "Қисми 55",
+     "ru": "Часть 55",
+     "en": "Part 55"
+    },
+    "durationSec": 773,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/055.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-56",
+    "title": {
+     "tg": "Қисми 56",
+     "ru": "Часть 56",
+     "en": "Part 56"
+    },
+    "durationSec": 791,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/056.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-57",
+    "title": {
+     "tg": "Қисми 57",
+     "ru": "Часть 57",
+     "en": "Part 57"
+    },
+    "durationSec": 791,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/057.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-58",
+    "title": {
+     "tg": "Қисми 58",
+     "ru": "Часть 58",
+     "en": "Part 58"
+    },
+    "durationSec": 788,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/058.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-59",
+    "title": {
+     "tg": "Қисми 59",
+     "ru": "Часть 59",
+     "en": "Part 59"
+    },
+    "durationSec": 773,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/059.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-60",
+    "title": {
+     "tg": "Қисми 60",
+     "ru": "Часть 60",
+     "en": "Part 60"
+    },
+    "durationSec": 816,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/060.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-61",
+    "title": {
+     "tg": "Қисми 61",
+     "ru": "Часть 61",
+     "en": "Part 61"
+    },
+    "durationSec": 773,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/061.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-62",
+    "title": {
+     "tg": "Қисми 62",
+     "ru": "Часть 62",
+     "en": "Part 62"
+    },
+    "durationSec": 744,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/062.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-63",
+    "title": {
+     "tg": "Қисми 63",
+     "ru": "Часть 63",
+     "en": "Part 63"
+    },
+    "durationSec": 835,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/063.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-64",
+    "title": {
+     "tg": "Қисми 64",
+     "ru": "Часть 64",
+     "en": "Part 64"
+    },
+    "durationSec": 835,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/064.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-65",
+    "title": {
+     "tg": "Қисми 65",
+     "ru": "Часть 65",
+     "en": "Part 65"
+    },
+    "durationSec": 791,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/065.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-66",
+    "title": {
+     "tg": "Қисми 66",
+     "ru": "Часть 66",
+     "en": "Part 66"
+    },
+    "durationSec": 836,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/066.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-67",
+    "title": {
+     "tg": "Қисми 67",
+     "ru": "Часть 67",
+     "en": "Part 67"
+    },
+    "durationSec": 791,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/067.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-68",
+    "title": {
+     "tg": "Қисми 68",
+     "ru": "Часть 68",
+     "en": "Part 68"
+    },
+    "durationSec": 836,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/068.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-69",
+    "title": {
+     "tg": "Қисми 69",
+     "ru": "Часть 69",
+     "en": "Part 69"
+    },
+    "durationSec": 776,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/069.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-70",
+    "title": {
+     "tg": "Қисми 70",
+     "ru": "Часть 70",
+     "en": "Part 70"
+    },
+    "durationSec": 822,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/070.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-71",
+    "title": {
+     "tg": "Қисми 71",
+     "ru": "Часть 71",
+     "en": "Part 71"
+    },
+    "durationSec": 702,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/071.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-72",
+    "title": {
+     "tg": "Қисми 72",
+     "ru": "Часть 72",
+     "en": "Part 72"
+    },
+    "durationSec": 844,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/072.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-73",
+    "title": {
+     "tg": "Қисми 73",
+     "ru": "Часть 73",
+     "en": "Part 73"
+    },
+    "durationSec": 781,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/073.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-74",
+    "title": {
+     "tg": "Қисми 74",
+     "ru": "Часть 74",
+     "en": "Part 74"
+    },
+    "durationSec": 781,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/074.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-75",
+    "title": {
+     "tg": "Қисми 75",
+     "ru": "Часть 75",
+     "en": "Part 75"
+    },
+    "durationSec": 799,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/075.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-76",
+    "title": {
+     "tg": "Қисми 76",
+     "ru": "Часть 76",
+     "en": "Part 76"
+    },
+    "durationSec": 731,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/076.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-77",
+    "title": {
+     "tg": "Қисми 77",
+     "ru": "Часть 77",
+     "en": "Part 77"
+    },
+    "durationSec": 731,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/077.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-78",
+    "title": {
+     "tg": "Қисми 78",
+     "ru": "Часть 78",
+     "en": "Part 78"
+    },
+    "durationSec": 767,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/078.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-79",
+    "title": {
+     "tg": "Қисми 79",
+     "ru": "Часть 79",
+     "en": "Part 79"
+    },
+    "durationSec": 858,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/079.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-80",
+    "title": {
+     "tg": "Қисми 80",
+     "ru": "Часть 80",
+     "en": "Part 80"
+    },
+    "durationSec": 707,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/080.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-81",
+    "title": {
+     "tg": "Қисми 81",
+     "ru": "Часть 81",
+     "en": "Part 81"
+    },
+    "durationSec": 806,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/081.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-82",
+    "title": {
+     "tg": "Қисми 82",
+     "ru": "Часть 82",
+     "en": "Part 82"
+    },
+    "durationSec": 799,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/082.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-83",
+    "title": {
+     "tg": "Қисми 83",
+     "ru": "Часть 83",
+     "en": "Part 83"
+    },
+    "durationSec": 761,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/083.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-84",
+    "title": {
+     "tg": "Қисми 84",
+     "ru": "Часть 84",
+     "en": "Part 84"
+    },
+    "durationSec": 733,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/084.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-85",
+    "title": {
+     "tg": "Қисми 85",
+     "ru": "Часть 85",
+     "en": "Part 85"
+    },
+    "durationSec": 777,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/085.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-86",
+    "title": {
+     "tg": "Қисми 86",
+     "ru": "Часть 86",
+     "en": "Part 86"
+    },
+    "durationSec": 791,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/086.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-87",
+    "title": {
+     "tg": "Қисми 87",
+     "ru": "Часть 87",
+     "en": "Part 87"
+    },
+    "durationSec": 771,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/087.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-88",
+    "title": {
+     "tg": "Қисми 88",
+     "ru": "Часть 88",
+     "en": "Part 88"
+    },
+    "durationSec": 768,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/088.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-89",
+    "title": {
+     "tg": "Қисми 89",
+     "ru": "Часть 89",
+     "en": "Part 89"
+    },
+    "durationSec": 747,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/089.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-90",
+    "title": {
+     "tg": "Қисми 90",
+     "ru": "Часть 90",
+     "en": "Part 90"
+    },
+    "durationSec": 792,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/090.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-91",
+    "title": {
+     "tg": "Қисми 91",
+     "ru": "Часть 91",
+     "en": "Part 91"
+    },
+    "durationSec": 741,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/091.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-92",
+    "title": {
+     "tg": "Қисми 92",
+     "ru": "Часть 92",
+     "en": "Part 92"
+    },
+    "durationSec": 809,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/092.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-93",
+    "title": {
+     "tg": "Қисми 93",
+     "ru": "Часть 93",
+     "en": "Part 93"
+    },
+    "durationSec": 841,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/093.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-94",
+    "title": {
+     "tg": "Қисми 94",
+     "ru": "Часть 94",
+     "en": "Part 94"
+    },
+    "durationSec": 858,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/094.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-95",
+    "title": {
+     "tg": "Қисми 95",
+     "ru": "Часть 95",
+     "en": "Part 95"
+    },
+    "durationSec": 734,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/095.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-96",
+    "title": {
+     "tg": "Қисми 96",
+     "ru": "Часть 96",
+     "en": "Part 96"
+    },
+    "durationSec": 774,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/096.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-97",
+    "title": {
+     "tg": "Қисми 97",
+     "ru": "Часть 97",
+     "en": "Part 97"
+    },
+    "durationSec": 881,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/097.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-98",
+    "title": {
+     "tg": "Қисми 98",
+     "ru": "Часть 98",
+     "en": "Part 98"
+    },
+    "durationSec": 837,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/098.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-99",
+    "title": {
+     "tg": "Қисми 99",
+     "ru": "Часть 99",
+     "en": "Part 99"
+    },
+    "durationSec": 784,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/099.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-100",
+    "title": {
+     "tg": "Қисми 100",
+     "ru": "Часть 100",
+     "en": "Part 100"
+    },
+    "durationSec": 774,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/100.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-101",
+    "title": {
+     "tg": "Қисми 101",
+     "ru": "Часть 101",
+     "en": "Part 101"
+    },
+    "durationSec": 806,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/101.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-102",
+    "title": {
+     "tg": "Қисми 102",
+     "ru": "Часть 102",
+     "en": "Part 102"
+    },
+    "durationSec": 756,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/102.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-103",
+    "title": {
+     "tg": "Қисми 103",
+     "ru": "Часть 103",
+     "en": "Part 103"
+    },
+    "durationSec": 740,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/103.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-104",
+    "title": {
+     "tg": "Қисми 104",
+     "ru": "Часть 104",
+     "en": "Part 104"
+    },
+    "durationSec": 742,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/104.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-105",
+    "title": {
+     "tg": "Қисми 105",
+     "ru": "Часть 105",
+     "en": "Part 105"
+    },
+    "durationSec": 777,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/105.mp3"
+   },
+   {
+    "id": "jalol-ikromi-dukhtari-otash-106",
+    "title": {
+     "tg": "Қисми 106",
+     "ru": "Часть 106",
+     "en": "Part 106"
+    },
+    "durationSec": 681,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/jalol-ikromi-dukhtari-otash/106.mp3"
+   }
+  ],
+  "rating": 0,
+  "plays": 0,
+  "addedAt": "2020-08-30",
+  "cover": {
+   "tone": "red",
+   "motif": "sun"
+  },
+  "moods": [
+   "story"
+  ],
+  "audioStatus": "full",
+  "voice": {
+   "tg": "Ровӣ: Субҳон Ҷалилов",
+   "ru": "Читает Субҳон Джалилов",
+   "en": "Read by Subhon Jalilov"
+  }
+ },
+ {
+  "id": "sayf-rahimzod-afardi-doghhoi-oftobi",
+  "type": "audiobook",
+  "title": {
+   "tg": "Доғҳои офтобӣ",
+   "ru": "Солнечные пятна",
+   "en": "Sunspots"
+  },
+  "coverTitle": "Доғҳои офтобӣ",
+  "authorId": "afardi",
+  "category": "literature",
+  "language": "tg",
+  "short": {
+   "tg": "Китоби Сайф Раҳимзод Афардӣ.",
+   "ru": "Книга Сайфа Рахимзода Афарди.",
+   "en": "A book by Sayf Rahimzod Afardi."
+  },
+  "about": {
+   "tg": "Китоби Сайф Раҳимзод Афардӣ. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Книга Сайфа Рахимзода Афарди. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "A book by Sayf Rahimzod Afardi. Recorded for the literary programme “Gulboghi sukhan”."
+  },
+  "durationMin": 523,
+  "sessionMin": 13,
+  "chapters": [
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-1",
+    "title": {
+     "tg": "Қисми 1",
+     "ru": "Часть 1",
+     "en": "Part 1"
+    },
+    "durationSec": 800,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/001.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-2",
+    "title": {
+     "tg": "Қисми 2",
+     "ru": "Часть 2",
+     "en": "Part 2"
+    },
+    "durationSec": 944,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/002.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-3",
+    "title": {
+     "tg": "Қисми 3",
+     "ru": "Часть 3",
+     "en": "Part 3"
+    },
+    "durationSec": 758,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/003.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-4",
+    "title": {
+     "tg": "Қисми 4",
+     "ru": "Часть 4",
+     "en": "Part 4"
+    },
+    "durationSec": 758,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/004.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-5",
+    "title": {
+     "tg": "Қисми 5",
+     "ru": "Часть 5",
+     "en": "Part 5"
+    },
+    "durationSec": 770,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/005.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-6",
+    "title": {
+     "tg": "Қисми 6",
+     "ru": "Часть 6",
+     "en": "Part 6"
+    },
+    "durationSec": 805,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/006.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-7",
+    "title": {
+     "tg": "Қисми 7",
+     "ru": "Часть 7",
+     "en": "Part 7"
+    },
+    "durationSec": 658,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/007.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-8",
+    "title": {
+     "tg": "Қисми 8",
+     "ru": "Часть 8",
+     "en": "Part 8"
+    },
+    "durationSec": 835,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/008.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-9",
+    "title": {
+     "tg": "Қисми 9",
+     "ru": "Часть 9",
+     "en": "Part 9"
+    },
+    "durationSec": 749,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/009.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-10",
+    "title": {
+     "tg": "Қисми 10",
+     "ru": "Часть 10",
+     "en": "Part 10"
+    },
+    "durationSec": 832,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/010.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-11",
+    "title": {
+     "tg": "Қисми 12",
+     "ru": "Часть 12",
+     "en": "Part 12"
+    },
+    "durationSec": 804,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/011.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-12",
+    "title": {
+     "tg": "Қисми 13",
+     "ru": "Часть 13",
+     "en": "Part 13"
+    },
+    "durationSec": 1020,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/012.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-13",
+    "title": {
+     "tg": "Қисми 14",
+     "ru": "Часть 14",
+     "en": "Part 14"
+    },
+    "durationSec": 809,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/013.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-14",
+    "title": {
+     "tg": "Қисми 15",
+     "ru": "Часть 15",
+     "en": "Part 15"
+    },
+    "durationSec": 761,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/014.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-15",
+    "title": {
+     "tg": "Қисми 16",
+     "ru": "Часть 16",
+     "en": "Part 16"
+    },
+    "durationSec": 913,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/015.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-16",
+    "title": {
+     "tg": "Қисми 17",
+     "ru": "Часть 17",
+     "en": "Part 17"
+    },
+    "durationSec": 864,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/016.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-17",
+    "title": {
+     "tg": "Қисми 18",
+     "ru": "Часть 18",
+     "en": "Part 18"
+    },
+    "durationSec": 796,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/017.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-18",
+    "title": {
+     "tg": "Қисми 19",
+     "ru": "Часть 19",
+     "en": "Part 19"
+    },
+    "durationSec": 821,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/018.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-19",
+    "title": {
+     "tg": "Қисми 20",
+     "ru": "Часть 20",
+     "en": "Part 20"
+    },
+    "durationSec": 605,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/019.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-20",
+    "title": {
+     "tg": "Қисми 21",
+     "ru": "Часть 21",
+     "en": "Part 21"
+    },
+    "durationSec": 835,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/020.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-21",
+    "title": {
+     "tg": "Қисми 22",
+     "ru": "Часть 22",
+     "en": "Part 22"
+    },
+    "durationSec": 787,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/021.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-22",
+    "title": {
+     "tg": "Қисми 23",
+     "ru": "Часть 23",
+     "en": "Part 23"
+    },
+    "durationSec": 695,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/022.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-23",
+    "title": {
+     "tg": "Қисми 24",
+     "ru": "Часть 24",
+     "en": "Part 24"
+    },
+    "durationSec": 807,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/023.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-24",
+    "title": {
+     "tg": "Қисми 25",
+     "ru": "Часть 25",
+     "en": "Part 25"
+    },
+    "durationSec": 684,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/024.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-25",
+    "title": {
+     "tg": "Қисми 26",
+     "ru": "Часть 26",
+     "en": "Part 26"
+    },
+    "durationSec": 805,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/025.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-26",
+    "title": {
+     "tg": "Қисми 27",
+     "ru": "Часть 27",
+     "en": "Part 27"
+    },
+    "durationSec": 745,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/026.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-27",
+    "title": {
+     "tg": "Қисми 28",
+     "ru": "Часть 28",
+     "en": "Part 28"
+    },
+    "durationSec": 789,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/027.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-28",
+    "title": {
+     "tg": "Қисми 29",
+     "ru": "Часть 29",
+     "en": "Part 29"
+    },
+    "durationSec": 796,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/028.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-29",
+    "title": {
+     "tg": "Қисми 30",
+     "ru": "Часть 30",
+     "en": "Part 30"
+    },
+    "durationSec": 684,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/029.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-30",
+    "title": {
+     "tg": "Қисми 31",
+     "ru": "Часть 31",
+     "en": "Part 31"
+    },
+    "durationSec": 861,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/030.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-31",
+    "title": {
+     "tg": "Қисми 32",
+     "ru": "Часть 32",
+     "en": "Part 32"
+    },
+    "durationSec": 802,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/031.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-32",
+    "title": {
+     "tg": "Қисми 33",
+     "ru": "Часть 33",
+     "en": "Part 33"
+    },
+    "durationSec": 888,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/032.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-33",
+    "title": {
+     "tg": "Қисми 34",
+     "ru": "Часть 34",
+     "en": "Part 34"
+    },
+    "durationSec": 819,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/033.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-34",
+    "title": {
+     "tg": "Қисми 35",
+     "ru": "Часть 35",
+     "en": "Part 35"
+    },
+    "durationSec": 734,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/034.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-35",
+    "title": {
+     "tg": "Қисми 37",
+     "ru": "Часть 37",
+     "en": "Part 37"
+    },
+    "durationSec": 771,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/035.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-36",
+    "title": {
+     "tg": "Қисми 38",
+     "ru": "Часть 38",
+     "en": "Part 38"
+    },
+    "durationSec": 823,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/036.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-37",
+    "title": {
+     "tg": "Қисми 39",
+     "ru": "Часть 39",
+     "en": "Part 39"
+    },
+    "durationSec": 767,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/037.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-38",
+    "title": {
+     "tg": "Қисми 40",
+     "ru": "Часть 40",
+     "en": "Part 40"
+    },
+    "durationSec": 822,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/038.mp3"
+   },
+   {
+    "id": "sayf-rahimzod-afardi-doghhoi-oftobi-39",
+    "title": {
+     "tg": "Қисми 41",
+     "ru": "Часть 41",
+     "en": "Part 41"
+    },
+    "durationSec": 1156,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sayf-rahimzod-afardi-doghhoi-oftobi/039.mp3"
+   }
+  ],
+  "rating": 0,
+  "plays": 0,
+  "addedAt": "2020-07-13",
+  "cover": {
+   "tone": "cream",
+   "motif": "sun"
+  },
+  "moods": [
+   "story"
+  ],
+  "audioStatus": "full",
+  "voice": {
+   "tg": "Ровӣ: Субҳон Ҷалилов",
+   "ru": "Читает Субҳон Джалилов",
+   "en": "Read by Subhon Jalilov"
+  }
+ },
+ {
+  "id": "salim-ayubzod-majmui-qissavu-hikoyaho",
+  "type": "audiobook",
+  "title": {
+   "tg": "Қиссаву ҳикояҳо",
+   "ru": "Повести и рассказы",
+   "en": "Novellas and Stories"
+  },
+  "coverTitle": "Қиссаву ҳикояҳо",
+  "authorId": "ayubzod",
+  "category": "literature",
+  "language": "tg",
+  "short": {
+   "tg": "Маҷмӯи қисса ва ҳикояҳо.",
+   "ru": "Сборник повестей и рассказов.",
+   "en": "A collection of novellas and stories."
+  },
+  "about": {
+   "tg": "Маҷмӯи қисса ва ҳикояҳо. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Сборник повестей и рассказов. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "A collection of novellas and stories. Recorded for the literary programme “Gulboghi sukhan”."
+  },
+  "durationMin": 241,
+  "sessionMin": 13,
+  "chapters": [
+   {
+    "id": "salim-ayubzod-majmui-qissavu-hikoyaho-1",
+    "title": {
+     "tg": "Қисми 1",
+     "ru": "Часть 1",
+     "en": "Part 1"
+    },
+    "durationSec": 795,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/salim-ayubzod-majmui-qissavu-hikoyaho/001.mp3"
+   },
+   {
+    "id": "salim-ayubzod-majmui-qissavu-hikoyaho-2",
+    "title": {
+     "tg": "Қисми 2",
+     "ru": "Часть 2",
+     "en": "Part 2"
+    },
+    "durationSec": 746,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/salim-ayubzod-majmui-qissavu-hikoyaho/002.mp3"
+   },
+   {
+    "id": "salim-ayubzod-majmui-qissavu-hikoyaho-3",
+    "title": {
+     "tg": "Қисми 3",
+     "ru": "Часть 3",
+     "en": "Part 3"
+    },
+    "durationSec": 905,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/salim-ayubzod-majmui-qissavu-hikoyaho/003.mp3"
+   },
+   {
+    "id": "salim-ayubzod-majmui-qissavu-hikoyaho-4",
+    "title": {
+     "tg": "Қисми 4",
+     "ru": "Часть 4",
+     "en": "Part 4"
+    },
+    "durationSec": 784,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/salim-ayubzod-majmui-qissavu-hikoyaho/004.mp3"
+   },
+   {
+    "id": "salim-ayubzod-majmui-qissavu-hikoyaho-5",
+    "title": {
+     "tg": "Қисми 5",
+     "ru": "Часть 5",
+     "en": "Part 5"
+    },
+    "durationSec": 909,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/salim-ayubzod-majmui-qissavu-hikoyaho/005.mp3"
+   },
+   {
+    "id": "salim-ayubzod-majmui-qissavu-hikoyaho-6",
+    "title": {
+     "tg": "Қисми 6",
+     "ru": "Часть 6",
+     "en": "Part 6"
+    },
+    "durationSec": 780,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/salim-ayubzod-majmui-qissavu-hikoyaho/006.mp3"
+   },
+   {
+    "id": "salim-ayubzod-majmui-qissavu-hikoyaho-7",
+    "title": {
+     "tg": "Қисми 7",
+     "ru": "Часть 7",
+     "en": "Part 7"
+    },
+    "durationSec": 1038,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/salim-ayubzod-majmui-qissavu-hikoyaho/007.mp3"
+   },
+   {
+    "id": "salim-ayubzod-majmui-qissavu-hikoyaho-8",
+    "title": {
+     "tg": "Қисми 8",
+     "ru": "Часть 8",
+     "en": "Part 8"
+    },
+    "durationSec": 1038,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/salim-ayubzod-majmui-qissavu-hikoyaho/008.mp3"
+   },
+   {
+    "id": "salim-ayubzod-majmui-qissavu-hikoyaho-9",
+    "title": {
+     "tg": "Қисми 9",
+     "ru": "Часть 9",
+     "en": "Part 9"
+    },
+    "durationSec": 822,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/salim-ayubzod-majmui-qissavu-hikoyaho/009.mp3"
+   },
+   {
+    "id": "salim-ayubzod-majmui-qissavu-hikoyaho-10",
+    "title": {
+     "tg": "Қисми 10",
+     "ru": "Часть 10",
+     "en": "Part 10"
+    },
+    "durationSec": 841,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/salim-ayubzod-majmui-qissavu-hikoyaho/010.mp3"
+   },
+   {
+    "id": "salim-ayubzod-majmui-qissavu-hikoyaho-11",
+    "title": {
+     "tg": "Қисми 11",
+     "ru": "Часть 11",
+     "en": "Part 11"
+    },
+    "durationSec": 493,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/salim-ayubzod-majmui-qissavu-hikoyaho/011.mp3"
+   },
+   {
+    "id": "salim-ayubzod-majmui-qissavu-hikoyaho-12",
+    "title": {
+     "tg": "Қисми 12",
+     "ru": "Часть 12",
+     "en": "Part 12"
+    },
+    "durationSec": 803,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/salim-ayubzod-majmui-qissavu-hikoyaho/012.mp3"
+   },
+   {
+    "id": "salim-ayubzod-majmui-qissavu-hikoyaho-13",
+    "title": {
+     "tg": "Қисми 13",
+     "ru": "Часть 13",
+     "en": "Part 13"
+    },
+    "durationSec": 890,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/salim-ayubzod-majmui-qissavu-hikoyaho/013.mp3"
+   },
+   {
+    "id": "salim-ayubzod-majmui-qissavu-hikoyaho-14",
+    "title": {
+     "tg": "Қисми 14",
+     "ru": "Часть 14",
+     "en": "Part 14"
+    },
+    "durationSec": 806,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/salim-ayubzod-majmui-qissavu-hikoyaho/014.mp3"
+   },
+   {
+    "id": "salim-ayubzod-majmui-qissavu-hikoyaho-15",
+    "title": {
+     "tg": "Қисми 15",
+     "ru": "Часть 15",
+     "en": "Part 15"
+    },
+    "durationSec": 770,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/salim-ayubzod-majmui-qissavu-hikoyaho/015.mp3"
+   },
+   {
+    "id": "salim-ayubzod-majmui-qissavu-hikoyaho-16",
+    "title": {
+     "tg": "Қисми 16",
+     "ru": "Часть 16",
+     "en": "Part 16"
+    },
+    "durationSec": 732,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/salim-ayubzod-majmui-qissavu-hikoyaho/016.mp3"
+   },
+   {
+    "id": "salim-ayubzod-majmui-qissavu-hikoyaho-17",
+    "title": {
+     "tg": "Қисми 17",
+     "ru": "Часть 17",
+     "en": "Part 17"
+    },
+    "durationSec": 676,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/salim-ayubzod-majmui-qissavu-hikoyaho/017.mp3"
+   },
+   {
+    "id": "salim-ayubzod-majmui-qissavu-hikoyaho-18",
+    "title": {
+     "tg": "Қисми 18",
+     "ru": "Часть 18",
+     "en": "Part 18"
+    },
+    "durationSec": 617,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/salim-ayubzod-majmui-qissavu-hikoyaho/018.mp3"
+   }
+  ],
+  "rating": 0,
+  "plays": 0,
+  "addedAt": "2020-06-21",
+  "cover": {
+   "tone": "paper",
+   "motif": "lines"
+  },
+  "moods": [
+   "story"
+  ],
+  "audioStatus": "full",
+  "voice": {
+   "tg": "Ровӣ: Субҳон Ҷалилов",
+   "ru": "Читает Субҳон Джалилов",
+   "en": "Read by Subhon Jalilov"
+  }
+ },
+ {
+  "id": "gulsifat-shahidi-hikoyaho",
+  "type": "audiobook",
+  "title": {
+   "tg": "Ҳикояҳо",
+   "ru": "Рассказы",
+   "en": "Stories"
+  },
+  "coverTitle": "Ҳикояҳо",
+  "authorId": "shahidi",
+  "category": "literature",
+  "language": "tg",
+  "short": {
+   "tg": "Маҷмӯи ҳикояҳо.",
+   "ru": "Сборник рассказов.",
+   "en": "A collection of stories."
+  },
+  "about": {
+   "tg": "Маҷмӯи ҳикояҳо. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Сборник рассказов. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "A collection of stories. Recorded for the literary programme “Gulboghi sukhan”."
+  },
+  "durationMin": 103,
+  "sessionMin": 10,
+  "chapters": [
+   {
+    "id": "gulsifat-shahidi-hikoyaho-1",
+    "title": {
+     "tg": "Қисми 1",
+     "ru": "Часть 1",
+     "en": "Part 1"
+    },
+    "durationSec": 724,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/gulsifat-shahidi-hikoyaho/001.mp3"
+   },
+   {
+    "id": "gulsifat-shahidi-hikoyaho-2",
+    "title": {
+     "tg": "Қисми 2",
+     "ru": "Часть 2",
+     "en": "Part 2"
+    },
+    "durationSec": 623,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/gulsifat-shahidi-hikoyaho/002.mp3"
+   },
+   {
+    "id": "gulsifat-shahidi-hikoyaho-3",
+    "title": {
+     "tg": "Қисми 3",
+     "ru": "Часть 3",
+     "en": "Part 3"
+    },
+    "durationSec": 428,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/gulsifat-shahidi-hikoyaho/003.mp3"
+   },
+   {
+    "id": "gulsifat-shahidi-hikoyaho-4",
+    "title": {
+     "tg": "Қисми 4",
+     "ru": "Часть 4",
+     "en": "Part 4"
+    },
+    "durationSec": 485,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/gulsifat-shahidi-hikoyaho/004.mp3"
+   },
+   {
+    "id": "gulsifat-shahidi-hikoyaho-5",
+    "title": {
+     "tg": "Қисми 5",
+     "ru": "Часть 5",
+     "en": "Part 5"
+    },
+    "durationSec": 717,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/gulsifat-shahidi-hikoyaho/005.mp3"
+   },
+   {
+    "id": "gulsifat-shahidi-hikoyaho-6",
+    "title": {
+     "tg": "Қисми 6",
+     "ru": "Часть 6",
+     "en": "Part 6"
+    },
+    "durationSec": 667,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/gulsifat-shahidi-hikoyaho/006.mp3"
+   },
+   {
+    "id": "gulsifat-shahidi-hikoyaho-7",
+    "title": {
+     "tg": "Қисми 7",
+     "ru": "Часть 7",
+     "en": "Part 7"
+    },
+    "durationSec": 705,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/gulsifat-shahidi-hikoyaho/007.mp3"
+   },
+   {
+    "id": "gulsifat-shahidi-hikoyaho-8",
+    "title": {
+     "tg": "Қисми 8",
+     "ru": "Часть 8",
+     "en": "Part 8"
+    },
+    "durationSec": 487,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/gulsifat-shahidi-hikoyaho/008.mp3"
+   },
+   {
+    "id": "gulsifat-shahidi-hikoyaho-9",
+    "title": {
+     "tg": "Қисми 9",
+     "ru": "Часть 9",
+     "en": "Part 9"
+    },
+    "durationSec": 757,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/gulsifat-shahidi-hikoyaho/009.mp3"
+   },
+   {
+    "id": "gulsifat-shahidi-hikoyaho-10",
+    "title": {
+     "tg": "Қисми 10",
+     "ru": "Часть 10",
+     "en": "Part 10"
+    },
+    "durationSec": 600,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/gulsifat-shahidi-hikoyaho/010.mp3"
+   }
+  ],
+  "rating": 0,
+  "plays": 0,
+  "addedAt": "2020-06-17",
+  "cover": {
+   "tone": "red",
+   "motif": "pages"
+  },
+  "moods": [
+   "story"
+  ],
+  "audioStatus": "full",
+  "voice": {
+   "tg": "Ровӣ: Субҳон Ҷалилов",
+   "ru": "Читает Субҳон Джалилов",
+   "en": "Read by Subhon Jalilov"
+  }
+ },
+ {
+  "id": "ravshani-mahsumzod-hikoyaho",
+  "type": "audiobook",
+  "title": {
+   "tg": "Ҳикояҳо",
+   "ru": "Рассказы",
+   "en": "Stories"
+  },
+  "coverTitle": "Ҳикояҳо",
+  "authorId": "mahsumzod",
+  "category": "literature",
+  "language": "tg",
+  "short": {
+   "tg": "Маҷмӯи ҳикояҳо.",
+   "ru": "Сборник рассказов.",
+   "en": "A collection of stories."
+  },
+  "about": {
+   "tg": "Маҷмӯи ҳикояҳо. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Сборник рассказов. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "A collection of stories. Recorded for the literary programme “Gulboghi sukhan”."
+  },
+  "durationMin": 224,
+  "sessionMin": 13,
+  "chapters": [
+   {
+    "id": "ravshani-mahsumzod-hikoyaho-1",
+    "title": {
+     "tg": "Қисми 1",
+     "ru": "Часть 1",
+     "en": "Part 1"
+    },
+    "durationSec": 853,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/ravshani-mahsumzod-hikoyaho/001.mp3"
+   },
+   {
+    "id": "ravshani-mahsumzod-hikoyaho-2",
+    "title": {
+     "tg": "Қисми 2",
+     "ru": "Часть 2",
+     "en": "Part 2"
+    },
+    "durationSec": 895,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/ravshani-mahsumzod-hikoyaho/002.mp3"
+   },
+   {
+    "id": "ravshani-mahsumzod-hikoyaho-3",
+    "title": {
+     "tg": "Қисми 3",
+     "ru": "Часть 3",
+     "en": "Part 3"
+    },
+    "durationSec": 844,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/ravshani-mahsumzod-hikoyaho/003.mp3"
+   },
+   {
+    "id": "ravshani-mahsumzod-hikoyaho-4",
+    "title": {
+     "tg": "Қисми 4",
+     "ru": "Часть 4",
+     "en": "Part 4"
+    },
+    "durationSec": 1173,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/ravshani-mahsumzod-hikoyaho/004.mp3"
+   },
+   {
+    "id": "ravshani-mahsumzod-hikoyaho-5",
+    "title": {
+     "tg": "Қисми 5",
+     "ru": "Часть 5",
+     "en": "Part 5"
+    },
+    "durationSec": 1307,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/ravshani-mahsumzod-hikoyaho/005.mp3"
+   },
+   {
+    "id": "ravshani-mahsumzod-hikoyaho-6",
+    "title": {
+     "tg": "Қисми 6",
+     "ru": "Часть 6",
+     "en": "Part 6"
+    },
+    "durationSec": 694,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/ravshani-mahsumzod-hikoyaho/006.mp3"
+   },
+   {
+    "id": "ravshani-mahsumzod-hikoyaho-7",
+    "title": {
+     "tg": "Қисми 7",
+     "ru": "Часть 7",
+     "en": "Part 7"
+    },
+    "durationSec": 754,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/ravshani-mahsumzod-hikoyaho/007.mp3"
+   },
+   {
+    "id": "ravshani-mahsumzod-hikoyaho-8",
+    "title": {
+     "tg": "Қисми 8",
+     "ru": "Часть 8",
+     "en": "Part 8"
+    },
+    "durationSec": 587,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/ravshani-mahsumzod-hikoyaho/008.mp3"
+   },
+   {
+    "id": "ravshani-mahsumzod-hikoyaho-9",
+    "title": {
+     "tg": "Қисми 9",
+     "ru": "Часть 9",
+     "en": "Part 9"
+    },
+    "durationSec": 790,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/ravshani-mahsumzod-hikoyaho/009.mp3"
+   },
+   {
+    "id": "ravshani-mahsumzod-hikoyaho-10",
+    "title": {
+     "tg": "Қисми 10",
+     "ru": "Часть 10",
+     "en": "Part 10"
+    },
+    "durationSec": 447,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/ravshani-mahsumzod-hikoyaho/010.mp3"
+   },
+   {
+    "id": "ravshani-mahsumzod-hikoyaho-11",
+    "title": {
+     "tg": "Қисми 11",
+     "ru": "Часть 11",
+     "en": "Part 11"
+    },
+    "durationSec": 777,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/ravshani-mahsumzod-hikoyaho/011.mp3"
+   },
+   {
+    "id": "ravshani-mahsumzod-hikoyaho-12",
+    "title": {
+     "tg": "Қисми 12",
+     "ru": "Часть 12",
+     "en": "Part 12"
+    },
+    "durationSec": 579,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/ravshani-mahsumzod-hikoyaho/012.mp3"
+   },
+   {
+    "id": "ravshani-mahsumzod-hikoyaho-13",
+    "title": {
+     "tg": "Қисми 13",
+     "ru": "Часть 13",
+     "en": "Part 13"
+    },
+    "durationSec": 747,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/ravshani-mahsumzod-hikoyaho/013.mp3"
+   },
+   {
+    "id": "ravshani-mahsumzod-hikoyaho-14",
+    "title": {
+     "tg": "Қисми 14",
+     "ru": "Часть 14",
+     "en": "Part 14"
+    },
+    "durationSec": 848,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/ravshani-mahsumzod-hikoyaho/014.mp3"
+   },
+   {
+    "id": "ravshani-mahsumzod-hikoyaho-15",
+    "title": {
+     "tg": "Қисми 15",
+     "ru": "Часть 15",
+     "en": "Part 15"
+    },
+    "durationSec": 584,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/ravshani-mahsumzod-hikoyaho/015.mp3"
+   },
+   {
+    "id": "ravshani-mahsumzod-hikoyaho-16",
+    "title": {
+     "tg": "Қисми 16",
+     "ru": "Часть 16",
+     "en": "Part 16"
+    },
+    "durationSec": 850,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/ravshani-mahsumzod-hikoyaho/016.mp3"
+   },
+   {
+    "id": "ravshani-mahsumzod-hikoyaho-17",
+    "title": {
+     "tg": "Қисми 17",
+     "ru": "Часть 17",
+     "en": "Part 17"
+    },
+    "durationSec": 722,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/ravshani-mahsumzod-hikoyaho/017.mp3"
+   }
+  ],
+  "rating": 0,
+  "plays": 0,
+  "addedAt": "2018-12-25",
+  "cover": {
+   "tone": "ink",
+   "motif": "lamp"
+  },
+  "moods": [
+   "story"
+  ],
+  "audioStatus": "full",
+  "voice": {
+   "tg": "Ровӣ: Субҳон Ҷалилов",
+   "ru": "Читает Субҳон Джалилов",
+   "en": "Read by Subhon Jalilov"
+  }
+ },
+ {
+  "id": "muhammadzamoni-soleh-hikoyaho",
+  "type": "audiobook",
+  "title": {
+   "tg": "Ҳикояҳо",
+   "ru": "Рассказы",
+   "en": "Stories"
+  },
+  "coverTitle": "Ҳикояҳо",
+  "authorId": "soleh",
+  "category": "literature",
+  "language": "tg",
+  "short": {
+   "tg": "Маҷмӯи ҳикояҳо.",
+   "ru": "Сборник рассказов.",
+   "en": "A collection of stories."
+  },
+  "about": {
+   "tg": "Маҷмӯи ҳикояҳо. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Сборник рассказов. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "A collection of stories. Recorded for the literary programme “Gulboghi sukhan”."
+  },
+  "durationMin": 254,
+  "sessionMin": 13,
+  "chapters": [
+   {
+    "id": "muhammadzamoni-soleh-hikoyaho-1",
+    "title": {
+     "tg": "Қисми 1",
+     "ru": "Часть 1",
+     "en": "Part 1"
+    },
+    "durationSec": 1086,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/muhammadzamoni-soleh-hikoyaho/001.mp3"
+   },
+   {
+    "id": "muhammadzamoni-soleh-hikoyaho-2",
+    "title": {
+     "tg": "Қисми 2",
+     "ru": "Часть 2",
+     "en": "Part 2"
+    },
+    "durationSec": 806,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/muhammadzamoni-soleh-hikoyaho/002.mp3"
+   },
+   {
+    "id": "muhammadzamoni-soleh-hikoyaho-3",
+    "title": {
+     "tg": "Қисми 3",
+     "ru": "Часть 3",
+     "en": "Part 3"
+    },
+    "durationSec": 594,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/muhammadzamoni-soleh-hikoyaho/003.mp3"
+   },
+   {
+    "id": "muhammadzamoni-soleh-hikoyaho-4",
+    "title": {
+     "tg": "Қисми 4",
+     "ru": "Часть 4",
+     "en": "Part 4"
+    },
+    "durationSec": 727,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/muhammadzamoni-soleh-hikoyaho/004.mp3"
+   },
+   {
+    "id": "muhammadzamoni-soleh-hikoyaho-5",
+    "title": {
+     "tg": "Қисми 5",
+     "ru": "Часть 5",
+     "en": "Part 5"
+    },
+    "durationSec": 745,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/muhammadzamoni-soleh-hikoyaho/005.mp3"
+   },
+   {
+    "id": "muhammadzamoni-soleh-hikoyaho-6",
+    "title": {
+     "tg": "Қисми 6",
+     "ru": "Часть 6",
+     "en": "Part 6"
+    },
+    "durationSec": 822,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/muhammadzamoni-soleh-hikoyaho/006.mp3"
+   },
+   {
+    "id": "muhammadzamoni-soleh-hikoyaho-7",
+    "title": {
+     "tg": "Қисми 7",
+     "ru": "Часть 7",
+     "en": "Part 7"
+    },
+    "durationSec": 657,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/muhammadzamoni-soleh-hikoyaho/007.mp3"
+   },
+   {
+    "id": "muhammadzamoni-soleh-hikoyaho-8",
+    "title": {
+     "tg": "Қисми 8",
+     "ru": "Часть 8",
+     "en": "Part 8"
+    },
+    "durationSec": 526,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/muhammadzamoni-soleh-hikoyaho/008.mp3"
+   },
+   {
+    "id": "muhammadzamoni-soleh-hikoyaho-9",
+    "title": {
+     "tg": "Қисми 9",
+     "ru": "Часть 9",
+     "en": "Part 9"
+    },
+    "durationSec": 853,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/muhammadzamoni-soleh-hikoyaho/009.mp3"
+   },
+   {
+    "id": "muhammadzamoni-soleh-hikoyaho-10",
+    "title": {
+     "tg": "Қисми 10",
+     "ru": "Часть 10",
+     "en": "Part 10"
+    },
+    "durationSec": 872,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/muhammadzamoni-soleh-hikoyaho/010.mp3"
+   },
+   {
+    "id": "muhammadzamoni-soleh-hikoyaho-11",
+    "title": {
+     "tg": "Қисми 11",
+     "ru": "Часть 11",
+     "en": "Part 11"
+    },
+    "durationSec": 631,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/muhammadzamoni-soleh-hikoyaho/011.mp3"
+   },
+   {
+    "id": "muhammadzamoni-soleh-hikoyaho-12",
+    "title": {
+     "tg": "Қисми 12",
+     "ru": "Часть 12",
+     "en": "Part 12"
+    },
+    "durationSec": 946,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/muhammadzamoni-soleh-hikoyaho/012.mp3"
+   },
+   {
+    "id": "muhammadzamoni-soleh-hikoyaho-13",
+    "title": {
+     "tg": "Қисми 13",
+     "ru": "Часть 13",
+     "en": "Part 13"
+    },
+    "durationSec": 581,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/muhammadzamoni-soleh-hikoyaho/013.mp3"
+   },
+   {
+    "id": "muhammadzamoni-soleh-hikoyaho-14",
+    "title": {
+     "tg": "Қисми 14",
+     "ru": "Часть 14",
+     "en": "Part 14"
+    },
+    "durationSec": 964,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/muhammadzamoni-soleh-hikoyaho/014.mp3"
+   },
+   {
+    "id": "muhammadzamoni-soleh-hikoyaho-15",
+    "title": {
+     "tg": "Қисми 15",
+     "ru": "Часть 15",
+     "en": "Part 15"
+    },
+    "durationSec": 925,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/muhammadzamoni-soleh-hikoyaho/015.mp3"
+   },
+   {
+    "id": "muhammadzamoni-soleh-hikoyaho-16",
+    "title": {
+     "tg": "Қисми 16",
+     "ru": "Часть 16",
+     "en": "Part 16"
+    },
+    "durationSec": 482,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/muhammadzamoni-soleh-hikoyaho/016.mp3"
+   },
+   {
+    "id": "muhammadzamoni-soleh-hikoyaho-17",
+    "title": {
+     "tg": "Қисми 17",
+     "ru": "Часть 17",
+     "en": "Part 17"
+    },
+    "durationSec": 816,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/muhammadzamoni-soleh-hikoyaho/017.mp3"
+   },
+   {
+    "id": "muhammadzamoni-soleh-hikoyaho-18",
+    "title": {
+     "tg": "Қисми 18",
+     "ru": "Часть 18",
+     "en": "Part 18"
+    },
+    "durationSec": 815,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/muhammadzamoni-soleh-hikoyaho/018.mp3"
+   },
+   {
+    "id": "muhammadzamoni-soleh-hikoyaho-19",
+    "title": {
+     "tg": "Қисми 19",
+     "ru": "Часть 19",
+     "en": "Part 19"
+    },
+    "durationSec": 758,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/muhammadzamoni-soleh-hikoyaho/019.mp3"
+   },
+   {
+    "id": "muhammadzamoni-soleh-hikoyaho-20",
+    "title": {
+     "tg": "Қисми 20",
+     "ru": "Часть 20",
+     "en": "Part 20"
+    },
+    "durationSec": 629,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/muhammadzamoni-soleh-hikoyaho/020.mp3"
+   }
+  ],
+  "rating": 0,
+  "plays": 0,
+  "addedAt": "2018-07-30",
+  "cover": {
+   "tone": "graphite",
+   "motif": "rings"
+  },
+  "moods": [
+   "story"
+  ],
+  "audioStatus": "full",
+  "voice": {
+   "tg": "Ровӣ: Субҳон Ҷалилов",
+   "ru": "Читает Субҳон Джалилов",
+   "en": "Read by Subhon Jalilov"
+  }
+ },
+ {
+  "id": "urun-kuhzod-taqvimi-rahgum",
+  "type": "audiobook",
+  "title": {
+   "tg": "Тақвими раҳгум",
+   "ru": "Календарь заблудившегося",
+   "en": "Calendar of the Lost Way"
+  },
+  "coverTitle": "Тақвими раҳгум",
+  "authorId": "kuhzod",
+  "category": "literature",
+  "language": "tg",
+  "short": {
+   "tg": "Маҷмӯи ҳикояҳо.",
+   "ru": "Сборник рассказов.",
+   "en": "A collection of stories."
+  },
+  "about": {
+   "tg": "Маҷмӯи ҳикояҳо. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Сборник рассказов. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "A collection of stories. Recorded for the literary programme “Gulboghi sukhan”."
+  },
+  "durationMin": 191,
+  "sessionMin": 11,
+  "chapters": [
+   {
+    "id": "urun-kuhzod-taqvimi-rahgum-1",
+    "title": {
+     "tg": "Қисми 1",
+     "ru": "Часть 1",
+     "en": "Part 1"
+    },
+    "durationSec": 703,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-taqvimi-rahgum/001.mp3"
+   },
+   {
+    "id": "urun-kuhzod-taqvimi-rahgum-2",
+    "title": {
+     "tg": "Қисми 2",
+     "ru": "Часть 2",
+     "en": "Part 2"
+    },
+    "durationSec": 427,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-taqvimi-rahgum/002.mp3"
+   },
+   {
+    "id": "urun-kuhzod-taqvimi-rahgum-3",
+    "title": {
+     "tg": "Қисми 3",
+     "ru": "Часть 3",
+     "en": "Part 3"
+    },
+    "durationSec": 731,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-taqvimi-rahgum/003.mp3"
+   },
+   {
+    "id": "urun-kuhzod-taqvimi-rahgum-4",
+    "title": {
+     "tg": "Қисми 4",
+     "ru": "Часть 4",
+     "en": "Part 4"
+    },
+    "durationSec": 662,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-taqvimi-rahgum/004.mp3"
+   },
+   {
+    "id": "urun-kuhzod-taqvimi-rahgum-5",
+    "title": {
+     "tg": "Қисми 5",
+     "ru": "Часть 5",
+     "en": "Part 5"
+    },
+    "durationSec": 603,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-taqvimi-rahgum/005.mp3"
+   },
+   {
+    "id": "urun-kuhzod-taqvimi-rahgum-6",
+    "title": {
+     "tg": "Қисми 6",
+     "ru": "Часть 6",
+     "en": "Part 6"
+    },
+    "durationSec": 594,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-taqvimi-rahgum/006.mp3"
+   },
+   {
+    "id": "urun-kuhzod-taqvimi-rahgum-7",
+    "title": {
+     "tg": "Қисми 7",
+     "ru": "Часть 7",
+     "en": "Part 7"
+    },
+    "durationSec": 596,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-taqvimi-rahgum/007.mp3"
+   },
+   {
+    "id": "urun-kuhzod-taqvimi-rahgum-8",
+    "title": {
+     "tg": "Қисми 8",
+     "ru": "Часть 8",
+     "en": "Part 8"
+    },
+    "durationSec": 644,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-taqvimi-rahgum/008.mp3"
+   },
+   {
+    "id": "urun-kuhzod-taqvimi-rahgum-9",
+    "title": {
+     "tg": "Қисми 9",
+     "ru": "Часть 9",
+     "en": "Part 9"
+    },
+    "durationSec": 577,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-taqvimi-rahgum/009.mp3"
+   },
+   {
+    "id": "urun-kuhzod-taqvimi-rahgum-10",
+    "title": {
+     "tg": "Қисми 10",
+     "ru": "Часть 10",
+     "en": "Part 10"
+    },
+    "durationSec": 589,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-taqvimi-rahgum/010.mp3"
+   },
+   {
+    "id": "urun-kuhzod-taqvimi-rahgum-11",
+    "title": {
+     "tg": "Қисми 11",
+     "ru": "Часть 11",
+     "en": "Part 11"
+    },
+    "durationSec": 660,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-taqvimi-rahgum/011.mp3"
+   },
+   {
+    "id": "urun-kuhzod-taqvimi-rahgum-12",
+    "title": {
+     "tg": "Қисми 12",
+     "ru": "Часть 12",
+     "en": "Part 12"
+    },
+    "durationSec": 732,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-taqvimi-rahgum/012.mp3"
+   },
+   {
+    "id": "urun-kuhzod-taqvimi-rahgum-13",
+    "title": {
+     "tg": "Қисми 13",
+     "ru": "Часть 13",
+     "en": "Part 13"
+    },
+    "durationSec": 719,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-taqvimi-rahgum/013.mp3"
+   },
+   {
+    "id": "urun-kuhzod-taqvimi-rahgum-14",
+    "title": {
+     "tg": "Қисми 14",
+     "ru": "Часть 14",
+     "en": "Part 14"
+    },
+    "durationSec": 635,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-taqvimi-rahgum/014.mp3"
+   },
+   {
+    "id": "urun-kuhzod-taqvimi-rahgum-15",
+    "title": {
+     "tg": "Қисми 15",
+     "ru": "Часть 15",
+     "en": "Part 15"
+    },
+    "durationSec": 642,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-taqvimi-rahgum/015.mp3"
+   },
+   {
+    "id": "urun-kuhzod-taqvimi-rahgum-16",
+    "title": {
+     "tg": "Қисми 16",
+     "ru": "Часть 16",
+     "en": "Part 16"
+    },
+    "durationSec": 709,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-taqvimi-rahgum/016.mp3"
+   },
+   {
+    "id": "urun-kuhzod-taqvimi-rahgum-17",
+    "title": {
+     "tg": "Қисми 17",
+     "ru": "Часть 17",
+     "en": "Part 17"
+    },
+    "durationSec": 765,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-taqvimi-rahgum/017.mp3"
+   },
+   {
+    "id": "urun-kuhzod-taqvimi-rahgum-18",
+    "title": {
+     "tg": "Қисми 18",
+     "ru": "Часть 18",
+     "en": "Part 18"
+    },
+    "durationSec": 493,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-taqvimi-rahgum/018.mp3"
+   }
+  ],
+  "rating": 0,
+  "plays": 0,
+  "addedAt": "2017-08-24",
+  "cover": {
+   "tone": "ink",
+   "motif": "star"
+  },
+  "moods": [
+   "story"
+  ],
+  "audioStatus": "full",
+  "voice": {
+   "tg": "Ровӣ: Субҳон Ҷалилов",
+   "ru": "Читает Субҳон Джалилов",
+   "en": "Read by Subhon Jalilov"
+  }
+ },
+ {
+  "id": "urun-kuhzod-yak-saru-sad-khayol",
+  "type": "audiobook",
+  "title": {
+   "tg": "Як сару сад хаёл",
+   "ru": "Одна голова — сто дум",
+   "en": "One Head, a Hundred Thoughts"
+  },
+  "coverTitle": "Як сару сад хаёл",
+  "authorId": "kuhzod",
+  "category": "literature",
+  "language": "tg",
+  "short": {
+   "tg": "Маҷмӯи ҳикояҳо.",
+   "ru": "Сборник рассказов.",
+   "en": "A collection of stories."
+  },
+  "about": {
+   "tg": "Маҷмӯи ҳикояҳо. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Сборник рассказов. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "A collection of stories. Recorded for the literary programme “Gulboghi sukhan”."
+  },
+  "durationMin": 248,
+  "sessionMin": 13,
+  "chapters": [
+   {
+    "id": "urun-kuhzod-yak-saru-sad-khayol-1",
+    "title": {
+     "tg": "Қисми 1",
+     "ru": "Часть 1",
+     "en": "Part 1"
+    },
+    "durationSec": 843,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-yak-saru-sad-khayol/001.mp3"
+   },
+   {
+    "id": "urun-kuhzod-yak-saru-sad-khayol-2",
+    "title": {
+     "tg": "Қисми 2",
+     "ru": "Часть 2",
+     "en": "Part 2"
+    },
+    "durationSec": 842,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-yak-saru-sad-khayol/002.mp3"
+   },
+   {
+    "id": "urun-kuhzod-yak-saru-sad-khayol-3",
+    "title": {
+     "tg": "Қисми 3",
+     "ru": "Часть 3",
+     "en": "Part 3"
+    },
+    "durationSec": 726,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-yak-saru-sad-khayol/003.mp3"
+   },
+   {
+    "id": "urun-kuhzod-yak-saru-sad-khayol-4",
+    "title": {
+     "tg": "Қисми 4",
+     "ru": "Часть 4",
+     "en": "Part 4"
+    },
+    "durationSec": 905,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-yak-saru-sad-khayol/004.mp3"
+   },
+   {
+    "id": "urun-kuhzod-yak-saru-sad-khayol-5",
+    "title": {
+     "tg": "Қисми 5",
+     "ru": "Часть 5",
+     "en": "Part 5"
+    },
+    "durationSec": 854,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-yak-saru-sad-khayol/005.mp3"
+   },
+   {
+    "id": "urun-kuhzod-yak-saru-sad-khayol-6",
+    "title": {
+     "tg": "Қисми 6",
+     "ru": "Часть 6",
+     "en": "Part 6"
+    },
+    "durationSec": 774,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-yak-saru-sad-khayol/006.mp3"
+   },
+   {
+    "id": "urun-kuhzod-yak-saru-sad-khayol-7",
+    "title": {
+     "tg": "Қисми 7",
+     "ru": "Часть 7",
+     "en": "Part 7"
+    },
+    "durationSec": 774,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-yak-saru-sad-khayol/007.mp3"
+   },
+   {
+    "id": "urun-kuhzod-yak-saru-sad-khayol-8",
+    "title": {
+     "tg": "Қисми 8",
+     "ru": "Часть 8",
+     "en": "Part 8"
+    },
+    "durationSec": 700,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-yak-saru-sad-khayol/008.mp3"
+   },
+   {
+    "id": "urun-kuhzod-yak-saru-sad-khayol-9",
+    "title": {
+     "tg": "Қисми 9",
+     "ru": "Часть 9",
+     "en": "Part 9"
+    },
+    "durationSec": 983,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-yak-saru-sad-khayol/009.mp3"
+   },
+   {
+    "id": "urun-kuhzod-yak-saru-sad-khayol-10",
+    "title": {
+     "tg": "Қисми 10",
+     "ru": "Часть 10",
+     "en": "Part 10"
+    },
+    "durationSec": 822,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-yak-saru-sad-khayol/010.mp3"
+   },
+   {
+    "id": "urun-kuhzod-yak-saru-sad-khayol-11",
+    "title": {
+     "tg": "Қисми 11",
+     "ru": "Часть 11",
+     "en": "Part 11"
+    },
+    "durationSec": 824,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-yak-saru-sad-khayol/011.mp3"
+   },
+   {
+    "id": "urun-kuhzod-yak-saru-sad-khayol-12",
+    "title": {
+     "tg": "Қисми 12",
+     "ru": "Часть 12",
+     "en": "Part 12"
+    },
+    "durationSec": 773,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-yak-saru-sad-khayol/012.mp3"
+   },
+   {
+    "id": "urun-kuhzod-yak-saru-sad-khayol-13",
+    "title": {
+     "tg": "Қисми 13",
+     "ru": "Часть 13",
+     "en": "Part 13"
+    },
+    "durationSec": 746,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-yak-saru-sad-khayol/013.mp3"
+   },
+   {
+    "id": "urun-kuhzod-yak-saru-sad-khayol-14",
+    "title": {
+     "tg": "Қисми 14",
+     "ru": "Часть 14",
+     "en": "Part 14"
+    },
+    "durationSec": 798,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-yak-saru-sad-khayol/014.mp3"
+   },
+   {
+    "id": "urun-kuhzod-yak-saru-sad-khayol-15",
+    "title": {
+     "tg": "Қисми 15",
+     "ru": "Часть 15",
+     "en": "Part 15"
+    },
+    "durationSec": 774,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-yak-saru-sad-khayol/015.mp3"
+   },
+   {
+    "id": "urun-kuhzod-yak-saru-sad-khayol-16",
+    "title": {
+     "tg": "Қисми 16",
+     "ru": "Часть 16",
+     "en": "Part 16"
+    },
+    "durationSec": 679,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-yak-saru-sad-khayol/016.mp3"
+   },
+   {
+    "id": "urun-kuhzod-yak-saru-sad-khayol-17",
+    "title": {
+     "tg": "Қисми 17",
+     "ru": "Часть 17",
+     "en": "Part 17"
+    },
+    "durationSec": 823,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-yak-saru-sad-khayol/017.mp3"
+   },
+   {
+    "id": "urun-kuhzod-yak-saru-sad-khayol-18",
+    "title": {
+     "tg": "Қисми 18",
+     "ru": "Часть 18",
+     "en": "Part 18"
+    },
+    "durationSec": 725,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-yak-saru-sad-khayol/018.mp3"
+   },
+   {
+    "id": "urun-kuhzod-yak-saru-sad-khayol-19",
+    "title": {
+     "tg": "Қисми 19",
+     "ru": "Часть 19",
+     "en": "Part 19"
+    },
+    "durationSec": 514,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/urun-kuhzod-yak-saru-sad-khayol/019.mp3"
+   }
+  ],
+  "rating": 0,
+  "plays": 0,
+  "addedAt": "2017-07-25",
+  "cover": {
+   "tone": "cream",
+   "motif": "moon"
+  },
+  "moods": [
+   "story"
+  ],
+  "audioStatus": "full",
+  "voice": {
+   "tg": "Ровӣ: Субҳон Ҷалилов",
+   "ru": "Читает Субҳон Джалилов",
+   "en": "Read by Subhon Jalilov"
+  }
+ },
+ {
+  "id": "uilyam-folkner-navishtaho",
+  "type": "audiobook",
+  "title": {
+   "tg": "Навиштаҳо",
+   "ru": "Сочинения",
+   "en": "Writings"
+  },
+  "coverTitle": "Навиштаҳо",
+  "authorId": "faulkner",
+  "category": "literature",
+  "language": "tg",
+  "short": {
+   "tg": "Навиштаҳои Фолкнер дар тарҷумаи Ҷуёи Самарқандӣ.",
+   "ru": "Тексты Фолкнера в переводе Джуйи Самарканди.",
+   "en": "Faulkner’s writings translated by Juyi Samarqandi."
+  },
+  "about": {
+   "tg": "Навиштаҳои Фолкнер дар тарҷумаи Ҷуёи Самарқандӣ. Сабт аз гуфтори адабии «Гулбоғи сухан».",
+   "ru": "Тексты Фолкнера в переводе Джуйи Самарканди. Запись литературной передачи «Гулбоғи сухан».",
+   "en": "Faulkner’s writings translated by Juyi Samarqandi. Recorded for the literary programme “Gulboghi sukhan”."
+  },
+  "durationMin": 123,
+  "sessionMin": 11,
+  "chapters": [
+   {
+    "id": "uilyam-folkner-navishtaho-1",
+    "title": {
+     "tg": "Қисми 1",
+     "ru": "Часть 1",
+     "en": "Part 1"
+    },
+    "durationSec": 678,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/uilyam-folkner-navishtaho/001.mp3"
+   },
+   {
+    "id": "uilyam-folkner-navishtaho-2",
+    "title": {
+     "tg": "Қисми 2",
+     "ru": "Часть 2",
+     "en": "Part 2"
+    },
+    "durationSec": 729,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/uilyam-folkner-navishtaho/002.mp3"
+   },
+   {
+    "id": "uilyam-folkner-navishtaho-3",
+    "title": {
+     "tg": "Қисми 3",
+     "ru": "Часть 3",
+     "en": "Part 3"
+    },
+    "durationSec": 831,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/uilyam-folkner-navishtaho/003.mp3"
+   },
+   {
+    "id": "uilyam-folkner-navishtaho-4",
+    "title": {
+     "tg": "Қисми 5",
+     "ru": "Часть 5",
+     "en": "Part 5"
+    },
+    "durationSec": 694,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/uilyam-folkner-navishtaho/004.mp3"
+   },
+   {
+    "id": "uilyam-folkner-navishtaho-5",
+    "title": {
+     "tg": "Қисми 6",
+     "ru": "Часть 6",
+     "en": "Part 6"
+    },
+    "durationSec": 317,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/uilyam-folkner-navishtaho/005.mp3"
+   },
+   {
+    "id": "uilyam-folkner-navishtaho-6",
+    "title": {
+     "tg": "Қисми 7",
+     "ru": "Часть 7",
+     "en": "Part 7"
+    },
+    "durationSec": 737,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/uilyam-folkner-navishtaho/006.mp3"
+   },
+   {
+    "id": "uilyam-folkner-navishtaho-7",
+    "title": {
+     "tg": "Қисми 8",
+     "ru": "Часть 8",
+     "en": "Part 8"
+    },
+    "durationSec": 453,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/uilyam-folkner-navishtaho/007.mp3"
+   },
+   {
+    "id": "uilyam-folkner-navishtaho-8",
+    "title": {
+     "tg": "Қисми 9",
+     "ru": "Часть 9",
+     "en": "Part 9"
+    },
+    "durationSec": 781,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/uilyam-folkner-navishtaho/008.mp3"
+   },
+   {
+    "id": "uilyam-folkner-navishtaho-9",
+    "title": {
+     "tg": "Қисми 10",
+     "ru": "Часть 10",
+     "en": "Part 10"
+    },
+    "durationSec": 521,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/uilyam-folkner-navishtaho/009.mp3"
+   },
+   {
+    "id": "uilyam-folkner-navishtaho-10",
+    "title": {
+     "tg": "Қисми 11",
+     "ru": "Часть 11",
+     "en": "Part 11"
+    },
+    "durationSec": 797,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/uilyam-folkner-navishtaho/010.mp3"
+   },
+   {
+    "id": "uilyam-folkner-navishtaho-11",
+    "title": {
+     "tg": "Қисми 12",
+     "ru": "Часть 12",
+     "en": "Part 12"
+    },
+    "durationSec": 827,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/uilyam-folkner-navishtaho/011.mp3"
+   }
+  ],
+  "rating": 0,
+  "plays": 0,
+  "addedAt": "2016-11-29",
+  "cover": {
+   "tone": "paper",
+   "motif": "pages"
+  },
+  "moods": [
+   "reflect"
   ],
   "audioStatus": "full",
   "voice": {
@@ -5770,11 +10517,1251 @@ export const generatedWorks: Work[] = [
    "ru": "Беседы с журналистами и гостями программы.",
    "en": "Conversations with journalists and guests."
   },
-  "durationMin": 996,
-  "sessionMin": 50,
+  "durationMin": 7611,
+  "sessionMin": 53,
   "chapters": [
    {
     "id": "press-klub-1",
+    "title": {
+     "tg": "\"Пресс Клуб\" бо ҳузури Сайёфи Мизроб (қисми 1 ва 2 )",
+     "ru": "\"Пресс Клуб\" бо ҳузури Сайёфи Мизроб (қисми 1 ва 2 )",
+     "en": "\"Пресс Клуб\" бо ҳузури Сайёфи Мизроб (қисми 1 ва 2 )"
+    },
+    "durationSec": 2348,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2017-10-20-0001.mp3"
+   },
+   {
+    "id": "press-klub-2",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Абдуқодири Абдуқаҳор (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Абдуқодири Абдуқаҳор (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Абдуқодири Абдуқаҳор (қисми 1 ва 2)"
+    },
+    "durationSec": 2164,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2017-11-03-0002.mp3"
+   },
+   {
+    "id": "press-klub-3",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Ҳуриннисо Ализода (қисми 1 ва 2) НАШРИ № 3",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Ҳуриннисо Ализода (қисми 1 ва 2) НАШРИ № 3",
+     "en": "\"Пресс Клуб\"- бо ҳузури Ҳуриннисо Ализода (қисми 1 ва 2) НАШРИ № 3"
+    },
+    "durationSec": 2178,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2017-11-10-0003.mp3"
+   },
+   {
+    "id": "press-klub-4",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Ворис (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Ворис (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Ворис (қисми 1 ва 2)"
+    },
+    "durationSec": 2753,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2017-11-17-0004.mp3"
+   },
+   {
+    "id": "press-klub-5",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Шоҳона Сулаймон (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Шоҳона Сулаймон (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Шоҳона Сулаймон (қисми 1 ва 2)"
+    },
+    "durationSec": 2452,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2017-11-25-0005.mp3"
+   },
+   {
+    "id": "press-klub-6",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Дориюш Раҷабиён (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Дориюш Раҷабиён (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Дориюш Раҷабиён (қисми 1 ва 2)"
+    },
+    "durationSec": 2184,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2017-12-08-0006.mp3"
+   },
+   {
+    "id": "press-klub-7",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Шаҳло Акобирова (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Шаҳло Акобирова (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Шаҳло Акобирова (қисми 1 ва 2)"
+    },
+    "durationSec": 2881,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2017-12-23-0007.mp3"
+   },
+   {
+    "id": "press-klub-8",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Нурали Давлатов (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Нурали Давлатов (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Нурали Давлатов (қисми 1 ва 2)"
+    },
+    "durationSec": 2246,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-01-06-0008.mp3"
+   },
+   {
+    "id": "press-klub-9",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Cафаргул Олимӣ (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Cафаргул Олимӣ (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Cафаргул Олимӣ (қисми 1 ва 2)"
+    },
+    "durationSec": 3277,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-01-13-0009.mp3"
+   },
+   {
+    "id": "press-klub-10",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Адибаи Хуҷандӣ (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Адибаи Хуҷандӣ (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Адибаи Хуҷандӣ (қисми 1 ва 2)"
+    },
+    "durationSec": 3474,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-01-20-0010.mp3"
+   },
+   {
+    "id": "press-klub-11",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Шариф Ҳамдампур (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Шариф Ҳамдампур (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Шариф Ҳамдампур (қисми 1 ва 2)"
+    },
+    "durationSec": 3100,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-01-20-0011.mp3"
+   },
+   {
+    "id": "press-klub-12",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Зинатуллои Исмоил (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Зинатуллои Исмоил (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Зинатуллои Исмоил (қисми 1 ва 2)"
+    },
+    "durationSec": 3985,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-02-03-0012.mp3"
+   },
+   {
+    "id": "press-klub-13",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Гули Зард (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Гули Зард (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Гули Зард (қисми 1 ва 2)"
+    },
+    "durationSec": 2992,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-02-09-0013.mp3"
+   },
+   {
+    "id": "press-klub-14",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Шоираи Раҳимҷон (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Шоираи Раҳимҷон (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Шоираи Раҳимҷон (қисми 1 ва 2)"
+    },
+    "durationSec": 3543,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-02-17-0014.mp3"
+   },
+   {
+    "id": "press-klub-15",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Хуршед Атовулло (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Хуршед Атовулло (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Хуршед Атовулло (қисми 1 ва 2)"
+    },
+    "durationSec": 3261,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-02-24-0015.mp3"
+   },
+   {
+    "id": "press-klub-16",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Ҷумҳур Ҷаъфаров (қисми 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Ҷумҳур Ҷаъфаров (қисми 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Ҷумҳур Ҷаъфаров (қисми 2)"
+    },
+    "durationSec": 893,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-03-10-0016.mp3"
+   },
+   {
+    "id": "press-klub-17",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Орзу Исоев (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Орзу Исоев (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Орзу Исоев (қисми 1 ва 2)"
+    },
+    "durationSec": 2441,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-03-17-0017.mp3"
+   },
+   {
+    "id": "press-klub-18",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Сурайёи Шуҷоат (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Сурайёи Шуҷоат (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Сурайёи Шуҷоат (қисми 1 ва 2)"
+    },
+    "durationSec": 3124,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-03-24-0018.mp3"
+   },
+   {
+    "id": "press-klub-19",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Сайрам Бақозода (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Сайрам Бақозода (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Сайрам Бақозода (қисми 1 ва 2)"
+    },
+    "durationSec": 3163,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-03-31-0019.mp3"
+   },
+   {
+    "id": "press-klub-20",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Шаҳобиддини Ҳақназар (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Шаҳобиддини Ҳақназар (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Шаҳобиддини Ҳақназар (қисми 1 ва 2)"
+    },
+    "durationSec": 3823,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-04-14-0020.mp3"
+   },
+   {
+    "id": "press-klub-21",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Қироншоҳ Шарифзода (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Қироншоҳ Шарифзода (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Қироншоҳ Шарифзода (қисми 1 ва 2)"
+    },
+    "durationSec": 2990,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-04-21-0021.mp3"
+   },
+   {
+    "id": "press-klub-22",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Раҷаби Мирзо (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Раҷаби Мирзо (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Раҷаби Мирзо (қисми 1 ва 2)"
+    },
+    "durationSec": 3326,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-05-12-0022.mp3"
+   },
+   {
+    "id": "press-klub-23",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Ҷумъа Мирзо (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Ҷумъа Мирзо (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Ҷумъа Мирзо (қисми 1 ва 2)"
+    },
+    "durationSec": 3850,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-05-19-0023.mp3"
+   },
+   {
+    "id": "press-klub-24",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Абдулазиз Восиев (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Абдулазиз Восиев (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Абдулазиз Восиев (қисми 1 ва 2)"
+    },
+    "durationSec": 3102,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-05-25-0024.mp3"
+   },
+   {
+    "id": "press-klub-25",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Cайфулло Салим (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Cайфулло Салим (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Cайфулло Салим (қисми 1 ва 2)"
+    },
+    "durationSec": 3494,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-06-09-0025.mp3"
+   },
+   {
+    "id": "press-klub-26",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Латофат Кенҷаева (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Латофат Кенҷаева (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Латофат Кенҷаева (қисми 1 ва 2)"
+    },
+    "durationSec": 3815,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-06-16-0026.mp3"
+   },
+   {
+    "id": "press-klub-27",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Ҳаёт Неъмати Самарқандӣ (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Ҳаёт Неъмати Самарқандӣ (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Ҳаёт Неъмати Самарқандӣ (қисми 1 ва 2)"
+    },
+    "durationSec": 2637,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-06-23-0027.mp3"
+   },
+   {
+    "id": "press-klub-28",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Ҳаёт Неъмати Самарқандӣ (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Ҳаёт Неъмати Самарқандӣ (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Ҳаёт Неъмати Самарқандӣ (қисми 1 ва 2)"
+    },
+    "durationSec": 2637,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-06-23-0028.mp3"
+   },
+   {
+    "id": "press-klub-29",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Иршод Сулаймонӣ (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Иршод Сулаймонӣ (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Иршод Сулаймонӣ (қисми 1 ва 2)"
+    },
+    "durationSec": 2556,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-06-29-0029.mp3"
+   },
+   {
+    "id": "press-klub-30",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Суҳроб Зиё (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Суҳроб Зиё (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Суҳроб Зиё (қисми 1 ва 2)"
+    },
+    "durationSec": 2373,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-07-27-0030.mp3"
+   },
+   {
+    "id": "press-klub-31",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Лутфуллои Азиз (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Лутфуллои Азиз (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Лутфуллои Азиз (қисми 1 ва 2)"
+    },
+    "durationSec": 3142,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-08-04-0031.mp3"
+   },
+   {
+    "id": "press-klub-32",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Адолати Мирзо (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Адолати Мирзо (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Адолати Мирзо (қисми 1 ва 2)"
+    },
+    "durationSec": 2808,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-08-10-0032.mp3"
+   },
+   {
+    "id": "press-klub-33",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Саидҷаъфар Ашуров (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Саидҷаъфар Ашуров (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Саидҷаъфар Ашуров (қисми 1 ва 2)"
+    },
+    "durationSec": 2817,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-08-18-0033.mp3"
+   },
+   {
+    "id": "press-klub-34",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Бахтиёр Ҳамдамов (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Бахтиёр Ҳамдамов (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Бахтиёр Ҳамдамов (қисми 1 ва 2)"
+    },
+    "durationSec": 3674,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-09-01-0034.mp3"
+   },
+   {
+    "id": "press-klub-35",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Наргис Қосимова (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Наргис Қосимова (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Наргис Қосимова (қисми 1 ва 2)"
+    },
+    "durationSec": 3086,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-09-08-0035.mp3"
+   },
+   {
+    "id": "press-klub-36",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Ашрафи Афзал (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Ашрафи Афзал (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Ашрафи Афзал (қисми 1 ва 2)"
+    },
+    "durationSec": 2428,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-09-14-0036.mp3"
+   },
+   {
+    "id": "press-klub-37",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Мазҳаби Ҷумъа (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Мазҳаби Ҷумъа (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Мазҳаби Ҷумъа (қисми 1 ва 2)"
+    },
+    "durationSec": 3112,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-09-22-0037.mp3"
+   },
+   {
+    "id": "press-klub-38",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Хуршеди Ҳамдам (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Хуршеди Ҳамдам (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Хуршеди Ҳамдам (қисми 1 ва 2)"
+    },
+    "durationSec": 2795,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-10-20-0038.mp3"
+   },
+   {
+    "id": "press-klub-39",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Ҷовид Муқим (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Ҷовид Муқим (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Ҷовид Муқим (қисми 1 ва 2)"
+    },
+    "durationSec": 2779,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-10-27-0039.mp3"
+   },
+   {
+    "id": "press-klub-40",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Робияи Холмирзо (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Робияи Холмирзо (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Робияи Холмирзо (қисми 1 ва 2)"
+    },
+    "durationSec": 3199,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-11-03-0040.mp3"
+   },
+   {
+    "id": "press-klub-41",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Маҳмадалии Мақсадулло (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Маҳмадалии Мақсадулло (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Маҳмадалии Мақсадулло (қисми 1 ва 2)"
+    },
+    "durationSec": 1709,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-11-17-0041.mp3"
+   },
+   {
+    "id": "press-klub-42",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Зеваршоҳи Муҳаммад (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Зеваршоҳи Муҳаммад (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Зеваршоҳи Муҳаммад (қисми 1 ва 2)"
+    },
+    "durationSec": 2561,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-11-24-0042.mp3"
+   },
+   {
+    "id": "press-klub-43",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Маҳин Даврон (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Маҳин Даврон (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Маҳин Даврон (қисми 1 ва 2)"
+    },
+    "durationSec": 2422,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-12-01-0043.mp3"
+   },
+   {
+    "id": "press-klub-44",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Носирҷон Маъмурзода (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Носирҷон Маъмурзода (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Носирҷон Маъмурзода (қисми 1 ва 2)"
+    },
+    "durationSec": 3754,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-12-08-0044.mp3"
+   },
+   {
+    "id": "press-klub-45",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Умед Шарифзода (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Умед Шарифзода (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Умед Шарифзода (қисми 1 ва 2)"
+    },
+    "durationSec": 2798,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-12-22-0045.mp3"
+   },
+   {
+    "id": "press-klub-46",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Афшин Муқим (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Афшин Муқим (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Афшин Муқим (қисми 1 ва 2)"
+    },
+    "durationSec": 2855,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-12-28-0046.mp3"
+   },
+   {
+    "id": "press-klub-47",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Гулчеҳра Сатторзода (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Гулчеҳра Сатторзода (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Гулчеҳра Сатторзода (қисми 1 ва 2)"
+    },
+    "durationSec": 2270,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-01-11-0047.mp3"
+   },
+   {
+    "id": "press-klub-48",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Далер Мерганов (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Далер Мерганов (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Далер Мерганов (қисми 1 ва 2)"
+    },
+    "durationSec": 3859,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-01-26-0048.mp3"
+   },
+   {
+    "id": "press-klub-49",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Садбарг Боқиева (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Садбарг Боқиева (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Садбарг Боқиева (қисми 1 ва 2)"
+    },
+    "durationSec": 3043,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-02-02-0049.mp3"
+   },
+   {
+    "id": "press-klub-50",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Беҳруз Шукруллоев (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Беҳруз Шукруллоев (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Беҳруз Шукруллоев (қисми 1 ва 2)"
+    },
+    "durationSec": 3486,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-02-15-0050.mp3"
+   },
+   {
+    "id": "press-klub-51",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Беҳруз Шукруллоев (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Беҳруз Шукруллоев (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Беҳруз Шукруллоев (қисми 1 ва 2)"
+    },
+    "durationSec": 3486,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-02-15-0051.mp3"
+   },
+   {
+    "id": "press-klub-52",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Аҳмадшоҳ Комилзода (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Аҳмадшоҳ Комилзода (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Аҳмадшоҳ Комилзода (қисми 1 ва 2)"
+    },
+    "durationSec": 2344,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-02-22-0052.mp3"
+   },
+   {
+    "id": "press-klub-53",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Умедҷон Аҳмадзода (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Умедҷон Аҳмадзода (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Умедҷон Аҳмадзода (қисми 1 ва 2)"
+    },
+    "durationSec": 2683,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-02-22-0053.mp3"
+   },
+   {
+    "id": "press-klub-54",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Шаҳноз Комилзода (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Шаҳноз Комилзода (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Шаҳноз Комилзода (қисми 1 ва 2)"
+    },
+    "durationSec": 2565,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-03-09-0054.mp3"
+   },
+   {
+    "id": "press-klub-55",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Суҳробшоҳи Фаррухшоҳ (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Суҳробшоҳи Фаррухшоҳ (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Суҳробшоҳи Фаррухшоҳ (қисми 1 ва 2)"
+    },
+    "durationSec": 3392,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-03-23-0055.mp3"
+   },
+   {
+    "id": "press-klub-56",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Искандар Мирзоев (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Искандар Мирзоев (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Искандар Мирзоев (қисми 1 ва 2)"
+    },
+    "durationSec": 3601,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-03-29-0056.mp3"
+   },
+   {
+    "id": "press-klub-57",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Дидор Саъдуллоев (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Дидор Саъдуллоев (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Дидор Саъдуллоев (қисми 1 ва 2)"
+    },
+    "durationSec": 3212,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-04-13-0057.mp3"
+   },
+   {
+    "id": "press-klub-58",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Абдувоҳиди Зевар (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Абдувоҳиди Зевар (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Абдувоҳиди Зевар (қисми 1 ва 2)"
+    },
+    "durationSec": 3456,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-04-19-0058.mp3"
+   },
+   {
+    "id": "press-klub-59",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Карим Аминӣ ва Назарии Парёнӣ (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Карим Аминӣ ва Назарии Парёнӣ (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Карим Аминӣ ва Назарии Парёнӣ (қисми 1 ва 2)"
+    },
+    "durationSec": 3088,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-05-03-0059.mp3"
+   },
+   {
+    "id": "press-klub-60",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Ҳафиз Раҳмон (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Ҳафиз Раҳмон (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Ҳафиз Раҳмон (қисми 1 ва 2)"
+    },
+    "durationSec": 3410,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-05-11-0060.mp3"
+   },
+   {
+    "id": "press-klub-61",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Фурқати Низом (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Фурқати Низом (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Фурқати Низом (қисми 1 ва 2)"
+    },
+    "durationSec": 2667,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-05-25-0061.mp3"
+   },
+   {
+    "id": "press-klub-62",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Худоёри Валӣ (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Худоёри Валӣ (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Худоёри Валӣ (қисми 1 ва 2)"
+    },
+    "durationSec": 3060,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-06-01-0062.mp3"
+   },
+   {
+    "id": "press-klub-63",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Гулнора Амиршоева (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Гулнора Амиршоева (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Гулнора Амиршоева (қисми 1 ва 2)"
+    },
+    "durationSec": 3015,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-06-08-0063.mp3"
+   },
+   {
+    "id": "press-klub-64",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Султони Ҳамад (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Султони Ҳамад (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Султони Ҳамад (қисми 1 ва 2)"
+    },
+    "durationSec": 3172,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-06-28-0064.mp3"
+   },
+   {
+    "id": "press-klub-65",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Сайидмухтор Боқизода (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Сайидмухтор Боқизода (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Сайидмухтор Боқизода (қисми 1 ва 2)"
+    },
+    "durationSec": 2981,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-07-06-0065.mp3"
+   },
+   {
+    "id": "press-klub-66",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Адибаи Азиз (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Адибаи Азиз (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Адибаи Азиз (қисми 1 ва 2)"
+    },
+    "durationSec": 3194,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-07-12-0066.mp3"
+   },
+   {
+    "id": "press-klub-67",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Насрулло Туйчизода (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Насрулло Туйчизода (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Насрулло Туйчизода (қисми 1 ва 2)"
+    },
+    "durationSec": 3117,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-07-20-0067.mp3"
+   },
+   {
+    "id": "press-klub-68",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Нуриддин Қаршибоев (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Нуриддин Қаршибоев (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Нуриддин Қаршибоев (қисми 1 ва 2)"
+    },
+    "durationSec": 3067,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-07-27-0068.mp3"
+   },
+   {
+    "id": "press-klub-69",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Манижа Анварӣ (Ахмедова) (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Манижа Анварӣ (Ахмедова) (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Манижа Анварӣ (Ахмедова) (қисми 1 ва 2)"
+    },
+    "durationSec": 3713,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-08-03-0069.mp3"
+   },
+   {
+    "id": "press-klub-70",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Акрами Санг (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Акрами Санг (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Акрами Санг (қисми 1 ва 2)"
+    },
+    "durationSec": 3971,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-08-09-0070.mp3"
+   },
+   {
+    "id": "press-klub-71",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Нарзуллои Латиф (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Нарзуллои Латиф (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Нарзуллои Латиф (қисми 1 ва 2)"
+    },
+    "durationSec": 4067,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-08-24-0071.mp3"
+   },
+   {
+    "id": "press-klub-72",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Аҳлиддини Тоҳир (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Аҳлиддини Тоҳир (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Аҳлиддини Тоҳир (қисми 1 ва 2)"
+    },
+    "durationSec": 3176,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-08-30-0072.mp3"
+   },
+   {
+    "id": "press-klub-73",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Нур Табаров (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Нур Табаров (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Нур Табаров (қисми 1 ва 2)"
+    },
+    "durationSec": 2497,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-11-02-0073.mp3"
+   },
+   {
+    "id": "press-klub-74",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Ҷумъа Қудус (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Ҷумъа Қудус (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Ҷумъа Қудус (қисми 1 ва 2)"
+    },
+    "durationSec": 3795,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-11-16-0074.mp3"
+   },
+   {
+    "id": "press-klub-75",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Фахриддини Холбек (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Фахриддини Холбек (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Фахриддини Холбек (қисми 1 ва 2)"
+    },
+    "durationSec": 4318,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-11-23-0075.mp3"
+   },
+   {
+    "id": "press-klub-76",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Зайниддин Орифӣ (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Зайниддин Орифӣ (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Зайниддин Орифӣ (қисми 1 ва 2)"
+    },
+    "durationSec": 3403,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-11-29-0076.mp3"
+   },
+   {
+    "id": "press-klub-77",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Наргис Раҳматшоева (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Наргис Раҳматшоева (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Наргис Раҳматшоева (қисми 1 ва 2)"
+    },
+    "durationSec": 2940,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-12-21-0077.mp3"
+   },
+   {
+    "id": "press-klub-78",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Ҷонибек Асрориён (қисми 1, 2 ва 3)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Ҷонибек Асрориён (қисми 1, 2 ва 3)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Ҷонибек Асрориён (қисми 1, 2 ва 3)"
+    },
+    "durationSec": 4695,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-12-28-0078.mp3"
+   },
+   {
+    "id": "press-klub-79",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Рустами Ваҳҳоб (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Рустами Ваҳҳоб (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Рустами Ваҳҳоб (қисми 1 ва 2)"
+    },
+    "durationSec": 2893,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-01-11-0079.mp3"
+   },
+   {
+    "id": "press-klub-80",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Шуҳрат Давлатшоев (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Шуҳрат Давлатшоев (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Шуҳрат Давлатшоев (қисми 1 ва 2)"
+    },
+    "durationSec": 3294,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-01-31-0080.mp3"
+   },
+   {
+    "id": "press-klub-81",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Фурқат Саидов (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Фурқат Саидов (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Фурқат Саидов (қисми 1 ва 2)"
+    },
+    "durationSec": 3521,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-02-22-0081.mp3"
+   },
+   {
+    "id": "press-klub-82",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Зайнуриддин Заҳайризода (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Зайнуриддин Заҳайризода (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Зайнуриддин Заҳайризода (қисми 1 ва 2)"
+    },
+    "durationSec": 3121,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-02-28-0082.mp3"
+   },
+   {
+    "id": "press-klub-83",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Ибодулло Одинаи Мафтун (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Ибодулло Одинаи Мафтун (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Ибодулло Одинаи Мафтун (қисми 1 ва 2)"
+    },
+    "durationSec": 2824,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-03-07-0083.mp3"
+   },
+   {
+    "id": "press-klub-84",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Убайдулло Раҷабов (қисми 1,2 ва 3)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Убайдулло Раҷабов (қисми 1,2 ва 3)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Убайдулло Раҷабов (қисми 1,2 ва 3)"
+    },
+    "durationSec": 4513,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-03-14-0084.mp3"
+   },
+   {
+    "id": "press-klub-85",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Илҳом Маҳкамов (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Илҳом Маҳкамов (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Илҳом Маҳкамов (қисми 1 ва 2)"
+    },
+    "durationSec": 3397,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-03-28-0085.mp3"
+   },
+   {
+    "id": "press-klub-86",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Саидабону Раҳимова (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Саидабону Раҳимова (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Саидабону Раҳимова (қисми 1 ва 2)"
+    },
+    "durationSec": 2647,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-04-11-0086.mp3"
+   },
+   {
+    "id": "press-klub-87",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Рафоат Абдусаломова (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Рафоат Абдусаломова (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Рафоат Абдусаломова (қисми 1 ва 2)"
+    },
+    "durationSec": 3409,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-04-18-0087.mp3"
+   },
+   {
+    "id": "press-klub-88",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Таҳмина Раҷабова (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Таҳмина Раҷабова (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Таҳмина Раҷабова (қисми 1 ва 2)"
+    },
+    "durationSec": 3304,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-04-18-0088.mp3"
+   },
+   {
+    "id": "press-klub-89",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Завқибек Саидаминӣ (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Завқибек Саидаминӣ (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Завқибек Саидаминӣ (қисми 1 ва 2)"
+    },
+    "durationSec": 2706,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-04-25-0089.mp3"
+   },
+   {
+    "id": "press-klub-90",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Иброҳим Усмонов (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Иброҳим Усмонов (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Иброҳим Усмонов (қисми 1 ва 2)"
+    },
+    "durationSec": 5348,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-04-25-0090.mp3"
+   },
+   {
+    "id": "press-klub-91",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Парвона Аҳрорӣ (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Парвона Аҳрорӣ (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Парвона Аҳрорӣ (қисми 1 ва 2)"
+    },
+    "durationSec": 3499,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-05-02-0091.mp3"
+   },
+   {
+    "id": "press-klub-92",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Субҳон Ҷалилов (қисми 1, 2 ва 3)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Субҳон Ҷалилов (қисми 1, 2 ва 3)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Субҳон Ҷалилов (қисми 1, 2 ва 3)"
+    },
+    "durationSec": 6193,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-05-30-0092.mp3"
+   },
+   {
+    "id": "press-klub-93",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Бобоҷони Шафеъ (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Бобоҷони Шафеъ (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Бобоҷони Шафеъ (қисми 1 ва 2)"
+    },
+    "durationSec": 5128,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-06-12-0093.mp3"
+   },
+   {
+    "id": "press-klub-94",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Бобоҷони Шафеъ (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Бобоҷони Шафеъ (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Бобоҷони Шафеъ (қисми 1 ва 2)"
+    },
+    "durationSec": 5128,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-06-12-0094.mp3"
+   },
+   {
+    "id": "press-klub-95",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Ато Ҳамдам (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Ато Ҳамдам (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Ато Ҳамдам (қисми 1 ва 2)"
+    },
+    "durationSec": 5686,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-06-19-0095.mp3"
+   },
+   {
+    "id": "press-klub-96",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Ҷамила Ҳусейнова (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Ҷамила Ҳусейнова (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Ҷамила Ҳусейнова (қисми 1 ва 2)"
+    },
+    "durationSec": 2762,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-06-27-0096.mp3"
+   },
+   {
+    "id": "press-klub-97",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Нуралӣ Хоркашев (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Нуралӣ Хоркашев (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Нуралӣ Хоркашев (қисми 1 ва 2)"
+    },
+    "durationSec": 3960,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-07-04-0097.mp3"
+   },
+   {
+    "id": "press-klub-98",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Нурулло Исобоев (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Нурулло Исобоев (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Нурулло Исобоев (қисми 1 ва 2)"
+    },
+    "durationSec": 2656,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-07-10-0098.mp3"
+   },
+   {
+    "id": "press-klub-99",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Тоҷинисои Азиз (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Тоҷинисои Азиз (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Тоҷинисои Азиз (қисми 1 ва 2)"
+    },
+    "durationSec": 4036,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-07-18-0099.mp3"
+   },
+   {
+    "id": "press-klub-100",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Абдурауф Муродӣ (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Абдурауф Муродӣ (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Абдурауф Муродӣ (қисми 1 ва 2)"
+    },
+    "durationSec": 3282,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-07-24-0100.mp3"
+   },
+   {
+    "id": "press-klub-101",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Сангин Гулов (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Сангин Гулов (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Сангин Гулов (қисми 1 ва 2)"
+    },
+    "durationSec": 4011,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-08-22-0101.mp3"
+   },
+   {
+    "id": "press-klub-102",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Эмомалӣ Тоҳиров (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Эмомалӣ Тоҳиров (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Эмомалӣ Тоҳиров (қисми 1 ва 2)"
+    },
+    "durationSec": 2950,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-08-29-0102.mp3"
+   },
+   {
+    "id": "press-klub-103",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Хуршед Назаров (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Хуршед Назаров (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Хуршед Назаров (қисми 1 ва 2)"
+    },
+    "durationSec": 3404,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-09-05-0103.mp3"
+   },
+   {
+    "id": "press-klub-104",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Раҳматуллои Шералӣ (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Раҳматуллои Шералӣ (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Раҳматуллои Шералӣ (қисми 1 ва 2)"
+    },
+    "durationSec": 3849,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-09-12-0104.mp3"
+   },
+   {
+    "id": "press-klub-105",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Қутбиддин Мухторӣ (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Қутбиддин Мухторӣ (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Қутбиддин Мухторӣ (қисми 1 ва 2)"
+    },
+    "durationSec": 3172,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-09-26-0105.mp3"
+   },
+   {
+    "id": "press-klub-106",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Cаъди Маҳдӣ (қисми 1, 2 ва 3)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Cаъди Маҳдӣ (қисми 1, 2 ва 3)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Cаъди Маҳдӣ (қисми 1, 2 ва 3)"
+    },
+    "durationSec": 3826,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-10-03-0106.mp3"
+   },
+   {
+    "id": "press-klub-107",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Абдумалик Қодиров (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Абдумалик Қодиров (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Абдумалик Қодиров (қисми 1 ва 2)"
+    },
+    "durationSec": 3083,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-10-16-0107.mp3"
+   },
+   {
+    "id": "press-klub-108",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Ёқубҷон Абдуманонзода (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Ёқубҷон Абдуманонзода (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Ёқубҷон Абдуманонзода (қисми 1 ва 2)"
+    },
+    "durationSec": 2848,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-10-17-0108.mp3"
+   },
+   {
+    "id": "press-klub-109",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Абдуқаюм Қаюмзод (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Абдуқаюм Қаюмзод (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Абдуқаюм Қаюмзод (қисми 1 ва 2)"
+    },
+    "durationSec": 2228,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-10-23-0109.mp3"
+   },
+   {
+    "id": "press-klub-110",
+    "title": {
+     "tg": "\"Пресс Клуб\" бо ҳузури Олга Тутубалина (қисми 1 ва 2 )",
+     "ru": "\"Пресс Клуб\" бо ҳузури Олга Тутубалина (қисми 1 ва 2 )",
+     "en": "\"Пресс Клуб\" бо ҳузури Олга Тутубалина (қисми 1 ва 2 )"
+    },
+    "durationSec": 2198,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-10-31-0110.mp3"
+   },
+   {
+    "id": "press-klub-111",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Раҳматулло Камолов (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Раҳматулло Камолов (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Раҳматулло Камолов (қисми 1 ва 2)"
+    },
+    "durationSec": 2367,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-11-07-0111.mp3"
+   },
+   {
+    "id": "press-klub-112",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Бобоҷон Икромов (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Бобоҷон Икромов (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Бобоҷон Икромов (қисми 1 ва 2)"
+    },
+    "durationSec": 4599,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-11-27-0112.mp3"
+   },
+   {
+    "id": "press-klub-113",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Аъзам Акбаров (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Аъзам Акбаров (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Аъзам Акбаров (қисми 1 ва 2)"
+    },
+    "durationSec": 3223,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-12-05-0113.mp3"
+   },
+   {
+    "id": "press-klub-114",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Хуршед Улмасов (қисми 1, 2 ва 3)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Хуршед Улмасов (қисми 1, 2 ва 3)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Хуршед Улмасов (қисми 1, 2 ва 3)"
+    },
+    "durationSec": 3385,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-12-19-0114.mp3"
+   },
+   {
+    "id": "press-klub-115",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Абдураҳмон Пулотов (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Абдураҳмон Пулотов (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Абдураҳмон Пулотов (қисми 1 ва 2)"
+    },
+    "durationSec": 3453,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-01-02-0115.mp3"
+   },
+   {
+    "id": "press-klub-116",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Ҷони Сафарзод (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Ҷони Сафарзод (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Ҷони Сафарзод (қисми 1 ва 2)"
+    },
+    "durationSec": 2908,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-01-09-0116.mp3"
+   },
+   {
+    "id": "press-klub-117",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Нозир Ёдгорӣ (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Нозир Ёдгорӣ (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Нозир Ёдгорӣ (қисми 1 ва 2)"
+    },
+    "durationSec": 2573,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-01-16-0117.mp3"
+   },
+   {
+    "id": "press-klub-118",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Зиё Абдулло (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Зиё Абдулло (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Зиё Абдулло (қисми 1 ва 2)"
+    },
+    "durationSec": 2709,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-01-23-0118.mp3"
+   },
+   {
+    "id": "press-klub-119",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Мардони Муҳаммад (қисми 1, 2 ва 3)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Мардони Муҳаммад (қисми 1, 2 ва 3)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Мардони Муҳаммад (қисми 1, 2 ва 3)"
+    },
+    "durationSec": 3473,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-02-06-0119.mp3"
+   },
+   {
+    "id": "press-klub-120",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Фируза Сатторӣ (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Фируза Сатторӣ (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Фируза Сатторӣ (қисми 1 ва 2)"
+    },
+    "durationSec": 3297,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-02-13-0120.mp3"
+   },
+   {
+    "id": "press-klub-121",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Насиба Гулямова (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Насиба Гулямова (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Насиба Гулямова (қисми 1 ва 2)"
+    },
+    "durationSec": 2562,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-03-06-0121.mp3"
+   },
+   {
+    "id": "press-klub-122",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Гулчеҳра Фозилова (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Гулчеҳра Фозилова (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Гулчеҳра Фозилова (қисми 1 ва 2)"
+    },
+    "durationSec": 2583,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-03-13-0122.mp3"
+   },
+   {
+    "id": "press-klub-123",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Наби Юсуф (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Наби Юсуф (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Наби Юсуф (қисми 1 ва 2)"
+    },
+    "durationSec": 3375,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-03-20-0123.mp3"
+   },
+   {
+    "id": "press-klub-124",
+    "title": {
+     "tg": "\"Пресс Клуб\"- бо ҳузури Рустами Раҳматулло (қисми 1 ва 2)",
+     "ru": "\"Пресс Клуб\"- бо ҳузури Рустами Раҳматулло (қисми 1 ва 2)",
+     "en": "\"Пресс Клуб\"- бо ҳузури Рустами Раҳматулло (қисми 1 ва 2)"
+    },
+    "durationSec": 3758,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-04-03-0124.mp3"
+   },
+   {
+    "id": "press-klub-125",
     "title": {
      "tg": "\"Пресс Клуб\"- бо ҳузури Муҳайё Нозимова (қисми 1 ва 2)",
      "ru": "\"Пресс Клуб\"- бо ҳузури Муҳайё Нозимова (қисми 1 ва 2)",
@@ -5784,7 +11771,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-05-15-0125.mp3"
    },
    {
-    "id": "press-klub-2",
+    "id": "press-klub-126",
     "title": {
      "tg": "\"Пресс Клуб\"- бо ҳузури Фаррух Зиёзода (қисми 1 ва 2)",
      "ru": "\"Пресс Клуб\"- бо ҳузури Фаррух Зиёзода (қисми 1 ва 2)",
@@ -5794,7 +11781,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-05-29-0126.mp3"
    },
    {
-    "id": "press-klub-3",
+    "id": "press-klub-127",
     "title": {
      "tg": "\"Пресс Клуб\"- бо ҳузури Парда Ҳабиб (қисми 1 ва 2)",
      "ru": "\"Пресс Клуб\"- бо ҳузури Парда Ҳабиб (қисми 1 ва 2)",
@@ -5804,7 +11791,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-06-12-0127.mp3"
    },
    {
-    "id": "press-klub-4",
+    "id": "press-klub-128",
     "title": {
      "tg": "\"Пресс Клуб\"- бо ҳузури Фирузаи Саид (қисми 1 ва 2)",
      "ru": "\"Пресс Клуб\"- бо ҳузури Фирузаи Саид (қисми 1 ва 2)",
@@ -5814,7 +11801,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-06-19-0128.mp3"
    },
    {
-    "id": "press-klub-5",
+    "id": "press-klub-129",
     "title": {
      "tg": "\"Пресс Клуб\"- бо ҳузури Маҳмадулло Табарӣ (қисми 1 ва 2)",
      "ru": "\"Пресс Клуб\"- бо ҳузури Маҳмадулло Табарӣ (қисми 1 ва 2)",
@@ -5824,7 +11811,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-06-26-0129.mp3"
    },
    {
-    "id": "press-klub-6",
+    "id": "press-klub-130",
     "title": {
      "tg": "\"Пресс Клуб\"- бо ҳузури Хилватшоҳи Маҳмуд (қисми 1 ва 2)",
      "ru": "\"Пресс Клуб\"- бо ҳузури Хилватшоҳи Маҳмуд (қисми 1 ва 2)",
@@ -5834,7 +11821,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-06-28-0130.mp3"
    },
    {
-    "id": "press-klub-7",
+    "id": "press-klub-131",
     "title": {
      "tg": "\"Пресс Клуб\"- бо ҳузури Зиёвиддин Нурзод (қисми 1 ва 2)",
      "ru": "\"Пресс Клуб\"- бо ҳузури Зиёвиддин Нурзод (қисми 1 ва 2)",
@@ -5844,7 +11831,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-07-10-0131.mp3"
    },
    {
-    "id": "press-klub-8",
+    "id": "press-klub-132",
     "title": {
      "tg": "\"Пресс Клуб\"- бо ҳузури Қурбоналӣ Раҳмонзода (қисми 1 ва 2)",
      "ru": "\"Пресс Клуб\"- бо ҳузури Қурбоналӣ Раҳмонзода (қисми 1 ва 2)",
@@ -5854,7 +11841,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-07-17-0132.mp3"
    },
    {
-    "id": "press-klub-9",
+    "id": "press-klub-133",
     "title": {
      "tg": "\"Пресс Клуб\"- бо ҳузури Ҳотами Ҳомид (қисми 1 ва 2)",
      "ru": "\"Пресс Клуб\"- бо ҳузури Ҳотами Ҳомид (қисми 1 ва 2)",
@@ -5864,7 +11851,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-07-17-0133.mp3"
    },
    {
-    "id": "press-klub-10",
+    "id": "press-klub-134",
     "title": {
      "tg": "\"Пресс Клуб\"- бо ҳузури Абдураҳмон Раҳмонов (қисми 1 ва 2)",
      "ru": "\"Пресс Клуб\"- бо ҳузури Абдураҳмон Раҳмонов (қисми 1 ва 2)",
@@ -5874,7 +11861,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-08-07-0134.mp3"
    },
    {
-    "id": "press-klub-11",
+    "id": "press-klub-135",
     "title": {
      "tg": "\"Пресс Клуб\"- бо ҳузури Абдуқодири Рустам (қисми 1 ва 2)",
      "ru": "\"Пресс Клуб\"- бо ҳузури Абдуқодири Рустам (қисми 1 ва 2)",
@@ -5884,7 +11871,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-09-13-0135.mp3"
    },
    {
-    "id": "press-klub-12",
+    "id": "press-klub-136",
     "title": {
      "tg": "Пресс Клуб бо Амир Исаев (қисми 1 ва 2 )",
      "ru": "Пресс Клуб бо Амир Исаев (қисми 1 ва 2 )",
@@ -5894,7 +11881,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-09-25-0136.mp3"
    },
    {
-    "id": "press-klub-13",
+    "id": "press-klub-137",
     "title": {
      "tg": "\"Пресс-Клуб\" бо ҳузури Субҳон Аъзамзод (Қисми 1 ва 2)",
      "ru": "\"Пресс-Клуб\" бо ҳузури Субҳон Аъзамзод (Қисми 1 ва 2)",
@@ -5904,7 +11891,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-10-02-0137.mp3"
    },
    {
-    "id": "press-klub-14",
+    "id": "press-klub-138",
     "title": {
      "tg": "\"Пресс-Клуб\" бо ҳузури Саидэҳсон Ҷалолиён (қисми 1 ва 2)",
      "ru": "\"Пресс-Клуб\" бо ҳузури Саидэҳсон Ҷалолиён (қисми 1 ва 2)",
@@ -5914,7 +11901,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-10-12-0138.mp3"
    },
    {
-    "id": "press-klub-15",
+    "id": "press-klub-139",
     "title": {
      "tg": "\"Пресс-Клуб\" бо ҳузури рӯзноманигор Осим Орифпур",
      "ru": "\"Пресс-Клуб\" бо ҳузури рӯзноманигор Осим Орифпур",
@@ -5924,7 +11911,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-11-15-0139.mp3"
    },
    {
-    "id": "press-klub-16",
+    "id": "press-klub-140",
     "title": {
      "tg": "\"Пресс-Клуб\" - қисми 1 ва 2 бо Заринаи Хушвахт",
      "ru": "\"Пресс-Клуб\" - қисми 1 ва 2 бо Заринаи Хушвахт",
@@ -5934,7 +11921,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-11-23-0140.mp3"
    },
    {
-    "id": "press-klub-17",
+    "id": "press-klub-141",
     "title": {
      "tg": "\"Пресс-Клуб\" бо рӯзноманигор Шамсулло Фозилов",
      "ru": "\"Пресс-Клуб\" бо рӯзноманигор Шамсулло Фозилов",
@@ -5944,7 +11931,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-12-27-0141.mp3"
    },
    {
-    "id": "press-klub-18",
+    "id": "press-klub-142",
     "title": {
      "tg": "\"Пресс-Клуб\" бо ҳузури коргардони садо Зураб Кокоев",
      "ru": "\"Пресс-Клуб\" бо ҳузури коргардони садо Зураб Кокоев",
@@ -5954,7 +11941,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-12-27-0142.mp3"
    },
    {
-    "id": "press-klub-19",
+    "id": "press-klub-143",
     "title": {
      "tg": "\"Пресс Клуб\"- бо ҳузури Баҳманёр Нодиров (қисми 1 ва 2)",
      "ru": "\"Пресс Клуб\"- бо ҳузури Баҳманёр Нодиров (қисми 1 ва 2)",
@@ -5964,7 +11951,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2022-03-22-0143.mp3"
    },
    {
-    "id": "press-klub-20",
+    "id": "press-klub-144",
     "title": {
      "tg": "ПРЕСС КЛУБ бо Дилшод Алсамадов (9-10-уми апрели 2022)",
      "ru": "ПРЕСС КЛУБ бо Дилшод Алсамадов (9-10-уми апрели 2022)",
@@ -6009,11 +11996,751 @@ export const generatedWorks: Work[] = [
    "ru": "Как зарабатывать, использовать возможности и управлять деньгами.",
    "en": "Earning, spotting opportunities and managing money."
   },
-  "durationMin": 20,
-  "sessionMin": 4,
+  "durationMin": 398,
+  "sessionMin": 5,
   "chapters": [
    {
     "id": "moliyai-man-1",
+    "title": {
+     "tg": "Молияи ман 1",
+     "ru": "Молияи ман 1",
+     "en": "Молияи ман 1"
+    },
+    "durationSec": 317,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-14-0001.mp3"
+   },
+   {
+    "id": "moliyai-man-2",
+    "title": {
+     "tg": "Молияи ман 2",
+     "ru": "Молияи ман 2",
+     "en": "Молияи ман 2"
+    },
+    "durationSec": 300,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-15-0002.mp3"
+   },
+   {
+    "id": "moliyai-man-3",
+    "title": {
+     "tg": "Молияи ман 3",
+     "ru": "Молияи ман 3",
+     "en": "Молияи ман 3"
+    },
+    "durationSec": 217,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-16-0003.mp3"
+   },
+   {
+    "id": "moliyai-man-4",
+    "title": {
+     "tg": "Молияи ман 6",
+     "ru": "Молияи ман 6",
+     "en": "Молияи ман 6"
+    },
+    "durationSec": 485,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-16-0004.mp3"
+   },
+   {
+    "id": "moliyai-man-5",
+    "title": {
+     "tg": "Молияи ман 4",
+     "ru": "Молияи ман 4",
+     "en": "Молияи ман 4"
+    },
+    "durationSec": 389,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-17-0005.mp3"
+   },
+   {
+    "id": "moliyai-man-6",
+    "title": {
+     "tg": "Молияи ман 7",
+     "ru": "Молияи ман 7",
+     "en": "Молияи ман 7"
+    },
+    "durationSec": 426,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-17-0006.mp3"
+   },
+   {
+    "id": "moliyai-man-7",
+    "title": {
+     "tg": "Молияи ман 8",
+     "ru": "Молияи ман 8",
+     "en": "Молияи ман 8"
+    },
+    "durationSec": 421,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-18-0007.mp3"
+   },
+   {
+    "id": "moliyai-man-8",
+    "title": {
+     "tg": "Молияи ман 9",
+     "ru": "Молияи ман 9",
+     "en": "Молияи ман 9"
+    },
+    "durationSec": 397,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-18-0008.mp3"
+   },
+   {
+    "id": "moliyai-man-9",
+    "title": {
+     "tg": "Молияи ман 10",
+     "ru": "Молияи ман 10",
+     "en": "Молияи ман 10"
+    },
+    "durationSec": 300,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-19-0009.mp3"
+   },
+   {
+    "id": "moliyai-man-10",
+    "title": {
+     "tg": "Молияи ман 11",
+     "ru": "Молияи ман 11",
+     "en": "Молияи ман 11"
+    },
+    "durationSec": 199,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-20-0010.mp3"
+   },
+   {
+    "id": "moliyai-man-11",
+    "title": {
+     "tg": "Молияи ман 12",
+     "ru": "Молияи ман 12",
+     "en": "Молияи ман 12"
+    },
+    "durationSec": 265,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2017-11-21-0011.mp3"
+   },
+   {
+    "id": "moliyai-man-12",
+    "title": {
+     "tg": "Молияи ман 15",
+     "ru": "Молияи ман 15",
+     "en": "Молияи ман 15"
+    },
+    "durationSec": 244,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-01-01-0012.mp3"
+   },
+   {
+    "id": "moliyai-man-13",
+    "title": {
+     "tg": "Молияи ман 16",
+     "ru": "Молияи ман 16",
+     "en": "Молияи ман 16"
+    },
+    "durationSec": 421,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-01-02-0013.mp3"
+   },
+   {
+    "id": "moliyai-man-14",
+    "title": {
+     "tg": "Молияи ман 18",
+     "ru": "Молияи ман 18",
+     "en": "Молияи ман 18"
+    },
+    "durationSec": 251,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-01-04-0014.mp3"
+   },
+   {
+    "id": "moliyai-man-15",
+    "title": {
+     "tg": "Молияи ман 18",
+     "ru": "Молияи ман 18",
+     "en": "Молияи ман 18"
+    },
+    "durationSec": 252,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-01-0015.mp3"
+   },
+   {
+    "id": "moliyai-man-16",
+    "title": {
+     "tg": "Молияи ман 19",
+     "ru": "Молияи ман 19",
+     "en": "Молияи ман 19"
+    },
+    "durationSec": 224,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-02-0016.mp3"
+   },
+   {
+    "id": "moliyai-man-17",
+    "title": {
+     "tg": "Молияи ман 20",
+     "ru": "Молияи ман 20",
+     "en": "Молияи ман 20"
+    },
+    "durationSec": 331,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-03-0017.mp3"
+   },
+   {
+    "id": "moliyai-man-18",
+    "title": {
+     "tg": "Молияи ман 21",
+     "ru": "Молияи ман 21",
+     "en": "Молияи ман 21"
+    },
+    "durationSec": 484,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-04-0018.mp3"
+   },
+   {
+    "id": "moliyai-man-19",
+    "title": {
+     "tg": "Молияи ман 22",
+     "ru": "Молияи ман 22",
+     "en": "Молияи ман 22"
+    },
+    "durationSec": 526,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-05-0019.mp3"
+   },
+   {
+    "id": "moliyai-man-20",
+    "title": {
+     "tg": "Молияи ман 23",
+     "ru": "Молияи ман 23",
+     "en": "Молияи ман 23"
+    },
+    "durationSec": 461,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-07-0020.mp3"
+   },
+   {
+    "id": "moliyai-man-21",
+    "title": {
+     "tg": "Молияи ман 24",
+     "ru": "Молияи ман 24",
+     "en": "Молияи ман 24"
+    },
+    "durationSec": 407,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-08-0021.mp3"
+   },
+   {
+    "id": "moliyai-man-22",
+    "title": {
+     "tg": "Молияи ман 25",
+     "ru": "Молияи ман 25",
+     "en": "Молияи ман 25"
+    },
+    "durationSec": 300,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-08-0022.mp3"
+   },
+   {
+    "id": "moliyai-man-23",
+    "title": {
+     "tg": "Молияи ман 26",
+     "ru": "Молияи ман 26",
+     "en": "Молияи ман 26"
+    },
+    "durationSec": 275,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-09-0023.mp3"
+   },
+   {
+    "id": "moliyai-man-24",
+    "title": {
+     "tg": "Молияи ман 27",
+     "ru": "Молияи ман 27",
+     "en": "Молияи ман 27"
+    },
+    "durationSec": 255,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-10-0024.mp3"
+   },
+   {
+    "id": "moliyai-man-25",
+    "title": {
+     "tg": "Молияи ман 28",
+     "ru": "Молияи ман 28",
+     "en": "Молияи ман 28"
+    },
+    "durationSec": 150,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-11-0025.mp3"
+   },
+   {
+    "id": "moliyai-man-26",
+    "title": {
+     "tg": "Молияи ман 31",
+     "ru": "Молияи ман 31",
+     "en": "Молияи ман 31"
+    },
+    "durationSec": 343,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-14-0026.mp3"
+   },
+   {
+    "id": "moliyai-man-27",
+    "title": {
+     "tg": "Молияи ман 32",
+     "ru": "Молияи ман 32",
+     "en": "Молияи ман 32"
+    },
+    "durationSec": 291,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-15-0027.mp3"
+   },
+   {
+    "id": "moliyai-man-28",
+    "title": {
+     "tg": "Молияи ман 34",
+     "ru": "Молияи ман 34",
+     "en": "Молияи ман 34"
+    },
+    "durationSec": 244,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-17-0028.mp3"
+   },
+   {
+    "id": "moliyai-man-29",
+    "title": {
+     "tg": "Молияи ман 35",
+     "ru": "Молияи ман 35",
+     "en": "Молияи ман 35"
+    },
+    "durationSec": 226,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-18-0029.mp3"
+   },
+   {
+    "id": "moliyai-man-30",
+    "title": {
+     "tg": "Молияи ман 36",
+     "ru": "Молияи ман 36",
+     "en": "Молияи ман 36"
+    },
+    "durationSec": 128,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-20-0030.mp3"
+   },
+   {
+    "id": "moliyai-man-31",
+    "title": {
+     "tg": "Молияи ман 37",
+     "ru": "Молияи ман 37",
+     "en": "Молияи ман 37"
+    },
+    "durationSec": 251,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-21-0031.mp3"
+   },
+   {
+    "id": "moliyai-man-32",
+    "title": {
+     "tg": "Молияи ман 38",
+     "ru": "Молияи ман 38",
+     "en": "Молияи ман 38"
+    },
+    "durationSec": 313,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-22-0032.mp3"
+   },
+   {
+    "id": "moliyai-man-33",
+    "title": {
+     "tg": "Молияи ман 39",
+     "ru": "Молияи ман 39",
+     "en": "Молияи ман 39"
+    },
+    "durationSec": 167,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-23-0033.mp3"
+   },
+   {
+    "id": "moliyai-man-34",
+    "title": {
+     "tg": "Молияи ман 40",
+     "ru": "Молияи ман 40",
+     "en": "Молияи ман 40"
+    },
+    "durationSec": 258,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-02-25-0034.mp3"
+   },
+   {
+    "id": "moliyai-man-35",
+    "title": {
+     "tg": "Молияи ман 41",
+     "ru": "Молияи ман 41",
+     "en": "Молияи ман 41"
+    },
+    "durationSec": 358,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-01-0035.mp3"
+   },
+   {
+    "id": "moliyai-man-36",
+    "title": {
+     "tg": "Молияи ман 42",
+     "ru": "Молияи ман 42",
+     "en": "Молияи ман 42"
+    },
+    "durationSec": 240,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-02-0036.mp3"
+   },
+   {
+    "id": "moliyai-man-37",
+    "title": {
+     "tg": "Молияи ман 43",
+     "ru": "Молияи ман 43",
+     "en": "Молияи ман 43"
+    },
+    "durationSec": 236,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-03-0037.mp3"
+   },
+   {
+    "id": "moliyai-man-38",
+    "title": {
+     "tg": "Молияи ман 44",
+     "ru": "Молияи ман 44",
+     "en": "Молияи ман 44"
+    },
+    "durationSec": 385,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-04-0038.mp3"
+   },
+   {
+    "id": "moliyai-man-39",
+    "title": {
+     "tg": "Молияи ман 45",
+     "ru": "Молияи ман 45",
+     "en": "Молияи ман 45"
+    },
+    "durationSec": 280,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-05-0039.mp3"
+   },
+   {
+    "id": "moliyai-man-40",
+    "title": {
+     "tg": "Молияи ман 46",
+     "ru": "Молияи ман 46",
+     "en": "Молияи ман 46"
+    },
+    "durationSec": 238,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-05-0040.mp3"
+   },
+   {
+    "id": "moliyai-man-41",
+    "title": {
+     "tg": "Молияи ман 47",
+     "ru": "Молияи ман 47",
+     "en": "Молияи ман 47"
+    },
+    "durationSec": 396,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-09-0041.mp3"
+   },
+   {
+    "id": "moliyai-man-42",
+    "title": {
+     "tg": "Молияи ман 48",
+     "ru": "Молияи ман 48",
+     "en": "Молияи ман 48"
+    },
+    "durationSec": 278,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-10-0042.mp3"
+   },
+   {
+    "id": "moliyai-man-43",
+    "title": {
+     "tg": "Молияи ман 49",
+     "ru": "Молияи ман 49",
+     "en": "Молияи ман 49"
+    },
+    "durationSec": 331,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-12-0043.mp3"
+   },
+   {
+    "id": "moliyai-man-44",
+    "title": {
+     "tg": "Молияи ман 50",
+     "ru": "Молияи ман 50",
+     "en": "Молияи ман 50"
+    },
+    "durationSec": 135,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-14-0044.mp3"
+   },
+   {
+    "id": "moliyai-man-45",
+    "title": {
+     "tg": "Молияи ман 51",
+     "ru": "Молияи ман 51",
+     "en": "Молияи ман 51"
+    },
+    "durationSec": 288,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-15-0045.mp3"
+   },
+   {
+    "id": "moliyai-man-46",
+    "title": {
+     "tg": "Молияи ман 52",
+     "ru": "Молияи ман 52",
+     "en": "Молияи ман 52"
+    },
+    "durationSec": 282,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-15-0046.mp3"
+   },
+   {
+    "id": "moliyai-man-47",
+    "title": {
+     "tg": "Молияи ман 53",
+     "ru": "Молияи ман 53",
+     "en": "Молияи ман 53"
+    },
+    "durationSec": 328,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-16-0047.mp3"
+   },
+   {
+    "id": "moliyai-man-48",
+    "title": {
+     "tg": "Молияи ман 54",
+     "ru": "Молияи ман 54",
+     "en": "Молияи ман 54"
+    },
+    "durationSec": 162,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-17-0048.mp3"
+   },
+   {
+    "id": "moliyai-man-49",
+    "title": {
+     "tg": "Молияи ман 55",
+     "ru": "Молияи ман 55",
+     "en": "Молияи ман 55"
+    },
+    "durationSec": 242,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-18-0049.mp3"
+   },
+   {
+    "id": "moliyai-man-50",
+    "title": {
+     "tg": "Молияи ман 56",
+     "ru": "Молияи ман 56",
+     "en": "Молияи ман 56"
+    },
+    "durationSec": 262,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-19-0050.mp3"
+   },
+   {
+    "id": "moliyai-man-51",
+    "title": {
+     "tg": "Молияи ман 57",
+     "ru": "Молияи ман 57",
+     "en": "Молияи ман 57"
+    },
+    "durationSec": 324,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-20-0051.mp3"
+   },
+   {
+    "id": "moliyai-man-52",
+    "title": {
+     "tg": "Молияи ман 58",
+     "ru": "Молияи ман 58",
+     "en": "Молияи ман 58"
+    },
+    "durationSec": 219,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-21-0052.mp3"
+   },
+   {
+    "id": "moliyai-man-53",
+    "title": {
+     "tg": "Молияи ман 59",
+     "ru": "Молияи ман 59",
+     "en": "Молияи ман 59"
+    },
+    "durationSec": 296,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-22-0053.mp3"
+   },
+   {
+    "id": "moliyai-man-54",
+    "title": {
+     "tg": "Молияи ман 60",
+     "ru": "Молияи ман 60",
+     "en": "Молияи ман 60"
+    },
+    "durationSec": 321,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-23-0054.mp3"
+   },
+   {
+    "id": "moliyai-man-55",
+    "title": {
+     "tg": "Молияи ман 61",
+     "ru": "Молияи ман 61",
+     "en": "Молияи ман 61"
+    },
+    "durationSec": 344,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-24-0055.mp3"
+   },
+   {
+    "id": "moliyai-man-56",
+    "title": {
+     "tg": "Молияи ман 62",
+     "ru": "Молияи ман 62",
+     "en": "Молияи ман 62"
+    },
+    "durationSec": 250,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-25-0056.mp3"
+   },
+   {
+    "id": "moliyai-man-57",
+    "title": {
+     "tg": "Молияи ман 63",
+     "ru": "Молияи ман 63",
+     "en": "Молияи ман 63"
+    },
+    "durationSec": 424,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-26-0057.mp3"
+   },
+   {
+    "id": "moliyai-man-58",
+    "title": {
+     "tg": "Молияи ман 64",
+     "ru": "Молияи ман 64",
+     "en": "Молияи ман 64"
+    },
+    "durationSec": 383,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-27-0058.mp3"
+   },
+   {
+    "id": "moliyai-man-59",
+    "title": {
+     "tg": "Молияи ман 65",
+     "ru": "Молияи ман 65",
+     "en": "Молияи ман 65"
+    },
+    "durationSec": 300,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2018-03-28-0059.mp3"
+   },
+   {
+    "id": "moliyai-man-60",
+    "title": {
+     "tg": "Молияи ман 30",
+     "ru": "Молияи ман 30",
+     "en": "Молияи ман 30"
+    },
+    "durationSec": 252,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2019-02-13-0060.mp3"
+   },
+   {
+    "id": "moliyai-man-61",
+    "title": {
+     "tg": "Молияи ман (1). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ",
+     "ru": "Молияи ман (1). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ",
+     "en": "Молияи ман (1). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ"
+    },
+    "durationSec": 317,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-01-0061.mp3"
+   },
+   {
+    "id": "moliyai-man-62",
+    "title": {
+     "tg": "Молияи ман (2). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ",
+     "ru": "Молияи ман (2). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ",
+     "en": "Молияи ман (2). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ"
+    },
+    "durationSec": 300,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-02-0062.mp3"
+   },
+   {
+    "id": "moliyai-man-63",
+    "title": {
+     "tg": "Молияи ман (3). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ",
+     "ru": "Молияи ман (3). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ",
+     "en": "Молияи ман (3). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ"
+    },
+    "durationSec": 217,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-03-0063.mp3"
+   },
+   {
+    "id": "moliyai-man-64",
+    "title": {
+     "tg": "Молияи ман (4). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ",
+     "ru": "Молияи ман (4). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ",
+     "en": "Молияи ман (4). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ"
+    },
+    "durationSec": 252,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-04-0064.mp3"
+   },
+   {
+    "id": "moliyai-man-65",
+    "title": {
+     "tg": "Молияи ман (6). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
+     "ru": "Молияи ман (6). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
+     "en": "Молияи ман (6). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват"
+    },
+    "durationSec": 331,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-06-0065.mp3"
+   },
+   {
+    "id": "moliyai-man-66",
+    "title": {
+     "tg": "Молияи ман (7). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
+     "ru": "Молияи ман (7). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
+     "en": "Молияи ман (7). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват"
+    },
+    "durationSec": 484,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-07-0066.mp3"
+   },
+   {
+    "id": "moliyai-man-67",
+    "title": {
+     "tg": "Молияи ман (8). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
+     "ru": "Молияи ман (8). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
+     "en": "Молияи ман (8). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват"
+    },
+    "durationSec": 526,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-08-0067.mp3"
+   },
+   {
+    "id": "moliyai-man-68",
+    "title": {
+     "tg": "Молияи ман (9). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
+     "ru": "Молияи ман (9). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
+     "en": "Молияи ман (9). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват"
+    },
+    "durationSec": 461,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-09-0068.mp3"
+   },
+   {
+    "id": "moliyai-man-69",
+    "title": {
+     "tg": "Молияи ман (10). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
+     "ru": "Молияи ман (10). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
+     "en": "Молияи ман (10). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват"
+    },
+    "durationSec": 407,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-10-0069.mp3"
+   },
+   {
+    "id": "moliyai-man-70",
+    "title": {
+     "tg": "Молияи ман (11). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
+     "ru": "Молияи ман (11). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
+     "en": "Молияи ман (11). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват"
+    },
+    "durationSec": 300,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-11-0070.mp3"
+   },
+   {
+    "id": "moliyai-man-71",
+    "title": {
+     "tg": "Молияи ман (12). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
+     "ru": "Молияи ман (12). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
+     "en": "Молияи ман (12). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват"
+    },
+    "durationSec": 275,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-11-0071.mp3"
+   },
+   {
+    "id": "moliyai-man-72",
+    "title": {
+     "tg": "Молияи ман (13). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
+     "ru": "Молияи ман (13). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
+     "en": "Молияи ман (13). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват"
+    },
+    "durationSec": 255,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-13-0072.mp3"
+   },
+   {
+    "id": "moliyai-man-73",
+    "title": {
+     "tg": "Молияи ман (14). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
+     "ru": "Молияи ман (14). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
+     "en": "Молияи ман (14). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват"
+    },
+    "durationSec": 150,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-14-0073.mp3"
+   },
+   {
+    "id": "moliyai-man-74",
+    "title": {
+     "tg": "Молияи ман (15). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
+     "ru": "Молияи ман (15). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
+     "en": "Молияи ман (15). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват"
+    },
+    "durationSec": 346,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2020-11-15-0074.mp3"
+   },
+   {
+    "id": "moliyai-man-75",
     "title": {
      "tg": "Молияи ман 5",
      "ru": "Молияи ман 5",
@@ -6023,7 +12750,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2021-07-14-0075.mp3"
    },
    {
-    "id": "moliyai-man-2",
+    "id": "moliyai-man-76",
     "title": {
      "tg": "Молияи ман 17",
      "ru": "Молияи ман 17",
@@ -6033,7 +12760,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2021-07-29-0076.mp3"
    },
    {
-    "id": "moliyai-man-3",
+    "id": "moliyai-man-77",
     "title": {
      "tg": "Молияи ман 33",
      "ru": "Молияи ман 33",
@@ -6043,7 +12770,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2021-08-05-0077.mp3"
    },
    {
-    "id": "moliyai-man-4",
+    "id": "moliyai-man-78",
     "title": {
      "tg": "Молияи ман 29",
      "ru": "Молияи ман 29",
@@ -6053,7 +12780,7 @@ export const generatedWorks: Work[] = [
     "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/moliyai-man/2021-08-12-0078.mp3"
    },
    {
-    "id": "moliyai-man-5",
+    "id": "moliyai-man-79",
     "title": {
      "tg": "Молияи ман 66",
      "ru": "Молияи ман 66",
@@ -6440,6 +13167,112 @@ export const generatedAuthors: Author[] = [
   }
  },
  {
+  "id": "ikromi",
+  "name": {
+   "tg": "Ҷалол Икромӣ",
+   "ru": "Джалол Икрами",
+   "en": "Jalol Ikromi"
+  },
+  "years": "1909–1993",
+  "bio": {
+   "tg": "Нависандаи тоҷик.",
+   "ru": "Таджикский писатель.",
+   "en": "Tajik writer."
+  }
+ },
+ {
+  "id": "afardi",
+  "name": {
+   "tg": "Сайф Раҳимзод Афардӣ",
+   "ru": "Сайф Рахимзод Афарди",
+   "en": "Sayf Rahimzod Afardi"
+  },
+  "bio": {
+   "tg": "Нависандаи тоҷик.",
+   "ru": "Таджикский писатель.",
+   "en": "Tajik writer."
+  }
+ },
+ {
+  "id": "ayubzod",
+  "name": {
+   "tg": "Салим Аюбзод",
+   "ru": "Салим Аюбзод",
+   "en": "Salim Ayubzod"
+  },
+  "bio": {
+   "tg": "Рӯзноманигор ва нависандаи тоҷик.",
+   "ru": "Таджикский журналист и писатель.",
+   "en": "Tajik journalist and writer."
+  }
+ },
+ {
+  "id": "shahidi",
+  "name": {
+   "tg": "Гулсифат Шаҳидӣ",
+   "ru": "Гулсифат Шахиди",
+   "en": "Gulsifat Shahidi"
+  },
+  "bio": {
+   "tg": "Нависандаи тоҷик.",
+   "ru": "Таджикский писатель.",
+   "en": "Tajik writer."
+  }
+ },
+ {
+  "id": "mahsumzod",
+  "name": {
+   "tg": "Равшани Маҳсумзод",
+   "ru": "Равшани Махсумзод",
+   "en": "Ravshani Mahsumzod"
+  },
+  "bio": {
+   "tg": "Нависандаи тоҷик.",
+   "ru": "Таджикский писатель.",
+   "en": "Tajik writer."
+  }
+ },
+ {
+  "id": "soleh",
+  "name": {
+   "tg": "Муҳаммадзамони Солеҳ",
+   "ru": "Мухаммадзамони Солех",
+   "en": "Muhammadzamoni Soleh"
+  },
+  "bio": {
+   "tg": "Нависандаи тоҷик.",
+   "ru": "Таджикский писатель.",
+   "en": "Tajik writer."
+  }
+ },
+ {
+  "id": "kuhzod",
+  "name": {
+   "tg": "Урун Куҳзод",
+   "ru": "Урун Кухзод",
+   "en": "Urun Kuhzod"
+  },
+  "bio": {
+   "tg": "Нависандаи тоҷик.",
+   "ru": "Таджикский писатель.",
+   "en": "Tajik writer."
+  }
+ },
+ {
+  "id": "faulkner",
+  "name": {
+   "tg": "Уилям Фолкнер",
+   "ru": "Уильям Фолкнер",
+   "en": "William Faulkner"
+  },
+  "years": "1897–1962",
+  "bio": {
+   "tg": "Нависандаи амрикоӣ, барандаи Ҷоизаи Нобел (1949).",
+   "ru": "Американский писатель, лауреат Нобелевской премии (1949).",
+   "en": "American novelist, 1949 Nobel laureate."
+  }
+ },
+ {
   "id": "sadokitob",
   "name": {
    "tg": "Садокитоб",
@@ -6474,7 +13307,15 @@ export const generatedCollections: Collection[] = [
    "gulrukhsor-zanoni-sabzbahor",
    "umari-sherkhon-moliki-rohi-kur",
    "sorbon-jugi",
-   "bakhtiyor-murtazoev-naqbi-istiqlol"
+   "bakhtiyor-murtazoev-naqbi-istiqlol",
+   "jalol-ikromi-dukhtari-otash",
+   "sayf-rahimzod-afardi-doghhoi-oftobi",
+   "salim-ayubzod-majmui-qissavu-hikoyaho",
+   "gulsifat-shahidi-hikoyaho",
+   "ravshani-mahsumzod-hikoyaho",
+   "muhammadzamoni-soleh-hikoyaho",
+   "urun-kuhzod-taqvimi-rahgum",
+   "urun-kuhzod-yak-saru-sad-khayol"
   ],
   "cover": {
    "tone": "red",
@@ -6500,7 +13341,8 @@ export const generatedCollections: Collection[] = [
    "chingiz-aytmatov-donishju-va-khar",
    "chingiz-aytmatov-qiyomat",
    "rahnavardi-zaryob-gulnor-va-oyina-va-hikoyaho",
-   "rasul-ghamzatov-doghistoni-man"
+   "rasul-ghamzatov-doghistoni-man",
+   "uilyam-folkner-navishtaho"
   ],
   "cover": {
    "tone": "ink",
