@@ -7,7 +7,7 @@
  *   POST /api/auth/login   { login, password }        → { token, expiresAt }
  *   GET  /api/content                                  → ContentState (public)
  *   PUT  /api/content      Authorization: Bearer token → 204
- *   POST /api/upload       Authorization: Bearer token, multipart "file" → { url }
+ *   POST /api/upload?name= Authorization: Bearer token, raw file body → { url }
  */
 import { API_URL, IS_DEMO } from '../config';
 
@@ -52,6 +52,8 @@ export async function login(loginName: string, password: string): Promise<Sessio
       body: JSON.stringify({ login: loginName.trim(), password }),
     });
     if (r.status === 401) throw new Error('bad-credentials');
+    if (r.status === 429) throw new Error('too-many-attempts');
+    if (r.status === 503) throw new Error('not-configured');
     if (!r.ok) throw new Error('server');
     const data = (await r.json()) as { token: string; expiresAt?: number };
     s = { login: loginName.trim(), token: data.token, expiresAt: data.expiresAt ?? Date.now() + SESSION_MS };
@@ -67,9 +69,11 @@ export async function login(loginName: string, password: string): Promise<Sessio
 /** Upload an audio file or image. Demo: a temporary in-browser link that lasts until the page reloads. */
 export async function uploadFile(file: File, token: string): Promise<string> {
   if (IS_DEMO) return URL.createObjectURL(file);
-  const fd = new FormData();
-  fd.append('file', file);
-  const r = await fetch(`${API_URL}/api/upload`, { method: 'POST', headers: { Authorization: `Bearer ${token}` }, body: fd });
+  const r = await fetch(`${API_URL}/api/upload?name=${encodeURIComponent(file.name)}`, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${token}`, 'Content-Type': file.type || 'application/octet-stream' },
+    body: file,
+  });
   if (!r.ok) throw new Error('upload');
   return ((await r.json()) as { url: string }).url;
 }

@@ -127,7 +127,7 @@ class LocalContentRepository implements ContentRepository {
 class RemoteContentRepository implements ContentRepository {
   async load() {
     const r = await fetch(`${API_URL}/api/content`);
-    if (!r.ok) return null;
+    if (!r.ok || r.status === 204) return null; // 204 = nothing saved yet → built-in catalogue
     return (await r.json()) as ContentState;
   }
   async save(state: ContentState, token: string | null) {

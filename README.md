@@ -96,6 +96,24 @@ Workflow `.github/workflows/deploy.yml` собирает сайт и публи�
 
 Требования: пароль хранится как хеш (bcrypt/argon2), CORS разрешает домен сайта, загрузки ограничены по типу и размеру, у `/api/auth/login` ограничено число попыток.
 
+## Сервер на Railway (папка `server/`)
+
+Сервер на Node без зависимостей: вход администратора, хранение контента, загрузка файлов из панели в R2. Самопроверка: `cd server && node test.mjs`.
+
+Переменные сервиса в Railway (Variables):
+
+| Переменная | Значение |
+|---|---|
+| `ADMIN_LOGIN` | логин администратора |
+| `ADMIN_PASSWORD` | пароль (задаётся только здесь) |
+| `SESSION_SECRET` | длинная случайная строка, ≥ 24 символов |
+| `ALLOWED_ORIGINS` | `https://alijonjalilov.github.io` (позже добавить `https://sado-khona.tj`) |
+| `DATA_DIR` | `/data` — путь Volume, чтобы контент не терялся при обновлениях |
+| `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET`, `R2_PUBLIC_URL` | ключ R2 для загрузок из панели |
+
+Настройки сервиса: Root Directory = `server`, Start Command = `node index.mjs`, Volume смонтирован в `/data`.
+Затем в GitHub: Settings → Secrets and variables → Actions → Variables → `SITE_API_URL` = адрес сервиса Railway, и перезапустить публикацию.
+
 ## Авторизация в будущем
 
 Весь доступ к личным данным идёт через интерфейс `LibraryRepository` (`src/context/LibraryContext.tsx`).

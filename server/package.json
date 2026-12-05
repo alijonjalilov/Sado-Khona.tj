@@ -1,0 +1,15 @@
+{
+  "name": "sado-khona-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SADO-KHONA API: admin login, site content, uploads to Cloudflare R2. No dependencies.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs",
+    "test": "node test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

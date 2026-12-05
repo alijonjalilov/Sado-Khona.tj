@@ -62,7 +62,13 @@ function Login({ onDone }: { onDone: (s: Session) => void }) {
             try {
               onDone(await login(name, pass));
             } catch (err) {
-              setError((err as Error).message === 'bad-credentials' ? 'Неверный логин или пароль.' : 'Сервер не отвечает. Проверьте подключение и попробуйте ещё раз.');
+              const m = (err as Error).message;
+              setError(
+                m === 'bad-credentials' ? 'Неверный логин или пароль.'
+                : m === 'too-many-attempts' ? 'Слишком много неудачных попыток. Подождите 15 минут.'
+                : m === 'not-configured' ? 'На сервере не заданы логин и пароль (переменные ADMIN_LOGIN и ADMIN_PASSWORD в Railway).'
+                : 'Сервер не отвечает. Проверьте подключение и попробуйте ещё раз.',
+              );
             } finally {
               setBusy(false);
             }

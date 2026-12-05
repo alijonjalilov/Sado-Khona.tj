@@ -28,6 +28,9 @@ jobs:
       - name: Build
         env:
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+          # Address of the Railway server (repo Settings → Secrets and variables → Actions → Variables).
+          # Empty = demo mode.
+          SITE_API_URL: ${{ vars.SITE_API_URL }}
         run: npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

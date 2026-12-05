@@ -28,7 +28,9 @@ export type WorkLanguage = 'tg' | 'ru' | 'en' | 'fa';
  */
 export type AudioStatus = 'demo' | 'soon';
 
-export type CoverMotif = 'arch' | 'star' | 'waves' | 'sun' | 'lines' | 'rings' | 'moon' | 'tile' | 'eye' | 'river';
+export type CoverMotif =
+  | 'arch' | 'star' | 'waves' | 'sun' | 'lines' | 'rings' | 'moon' | 'tile' | 'eye' | 'river'
+  | 'dawn' | 'knives' | 'growth' | 'barn' | 'magnifier' | 'tunnel' | 'blossom' | 'pages' | 'lamp';
 export type CoverTone = 'red' | 'ink' | 'cream' | 'graphite' | 'paper';
 
 export interface CoverSpec {

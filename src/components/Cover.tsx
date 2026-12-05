@@ -118,6 +118,189 @@ function Motif({ motif, fg, accent, id }: { motif: CoverMotif; fg: string; accen
         ))}
       </g>
     ),
+    /* Sunrise over the horizon — «Тулӯъ дар ғуруб» */
+    dawn: (
+      <g>
+        <clipPath id={`hz-${id}`}>
+          <rect x="0" y="0" width="300" height="230" />
+        </clipPath>
+        <g clipPath={`url(#hz-${id})`}>
+          <circle cx="150" cy="230" r="52" fill={accent} />
+          {Array.from({ length: 19 }, (_, i) => {
+            const a = Math.PI + (i / 18) * Math.PI;
+            const r1 = 66;
+            const r2 = i % 2 ? 112 : 138;
+            return <line key={i} x1={150 + Math.cos(a) * r1} y1={230 + Math.sin(a) * r1} x2={150 + Math.cos(a) * r2} y2={230 + Math.sin(a) * r2} stroke={fg} strokeWidth="1.4" opacity="0.8" />;
+          })}
+        </g>
+        <line x1="30" y1="230" x2="270" y2="230" stroke={fg} strokeWidth="1.6" />
+        {[0, 1, 2, 3, 4].map((i) => (
+          <line key={i} x1={150 - (90 - i * 17)} x2={150 + (90 - i * 17)} y1={243 + i * 9} y2={243 + i * 9} stroke={i === 0 ? accent : fg} strokeWidth="1.4" opacity={1 - i * 0.16} />
+        ))}
+        <path d="M150 82 l4.3 12.2 12.9 .3 -10.3 7.8 3.7 12.4 -10.6 -7.4 -10.6 7.4 3.7 -12.4 -10.3 -7.8 12.9 -.3 Z" fill="none" stroke={fg} strokeWidth="1.3" />
+      </g>
+    ),
+    /* Two crossed knives and drops — «Тафсилоти як марг» */
+    knives: (
+      <g>
+        {[-24, 24].map((deg) => (
+          <g key={deg} transform={`translate(150 178) rotate(${deg} 0 -40)`} fill="none" stroke={fg} strokeWidth="1.5" strokeLinejoin="round">
+            <path d="M0 -112 C9 -70 10 -20 9 18 L-7 18 C-6 -25 -4 -70 0 -112 Z" />
+            <line x1="-15" y1="22" x2="15" y2="22" strokeWidth="2.2" strokeLinecap="round" />
+            <rect x="-6" y="26" width="12" height="50" rx="4" />
+            <line x1="-6" y1="42" x2="6" y2="42" opacity="0.6" />
+            <line x1="-6" y1="58" x2="6" y2="58" opacity="0.6" />
+          </g>
+        ))}
+        {[[150, 262, 7], [131, 270, 4], [170, 268, 5], [114, 262, 2.6], [186, 276, 3]].map(([x, y, r], i) => (
+          <circle key={i} cx={x} cy={y} r={r} fill={accent} />
+        ))}
+      </g>
+    ),
+    /* A seedling in four stages — «Тарбият» */
+    growth: (
+      <g fill="none" stroke={fg} strokeWidth="1.5" strokeLinecap="round">
+        <line x1="40" y1="252" x2="260" y2="252" />
+        {[
+          { x: 78, h: 14, leaves: 0 },
+          { x: 120, h: 44, leaves: 1 },
+          { x: 166, h: 84, leaves: 2 },
+          { x: 214, h: 132, leaves: 3 },
+        ].map((p, i) => (
+          <g key={i}>
+            <path d={`M${p.x} 252 C${p.x - 4} ${252 - p.h * 0.5} ${p.x + 4} ${252 - p.h * 0.7} ${p.x} ${252 - p.h}`} />
+            {Array.from({ length: p.leaves }, (_, j) => {
+              const y = 252 - p.h * (0.45 + j * 0.2);
+              return (
+                <g key={j}>
+                  <path d={`M${p.x} ${y} q-16 -6 -24 -20 q16 2 24 20`} />
+                  <path d={`M${p.x} ${y - 8} q16 -6 24 -20 q-16 2 -24 20`} />
+                </g>
+              );
+            })}
+            {i === 3 && <circle cx={p.x} cy={252 - p.h - 14} r="14" fill={accent} stroke="none" />}
+            {i === 0 && <circle cx={p.x} cy={256} r="5" fill={accent} stroke="none" />}
+          </g>
+        ))}
+      </g>
+    ),
+    /* Barn — «Молхона» */
+    barn: (
+      <g fill="none" stroke={fg} strokeWidth="1.5" strokeLinejoin="round">
+        <path d="M80 258 V160 L150 108 L220 160 V258" />
+        <path d="M70 168 L150 100 L230 168" />
+        <rect x="122" y="196" width="56" height="62" />
+        <path d="M122 196 L178 258 M178 196 L122 258" />
+        <rect x="138" y="140" width="24" height="24" fill={accent} stroke="none" />
+        <line x1="150" y1="100" x2="150" y2="78" />
+        <path d="M150 78 l16 0 l-6 -5 M150 78 l-12 0" />
+        <line x1="40" y1="258" x2="260" y2="258" />
+        {Array.from({ length: 9 }, (_, i) => (
+          <path key={i} d={`M${48 + i * 26} 258 l3 -9 l3 9`} opacity="0.6" />
+        ))}
+        {[96, 106, 194, 204].map((x) => (
+          <line key={x} x1={x} y1="210" x2={x} y2="246" opacity="0.5" />
+        ))}
+      </g>
+    ),
+    /* Magnifying glass and footprints — «Шерлок Холмс» */
+    magnifier: (
+      <g>
+        {Array.from({ length: 9 }, (_, i) => {
+          const t = i / 8;
+          const x = 70 + t * 150;
+          const y = 270 - t * 200 + Math.sin(t * 6) * 14;
+          return <ellipse key={i} cx={x + (i % 2 ? 8 : -8)} cy={y} rx="4.5" ry="7.5" fill={fg} opacity={0.25 + t * 0.5} transform={`rotate(-35 ${x} ${y})`} />;
+        })}
+        <circle cx="138" cy="160" r="56" fill="none" stroke={fg} strokeWidth="2.2" />
+        <circle cx="138" cy="160" r="48" fill="none" stroke={fg} strokeWidth="0.8" opacity="0.5" />
+        <line x1="178" y1="200" x2="226" y2="252" stroke={fg} strokeWidth="11" strokeLinecap="round" />
+        <circle cx="138" cy="160" r="9" fill={accent} />
+      </g>
+    ),
+    /* Mountains with a tunnel and light at its end — «Нақби Истиқлол» */
+    tunnel: (
+      <g fill="none" stroke={fg} strokeWidth="1.5" strokeLinejoin="round">
+        <path d="M20 200 L70 120 L95 150 L140 70 L175 125 L200 98 L280 205" />
+        <path d="M20 225 L60 170 L90 195 L130 135 L165 180 L205 150 L280 230" opacity="0.55" />
+        <path d="M118 112 L140 70 L158 98" opacity="0.6" />
+        <path d="M102 286 V248 A48 48 0 0 1 198 248 V286" strokeWidth="2" />
+        <path d="M116 286 V250 A34 34 0 0 1 184 250 V286" opacity="0.5" />
+        <circle cx="150" cy="258" r="13" fill={accent} stroke="none" />
+        <path d="M150 272 L132 286 M150 272 L168 286" opacity="0.7" />
+        <line x1="150" y1="276" x2="150" y2="286" strokeDasharray="3 3" opacity="0.7" />
+      </g>
+    ),
+    /* Blossoming branch — «Занони Сабзбаҳор» */
+    blossom: (
+      <g>
+        <g fill="none" stroke={fg} strokeWidth="1.6" strokeLinecap="round">
+          <path d="M70 286 C95 240 100 200 130 170 C160 140 200 140 215 100 C216 96 204 86 190 84" />
+          <path d="M120 182 C100 168 84 150 78 128" />
+          <path d="M165 148 C185 158 212 170 236 168" />
+          <path d="M98 225 C122 222 140 232 152 246" opacity="0.7" />
+        </g>
+        {[
+          [78, 124, 1], [190, 84, 0.9], [236, 168, 1], [152, 248, 0.8], [190, 120, 0.8], [104, 150, 0.7], [140, 160, 0.7],
+        ].map(([x, y, sc], i) => (
+          <g key={i} transform={`translate(${x} ${y}) scale(${sc})`}>
+            {[0, 72, 144, 216, 288].map((a) => (
+              <ellipse key={a} cx="0" cy="-8" rx="4.5" ry="8" transform={`rotate(${a})`} fill="none" stroke={fg} strokeWidth="1.2" />
+            ))}
+            <circle r="2.2" fill={fg} />
+          </g>
+        ))}
+        <g transform="translate(176 206) scale(1.35)">
+          {[0, 72, 144, 216, 288].map((a) => (
+            <ellipse key={a} cx="0" cy="-8" rx="5" ry="8.5" transform={`rotate(${a})`} fill={accent} />
+          ))}
+          <circle r="2.5" fill={fg} />
+        </g>
+        {[[96, 92], [232, 210], [60, 200], [130, 110]].map(([x, y], i) => (
+          <circle key={i} cx={x} cy={y} r="1.8" fill={fg} opacity="0.6" />
+        ))}
+      </g>
+    ),
+    /* Open book with birds flying from its pages — «Ҳикояҳо» */
+    pages: (
+      <g>
+        <g fill="none" stroke={fg} strokeWidth="1.5" strokeLinejoin="round">
+          <path d="M150 250 C125 236 92 234 64 242 V200 C92 192 125 194 150 208 Z" />
+          <path d="M150 250 C175 236 208 234 236 242 V200 C208 192 175 194 150 208 Z" />
+          <path d="M150 208 V250" />
+          {[0, 1, 2].map((i) => (
+            <path key={i} d={`M${78 + i * 6} ${212 + i * 9} C${100} ${206 + i * 9} ${122} ${210 + i * 9} ${140} ${218 + i * 9}`} opacity="0.5" />
+          ))}
+          {[0, 1, 2].map((i) => (
+            <path key={'r' + i} d={`M${222 - i * 6} ${212 + i * 9} C${200} ${206 + i * 9} ${178} ${210 + i * 9} ${160} ${218 + i * 9}`} opacity="0.5" />
+          ))}
+        </g>
+        {[
+          [120, 178, 0.7, 0.55], [168, 160, 0.8, 0.7], [110, 132, 0.9, 0.8], [190, 116, 1, 1], [140, 96, 1.1, 1],
+        ].map(([x, y, sc, op], i) => (
+          <path key={i} d="M-12 0 Q-6 -8 0 0 Q6 -8 12 0" transform={`translate(${x} ${y}) scale(${sc})`} fill="none" stroke={fg} strokeWidth="1.6" strokeLinecap="round" opacity={op} />
+        ))}
+        <path d="M-14 0 Q-7 -10 0 0 Q7 -10 14 0 Q7 -4 0 2 Q-7 -4 -14 0 Z" transform="translate(168 70) scale(1.3)" fill={accent} />
+      </g>
+    ),
+    /* Oil lamp (чироғ) — evening stories — Равшани Маҳсумзод «Ҳикояҳо» */
+    lamp: (
+      <g>
+        {[38, 58, 80].map((r, i) => (
+          <circle key={r} cx="150" cy="150" r={r} fill="none" stroke={fg} strokeWidth="1" opacity={0.35 - i * 0.1} />
+        ))}
+        <path d="M150 128 C140 140 141 156 150 164 C159 156 160 140 150 128 Z" fill={accent} />
+        <g fill="none" stroke={fg} strokeWidth="1.6" strokeLinejoin="round" strokeLinecap="round">
+          <path d="M150 166 V176" />
+          <path d="M96 196 C110 180 190 180 214 192 C200 206 170 214 150 214 C124 214 104 208 96 196 Z" />
+          <path d="M214 192 L236 180" />
+          <path d="M96 196 C82 196 74 186 80 178" />
+          <path d="M132 214 L126 238 H174 L168 214" />
+          <path d="M112 238 H188 V246 H112 Z" />
+          <path d="M60 268 H240" opacity="0.6" />
+        </g>
+      </g>
+    ),
   };
   return <>{items[motif]}</>;
 }
