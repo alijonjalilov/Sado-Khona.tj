@@ -10427,7 +10427,7 @@ export const generatedWorks: Work[] = [
    "ru": "Беседы с журналистами и гостями программы.",
    "en": "Conversations with journalists and guests."
   },
-  "durationMin": 7378,
+  "durationMin": 7423,
   "sessionMin": 53,
   "chapters": [
    {
@@ -12796,6 +12796,24 @@ export const generatedWorks: Work[] = [
    {
     "id": "press-klub-132",
     "title": {
+     "tg": "Абдуқодири Рустам",
+     "ru": "Абдуқодири Рустам",
+     "en": "Абдуқодири Рустам"
+    },
+    "durationSec": 2684,
+    "audio": "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-09-13-0135.mp3",
+    "date": "2021-09-13",
+    "guest": {
+     "name": "Абдуқодири Рустам",
+     "parts": [
+      1,
+      2
+     ]
+    }
+   },
+   {
+    "id": "press-klub-133",
+    "title": {
      "tg": "Амир Исаев",
      "ru": "Амир Исаев",
      "en": "Амир Исаев"
@@ -12812,7 +12830,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-133",
+    "id": "press-klub-134",
     "title": {
      "tg": "Субҳон Аъзамзод",
      "ru": "Субҳон Аъзамзод",
@@ -12830,7 +12848,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-134",
+    "id": "press-klub-135",
     "title": {
      "tg": "Саидэҳсон Ҷалолиён",
      "ru": "Саидэҳсон Ҷалолиён",
@@ -12848,7 +12866,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-135",
+    "id": "press-klub-136",
     "title": {
      "tg": "Осим Орифпур",
      "ru": "Осим Орифпур",
@@ -12867,7 +12885,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-136",
+    "id": "press-klub-137",
     "title": {
      "tg": "Заринаи Хушвахт",
      "ru": "Заринаи Хушвахт",
@@ -12885,7 +12903,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-137",
+    "id": "press-klub-138",
     "title": {
      "tg": "Шамсулло Фозилов",
      "ru": "Шамсулло Фозилов",
@@ -12904,7 +12922,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-138",
+    "id": "press-klub-139",
     "title": {
      "tg": "Зураб Кокоев",
      "ru": "Зураб Кокоев",
@@ -12923,7 +12941,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-139",
+    "id": "press-klub-140",
     "title": {
      "tg": "Баҳманёр Нодиров",
      "ru": "Баҳманёр Нодиров",
@@ -12941,7 +12959,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-140",
+    "id": "press-klub-141",
     "title": {
      "tg": "Дилшод Алсамадов",
      "ru": "Дилшод Алсамадов",
@@ -14492,6 +14510,5 @@ export const generatedRetiredAudio: string[] = [
  "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/books/sultoni-hamad-ahmad-zohir-va-musiqii-gharb/008.mp3",
  "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2018-06-23-0028.mp3",
  "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2019-02-15-0051.mp3",
- "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-06-12-0094.mp3",
- "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2021-09-13-0135.mp3"
+ "https://pub-f83c5952a40845c7801125b7ca5637eb.r2.dev/programs/press-klub/2020-06-12-0094.mp3"
 ];

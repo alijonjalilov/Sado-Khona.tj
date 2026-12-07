@@ -49,6 +49,10 @@ AUTHORS = {
     "kuhzod": (L("Урун Куҳзод", "Урун Кухзод", "Urun Kuhzod"), None, TAJIK_WRITER),
     "faulkner": (L("Уилям Фолкнер", "Уильям Фолкнер", "William Faulkner"), "1897–1962",
                  L("Нависандаи амрикоӣ, барандаи Ҷоизаи Нобел (1949).", "Американский писатель, лауреат Нобелевской премии (1949).", "American novelist, 1949 Nobel laureate.")),
+    "qodiri-rustam": (L("Қодири Рустам", "Кодири Рустам", "Qodiri Rustam"), None,
+                      L("Нависанда ва тарҷумони тоҷик.", "Таджикский писатель и переводчик.", "Tajik writer and translator.")),
+    "akutagawa": (L("Рюноске Акутагава", "Рюноскэ Акутагава", "Ryūnosuke Akutagawa"), "1892–1927",
+                  L("Нависандаи ҷопонӣ, устоди ҳикояи кӯтоҳ.", "Японский писатель, мастер короткого рассказа.", "Japanese writer, a master of the short story.")),
     "sadokitob": (L("Садокитоб", "Садокитоб", "Sadokitob"), None,
                   L("Подкаст: барномаҳои радиоӣ ва қироатҳо.", "Подкаст: радиопрограммы и чтения.", "Podcast of radio programmes and readings.")),
 }
@@ -111,6 +115,12 @@ BOOKS = {
         L("Маҷмӯи ҳикояҳо.", "Сборник рассказов.", "A collection of stories."), False),
     "Уилям Фолкнер — Навиштаҳо": ("faulkner", L("Навиштаҳо", "Сочинения", "Writings"), "literature", ["reflect"], ("paper", "pages"),
         L("Навиштаҳои Фолкнер дар тарҷумаи Ҷуёи Самарқандӣ.", "Тексты Фолкнера в переводе Джуйи Самарканди.", "Faulkner’s writings translated by Juyi Samarqandi."), False),
+    "Қодири Рустам — Маҷмӯи ҳикояҳо": ("qodiri-rustam", L("Маҷмӯи ҳикояҳо", "Сборник рассказов", "Collected Stories"), "literature", ["story"], ("graphite", "lines"),
+        L("Маҷмӯи ҳикояҳо.", "Сборник рассказов.", "A collection of stories."), False),
+    "Қодири Рустам — Рӯдакӣ, фаромушӣ, Чингизхон ва хар": ("qodiri-rustam", L("Рӯдакӣ, фаромушӣ, Чингизхон ва хар", "Рудаки, забвение, Чингисхан и осёл", "Rudaki, Oblivion, Genghis Khan and the Donkey"), "literature", ["story", "reflect"], ("red", "eye"),
+        L("Китоби Қодири Рустам.", "Книга Кодири Рустама.", "A book by Qodiri Rustam."), False),
+    "Акутагава — Ҳикояҳо (тарҷ. Қодири Рустам)": ("akutagawa", L("Ҳикояҳо", "Рассказы", "Stories"), "literature", ["story", "reflect"], ("ink", "blossom"),
+        L("Ҳикояҳои Акутагава дар тарҷумаи Қодири Рустам.", "Рассказы Акутагавы в переводе Кодири Рустама.", "Akutagawa’s stories translated by Qodiri Rustam."), False),
 }
 
 PROGRAMS = {
@@ -132,10 +142,10 @@ NARRATOR = L("Ровӣ: Субҳон Ҷалилов", "Читает Субҳон
 COLLECTIONS = [
     ("tajik-prose", L("Насри тоҷик", "Таджикская проза", "Tajik Prose"),
      L("Роман, қисса ва ҳикояҳои нависандагони тоҷик.", "Романы, повести и рассказы таджикских писателей.", "Novels, novellas and stories by Tajik writers."),
-     ["ulughzoda", "ikromi", "sorbon", "gulrukhsor", "abrori-zohir", "murtazoev", "afardi", "ayubzod", "shahidi", "mahsumzod", "soleh", "kuhzod", "sherkhon"], ("red", "tile")),
+     ["ulughzoda", "ikromi", "sorbon", "gulrukhsor", "abrori-zohir", "murtazoev", "afardi", "ayubzod", "shahidi", "mahsumzod", "soleh", "kuhzod", "sherkhon", "qodiri-rustam"], ("red", "tile")),
     ("world-prose", L("Насри ҷаҳон", "Мировая проза", "World Prose"),
      L("Китобҳои машҳури ҷаҳон бо забони тоҷикӣ.", "Знаменитые книги мира на таджикском языке.", "World classics in Tajik."),
-     ["markes", "orwell", "doyle", "aitmatov", "gamzatov", "faulkner", "zaryob"], ("ink", "star")),
+     ["markes", "orwell", "doyle", "aitmatov", "gamzatov", "faulkner", "zaryob", "akutagawa"], ("ink", "star")),
     ("wisdom", L("Ҳикмат ва ирфон", "Мудрость и суфизм", "Wisdom and Sufism"),
      L("Аз Хайём ва Аттор то Синбоднома.", "От Хайяма и Аттара до Синдбад-наме.", "From Khayyam and Attar to the Sindbad-nama."),
      ["khayyam", "attor", "zahiri", "dehlavi", "sultoni-hamad"], ("paper", "sun")),

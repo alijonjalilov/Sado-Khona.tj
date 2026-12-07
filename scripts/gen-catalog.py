@@ -17,7 +17,7 @@ from catalog_meta import AUTHORS, BOOKS, PROGRAMS, BOOK_SOURCE, NARRATOR, COLLEC
 
 GUEST_SHOWS = {'press-klub'}
 # Guests whose episodes must not appear on the site at all.
-EXCLUDED_GUESTS = {'Абдуқодири Рустам'}
+EXCLUDED_GUESTS: set = set()
 # Guest name -> photo URL (fill in when photos are uploaded).
 GUEST_PHOTOS = {}
 
