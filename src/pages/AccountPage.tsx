@@ -108,14 +108,14 @@ function AuthForm() {
           <span className="relative block">
             {!isAdminLogin && <span className="pointer-events-none absolute left-5 top-1/2 -translate-y-1/2 text-[0.95rem] text-cream/50">+992</span>}
             <input
-              className={`field ${isAdminLogin ? '' : 'pl-[4.2rem]'}`}
+              className={`field placeholder:text-cream/20 ${isAdminLogin ? '' : 'pl-[4.2rem]'}`}
               type={mode === 'register' ? 'tel' : 'text'}
               inputMode={mode === 'register' ? 'tel' : undefined}
               autoComplete={mode === 'register' ? 'tel' : 'username'}
               autoCapitalize="off"
               autoCorrect="off"
               spellCheck={false}
-              placeholder="93 123 45 67"
+              placeholder="000-000-000"
               value={f.phone}
               onChange={up('phone')}
             />
@@ -130,12 +130,12 @@ function AuthForm() {
           <>
             <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
               <label className="block">
-                <span className={label}>{p.firstName}</span>
-                <input className="field" autoComplete="given-name" value={f.firstName} onChange={up('firstName')} />
+                <span className={label}>{p.firstName} <span className="text-red-soft" aria-hidden="true">*</span></span>
+                <input className="field" required aria-required="true" autoComplete="given-name" value={f.firstName} onChange={up('firstName')} />
               </label>
               <label className="block">
-                <span className={label}>{p.lastName}</span>
-                <input className="field" autoComplete="family-name" value={f.lastName} onChange={up('lastName')} />
+                <span className={label}>{p.lastName} <span className="text-red-soft" aria-hidden="true">*</span></span>
+                <input className="field" required aria-required="true" autoComplete="family-name" value={f.lastName} onChange={up('lastName')} />
               </label>
             </div>
             <p className="text-[0.8rem] leading-relaxed text-cream/50">{p.nameHint}</p>

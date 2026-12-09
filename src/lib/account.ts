@@ -134,3 +134,10 @@ export const onLocked = (fn: typeof lockedHandler) => {
   lockedHandler = fn;
 };
 export const requestLocked = (work: Work, index: number) => lockedHandler(work, index);
+
+/** Favourites and playlists are for signed-in listeners. Returns true when the action may go ahead. */
+export function requireAccount(onBlocked: () => void): boolean {
+  if (!ACCOUNTS_AVAILABLE || state.user) return true;
+  onBlocked();
+  return false;
+}

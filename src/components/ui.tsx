@@ -7,9 +7,10 @@ import { useToast } from '../context/ToastContext';
 import type { Work } from '../data/types';
 import { isPlayable } from '../data/works';
 import { listeningClosed, siteMessage } from '../data/site';
+import { requireAccount } from '../lib/account';
 import { useReveal } from '../hooks/useReveal';
 import { formatDuration } from '../lib/format';
-import { Link } from '../lib/router';
+import { Link, navigate } from '../lib/router';
 
 /** Animated equaliser bars — shown on whatever is currently playing. */
 export function WaveBars({ active = true, className = '' }: { active?: boolean; className?: string }) {
@@ -115,6 +116,7 @@ export function FavoriteButton({ work, withLabel, light }: { work: Work; withLab
       onClick={(e) => {
         e.preventDefault();
         e.stopPropagation();
+        if (!requireAccount(() => (toast(t.profile.signInToSave), navigate('/profile')))) return;
         toast(lib.toggleFavorite(work.id) ? t.common.favAdded : t.common.favRemoved);
       }}
       className={withLabel ? (light ? 'btn-ghost-dark' : 'btn-ghost') : `inline-flex h-10 w-10 items-center justify-center rounded-full transition-colors ${light ? 'hover:bg-ink/5' : 'hover:bg-cream/10'}`}

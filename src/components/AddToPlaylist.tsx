@@ -4,6 +4,8 @@ import { useI18n } from '../context/I18nContext';
 import { useLibrary } from '../context/LibraryContext';
 import { useToast } from '../context/ToastContext';
 import type { Work } from '../data/types';
+import { requireAccount } from '../lib/account';
+import { navigate } from '../lib/router';
 
 export function AddToPlaylist({ work, light }: { work: Work; light?: boolean }) {
   const { t } = useI18n();
@@ -21,7 +23,7 @@ export function AddToPlaylist({ work, light }: { work: Work; light?: boolean }) 
 
   return (
     <div ref={ref} className="relative">
-      <button type="button" aria-expanded={open} onClick={() => setOpen((v) => !v)} className={light ? 'btn-ghost-dark' : 'btn-ghost'}>
+      <button type="button" aria-expanded={open} onClick={() => requireAccount(() => (toast(t.profile.signInToSave), navigate('/profile'))) && setOpen((v) => !v)} className={light ? 'btn-ghost-dark' : 'btn-ghost'}>
         <LuListPlus size={17} /> {t.common.addToPlaylist}
       </button>
       {open && (

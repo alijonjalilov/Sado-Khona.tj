@@ -3,7 +3,7 @@ import { LuLibrary, LuMenu, LuSearch, LuUser, LuX } from 'react-icons/lu';
 import { useI18n } from '../context/I18nContext';
 import { useUi } from '../context/UiContext';
 import { Link, useLocation } from '../lib/router';
-import { LanguageSwitcher } from './LanguageSwitcher';
+import { IconTip, LanguageMenu, LanguageSwitcher } from './LanguageSwitcher';
 
 export function Logo({ className = '' }: { className?: string }) {
   return (
@@ -41,7 +41,6 @@ export function Header() {
     { to: '/catalog', label: t.nav.catalog },
     { to: '/podcasts', label: t.nav.podcasts },
     { to: '/audiobooks', label: t.nav.audiobooks },
-    { to: '/collections', label: t.nav.collections },
   ];
   const active = (to: string) => path === to || path.startsWith(to + '/');
 
@@ -71,16 +70,26 @@ export function Header() {
             ))}
           </nav>
           <div className="ml-auto flex items-center gap-1 sm:gap-2 lg:ml-0">
-            <button type="button" onClick={openSearch} aria-label={t.nav.search} className="inline-flex h-10 w-10 items-center justify-center rounded-full hover:bg-cream/10">
-              <LuSearch size={19} />
-            </button>
-            <LanguageSwitcher className="mx-1 hidden sm:flex" />
-            <Link to="/library" aria-label={t.nav.library} title={t.nav.library} className="hidden h-10 w-10 items-center justify-center rounded-full hover:bg-cream/10 sm:inline-flex">
-              <LuLibrary size={19} />
-            </Link>
-            <Link to="/profile" aria-label={t.nav.profile} title={t.nav.profile} className="hidden h-10 w-10 items-center justify-center rounded-full hover:bg-cream/10 sm:inline-flex">
-              <LuUser size={19} />
-            </Link>
+            <IconTip label={t.nav.search}>
+              <button type="button" onClick={openSearch} aria-label={t.nav.search} className="inline-flex h-10 w-10 items-center justify-center rounded-full hover:bg-cream/10">
+                <LuSearch size={19} />
+              </button>
+            </IconTip>
+            <LanguageMenu className="hidden sm:block" />
+            <span className="hidden sm:inline-flex">
+              <IconTip label={t.nav.library}>
+                <Link to="/library" aria-label={t.nav.library} className="inline-flex h-10 w-10 items-center justify-center rounded-full hover:bg-cream/10">
+                  <LuLibrary size={19} />
+                </Link>
+              </IconTip>
+            </span>
+            <span className="hidden sm:inline-flex">
+              <IconTip label={t.nav.profile}>
+                <Link to="/profile" aria-label={t.nav.profile} className="inline-flex h-10 w-10 items-center justify-center rounded-full hover:bg-cream/10">
+                  <LuUser size={19} />
+                </Link>
+              </IconTip>
+            </span>
             <button
               type="button"
               onClick={() => setMenu((v) => !v)}

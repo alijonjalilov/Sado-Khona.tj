@@ -4,7 +4,7 @@ const en: Dict = {
   langName: 'English',
   brand: { name: 'SADO-KHONA', tagline: 'Stories worth hearing', world: 'The World of Audio' },
   nav: {
-    home: 'Home', catalog: 'Catalogue', audiobooks: 'Audiobooks', podcasts: 'Podcasts',
+    home: 'Home', catalog: 'Catalogue', audiobooks: 'Audiobooks', podcasts: 'Programmes',
     collections: 'Collections', discover: 'Discover', library: 'My library',
     about: 'About', search: 'Search', profile: 'Profile', menu: 'Menu', close: 'Close', language: 'Language',
     skip: 'Skip to content', admin: 'Admin sign-in',
@@ -83,10 +83,11 @@ const en: Dict = {
     inSet: "in a set",
     episodeOnly: "Just this guest",
     episodeLocked: "Buy this episode to listen",
+    signInToSave: "Sign in or create an account to save titles",
   },
   hero: {
     title: 'The World of Audio',
-    subtitle: 'Audiobooks, podcasts and ideas in one place',
+    subtitle: 'Audiobooks, programmes and ideas in one place',
     cta: 'Start listening',
     browse: 'Browse the catalogue',
     pick: 'Pick of the day',
@@ -101,12 +102,12 @@ const en: Dict = {
     seeAll: 'See all', plays: 'plays',
   },
   categories: {
-    audiobooks: 'Audiobooks', podcasts: 'Podcasts', literature: 'Literature', poetry: 'Poetry',
+    audiobooks: 'Audiobooks', podcasts: 'Programmes', literature: 'Literature', poetry: 'Poetry',
     philosophy: 'Wisdom & philosophy', history: 'History', psychology: 'Psychology', culture: 'Culture',
     business: 'Business', science: 'Science', education: 'Education', kids: 'For children',
   },
-  types: { audiobook: 'Audiobook', podcast: 'Podcast', story: 'Audio story' },
-  typesPlural: { audiobook: 'Audiobooks', podcast: 'Podcasts', story: 'Audio stories' },
+  types: { audiobook: 'Audiobook', podcast: 'Programme', story: 'Audio story' },
+  typesPlural: { audiobook: 'Audiobooks', podcast: 'Programmes', story: 'Audio stories' },
   workLang: { tg: 'Tajik', ru: 'Russian', en: 'English', fa: 'Persian' },
   moods: { reflect: 'To reflect', relax: 'To unwind', inspire: 'For inspiration', learn: 'To learn', story: 'A story', road: 'For the road' },
   common: {
@@ -123,7 +124,7 @@ const en: Dict = {
   },
   catalog: {
     title: 'Catalogue',
-    intro: 'Every audiobook, podcast and programme in one place. Filters apply instantly, without reloading the page.',
+    intro: 'Every audiobook and programme in one place. Filters apply instantly, without reloading the page.',
     searchPlaceholder: 'Title or author', type: 'Type', category: 'Category', duration: 'Length',
     language: 'Recording language', sort: 'Sort', sortPopular: 'Popular', sortNew: 'Newest', sortRating: 'Rating',
     sortShort: 'Shortest', durAny: 'Any', durShort: 'Under 1 hour', durMedium: '1–4 hours', durLong: 'Over 4 hours',
@@ -132,7 +133,7 @@ const en: Dict = {
     mood: 'Mood', filters: 'Filters',
   },
   audiobooks: { title: 'Audiobooks', intro: 'Tajik prose, world classics and Persian-Tajik wisdom, read in Tajik.', featured: 'Editors’ pick', shelf: 'The shelf' },
-  podcasts: { title: 'Podcasts', intro: 'Radio programmes: conversations, money advice and shows for children.', episodes: 'Episodes', latest: 'Latest episode', host: 'Hosts' },
+  podcasts: { title: 'Programmes', intro: 'Radio programmes: conversations, money advice and shows for children.', episodes: 'Episodes', latest: 'Latest episode', host: 'Hosts' },
   collections: { title: 'Collections', intro: 'Editorial selections and mood collections.', curated: 'Editorial selections', moods: 'By mood', items: 'titles', notFound: 'This collection does not exist.' },
   work: {
     about: 'About this work', chapters: 'Contents', author: 'About the author', similar: 'You may also like', voice: 'Voice',
@@ -175,7 +176,7 @@ const en: Dict = {
     demoBadge: 'Test sound — not a recording of the work', close: 'Close player',
   },
   search: {
-    title: 'Search', placeholder: 'Book, author, podcast, topic…', popular: 'Popular searches', history: 'Recent searches',
+    title: 'Search', placeholder: 'Book, author, programme, topic…', popular: 'Popular searches', history: 'Recent searches',
     clear: 'Clear', none: 'Nothing found for “{q}”. Try another word or open the catalogue.',
     works: 'Titles', authors: 'Authors', categories: 'Categories', collections: 'Collections', all: 'All results',
     hint: 'Ctrl K — search from anywhere', results: 'Results',
@@ -184,7 +185,7 @@ const en: Dict = {
   about: {
     title: 'About',
     lede: 'SADO-KHONA is a digital audio library for Tajik-speaking listeners around the world.',
-    p1: 'We bring together audiobooks, podcasts, interviews and radio programmes. Persian-Tajik classics sit alongside world prose and new programmes.',
+    p1: 'We bring together audiobooks, interviews and radio programmes. Persian-Tajik classics sit alongside world prose and new programmes.',
     p2: 'The name joins two words: “sado”, sound or voice, and “khona”, home. A home of sound — a place where stories are kept and handed to the next generation.',
     principlesTitle: 'What we stand for',
     principles: [
@@ -198,18 +199,18 @@ const en: Dict = {
     stats: { works: 'titles in the catalogue', languages: 'interface languages', hours: 'hours planned' },
   },
   footer: {
-    about: 'A digital audio library: audiobooks, podcasts and programmes.',
+    about: 'A digital audio library: audiobooks and programmes.',
     explore: 'Catalogue', project: 'Project', rights: '© 2026 SADO-KHONA.',
     demo: 'Recordings: “Gulboghi sukhan”. Read by Subhon Jalilov.',
   },
   toast: { copied: 'Copied' },
   meta: {
-    home: { title: 'SADO-KHONA — The World of Audio', description: 'Audiobooks, podcasts and programmes in Tajik and Russian.' },
+    home: { title: 'SADO-KHONA — The World of Audio', description: 'Audiobooks and programmes in Tajik and Russian.' },
     catalog: { title: 'Catalogue — SADO-KHONA', description: 'All audio titles, filtered by type, category, length and language.' },
     audiobooks: { title: 'Audiobooks — SADO-KHONA', description: 'Persian-Tajik classics and world prose in audio.' },
-    podcasts: { title: 'Podcasts — SADO-KHONA', description: 'Conversations and interviews on culture, science, psychology and business.' },
+    podcasts: { title: 'Programmes — SADO-KHONA', description: 'Conversations and interviews on culture, science, psychology and business.' },
     collections: { title: 'Collections — SADO-KHONA', description: 'Editorial selections and mood collections.' },
-    search: { title: 'Search — SADO-KHONA', description: 'Search books, authors, podcasts and programmes.' },
+    search: { title: 'Search — SADO-KHONA', description: 'Search books, authors and programmes.' },
     discover: { title: 'Discover — SADO-KHONA', description: 'Listen by time and by mood.' },
     library: { title: 'My library — SADO-KHONA', description: 'Continue, favourites, history and your collections.' },
     about: { title: 'About — SADO-KHONA', description: 'What SADO-KHONA is and who it is for.' },
