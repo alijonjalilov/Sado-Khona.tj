@@ -5,6 +5,7 @@
  */
 import { createContext, type ReactNode, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import type { Work } from '../data/types';
+import { pay } from '../data/pay';
 import { chapterLocked, requestLocked } from '../lib/account';
 import { isPlayable, workById } from '../data/works';
 import { fill, formatTime } from '../lib/format';
@@ -89,6 +90,7 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
   const tRef = useRef(t);
   tRef.current = t;
   const pendingSeek = useRef<number | null>(null);
+  const previewAsked = useRef(0);
   const lastSaved = useRef(0);
   const restored = useRef(false);
 
@@ -112,7 +114,9 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
     (work: Work, index: number, startAt: number, autoplay: boolean, record = true) => {
       const ch = work.chapters[index];
       if (!ch?.audio) return;
-      if (chapterLocked(work, index)) {
+      // paid programme episodes may be previewed for a minute (see onTime); everything else locked stops here
+      const preview = work.type === 'podcast' && pay().episodePreviewSec > 0;
+      if (chapterLocked(work, index) && !preview) {
         // paywall: stop here and send the listener to the account page
         if (autoplay) {
           audio.pause();
@@ -160,6 +164,17 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
       set({ loading: false });
     };
     const onTime = () => {
+      const s = stateRef.current;
+      if (s.work && chapterLocked(s.work, s.chapterIndex) && audio.currentTime >= pay().episodePreviewSec) {
+        // end of the free minute: stop, rewind, and offer to buy this episode
+        audio.pause();
+        audio.currentTime = 0;
+        if (Date.now() - previewAsked.current > 3000) {
+          previewAsked.current = Date.now();
+          requestLocked(s.work, s.chapterIndex);
+        }
+        return;
+      }
       setTime({ time: audio.currentTime, duration: audio.duration || 0 });
       const now = Date.now();
       if (now - lastSaved.current > 3000) {

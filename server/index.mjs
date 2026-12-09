@@ -192,7 +192,7 @@ async function readJson(req) {
 }
 /** Payment settings come from the saved site content (set in the admin panel), never from the browser. */
 // Same defaults as the site (src/data/pay.ts → DEFAULT_PAY), for fields saved before they existed.
-const PAY_DEFAULTS = { freePodcasts: false, episodePrice: 15, episodeDays: 30, bookEnabled: true, bookPrice: 25, bookDays: 30, bundleEnabled: true, bundleSize: 10, bundlePrice: 200, bundleDays: 30 };
+const PAY_DEFAULTS = { paidPrograms: ['press-klub'], episodePrice: 15, episodeDays: 30, bookEnabled: true, bookPrice: 25, bookDays: 30, bundleEnabled: true, bundleSize: 10, bundlePrice: 200, bundleDays: 30 };
 async function paySettings() {
   try {
     const pay = JSON.parse(await fs.readFile(CONTENT_FILE, 'utf8'))?.home?.pay;
@@ -371,7 +371,8 @@ async function handle(req, res) {
           const workId = String(b.workId || '');
           if (pay?.enabled && pay.bookEnabled && ITEM_ID.test(workId)) {
             const episode = workId.includes('/');
-            const price = episode ? pay.episodePrice : pay.bookPrice;
+            // only programmes sold by episode can be bought by episode
+            const price = episode ? ((pay.paidPrograms || []).includes(workId.split('/')[0]) ? pay.episodePrice : 0) : pay.bookPrice;
             if (price > 0) plan = { id: 'book', workId, days: Math.max(0, Number(episode ? pay.episodeDays : pay.bookDays) || 0), price };
           }
         } else if (b?.planId === 'bundle') {

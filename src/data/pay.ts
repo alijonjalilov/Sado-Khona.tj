@@ -18,8 +18,12 @@ export interface PaySettings {
   enabled: boolean;
   /** Parts of each title anyone can play without a subscription. */
   freeParts: number;
-  /** Programmes (podcasts) stay free. */
-  freePodcasts: boolean;
+  /** Old switch, no longer used: programmes are free unless listed in paidPrograms. */
+  freePodcasts?: boolean;
+  /** Programmes sold by episode (one guest = one purchase); every other programme is free. */
+  paidPrograms: string[];
+  /** Seconds of each paid episode anyone can hear before the paywall (0 = none). */
+  episodePreviewSec: number;
   /** Subscription to every title. Not offered any more (kept so older saved settings still load). */
   plans: PayPlan[];
   /** One programme episode (one guest of the Press Club, whatever its number of parts). */
@@ -44,7 +48,8 @@ export interface PaySettings {
 export const DEFAULT_PAY: PaySettings = {
   enabled: false,
   freeParts: 1,
-  freePodcasts: false,
+  paidPrograms: ['press-klub'],
+  episodePreviewSec: 60,
   plans: [],
   episodePrice: 15,
   episodeDays: 30,
@@ -71,7 +76,8 @@ export const pay = () => current;
 export function isPaidPart(work: Work, index: number): boolean {
   const p = current;
   if (!p.enabled) return false;
-  if (p.freePodcasts && work.type === 'podcast') return false;
+  // programmes: free unless sold by episode; then every episode is paid (with a short free preview)
+  if (work.type === 'podcast') return p.paidPrograms.includes(work.id);
   return index >= Math.max(0, p.freeParts);
 }
 

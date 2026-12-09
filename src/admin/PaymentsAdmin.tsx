@@ -4,7 +4,7 @@ import { API_URL, IS_DEMO } from '../config';
 import { useI18n } from '../context/I18nContext';
 import { DEFAULT_PAY, type PaySettings } from '../data/pay';
 import { home } from '../data/store';
-import { workById } from '../data/works';
+import { workById, works } from '../data/works';
 import { useAdmin } from './AdminApp';
 import { btnDanger, btnGhost, btnPrimary, Field, input, PageHead, Toggle, useConfirm } from './ui';
 
@@ -65,26 +65,35 @@ function Settings() {
 
       <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-2">
         <div className="space-y-5">
-          <Field label="Бесплатных частей в каждой книге" hint="Сколько первых частей можно слушать без подписки. 0 — ни одной.">
+          <Field label="Бесплатных частей в каждой книге" hint="Сколько первых частей книги можно слушать без покупки. 0 — ни одной.">
             <input className={input} type="number" min={0} max={50} value={s.freeParts} onChange={(e) => set({ freeParts: Math.max(0, Number(e.target.value) || 0) })} />
           </Field>
-          <Toggle checked={s.freePodcasts} onChange={(v) => set({ freePodcasts: v })} label="Программы (Пресс-клуб и др.) бесплатно" />
-          {!s.freePodcasts && (
-            <div className="flex flex-wrap items-center gap-2 text-sm text-cream/50">
-              Один гость или выпуск программы:
-              <input className={`${input} w-24`} type="number" min={0} value={s.episodePrice} onChange={(e) => set({ episodePrice: Number(e.target.value) || 0 })} aria-label="Цена выпуска" />
+          <div className="rounded-lg border border-cream/10 p-4">
+            <p className="mb-2 text-[0.8rem] text-cream/60">Платные программы (продаются по гостям). Остальные программы бесплатны.</p>
+            <div className="flex flex-wrap gap-x-5 gap-y-2">
+              {works.filter((w) => w.type === 'podcast').map((w) => (
+                <Toggle key={w.id} checked={s.paidPrograms.includes(w.id)} onChange={(v) => set({ paidPrograms: v ? [...s.paidPrograms, w.id] : s.paidPrograms.filter((x) => x !== w.id) })} label={w.title.tg} />
+              ))}
+            </div>
+          {s.paidPrograms.length > 0 && (
+            <div className="mt-4 flex flex-wrap items-center gap-2 text-sm text-cream/50">
+              Один гость:
+              <input className={input} style={{ width: '6.0rem' }} type="number" min={0} value={s.episodePrice} onChange={(e) => set({ episodePrice: Number(e.target.value) || 0 })} aria-label="Цена выпуска" />
               сомони на
-              <input className={`${input} w-20`} type="number" min={1} value={s.episodeDays} onChange={(e) => set({ episodeDays: Number(e.target.value) || 0 })} aria-label="Дней доступа к выпуску" />
-              дней
+              <input className={input} style={{ width: '5.0rem' }} type="number" min={1} value={s.episodeDays} onChange={(e) => set({ episodeDays: Number(e.target.value) || 0 })} aria-label="Дней доступа к выпуску" />
+              дней, бесплатно слушать первые
+              <input className={input} style={{ width: '5.0rem' }} type="number" min={0} value={s.episodePreviewSec} onChange={(e) => set({ episodePreviewSec: Math.max(0, Number(e.target.value) || 0) })} aria-label="Секунд бесплатно" />
+              секунд
             </div>
           )}
+          </div>
           <div className="rounded-lg border border-cream/10 p-4">
             <Toggle checked={s.bookEnabled} onChange={(v) => set({ bookEnabled: v })} label="Можно купить по одной (книгу или гостя)" />
             {s.bookEnabled && (
               <div className="mt-4 flex flex-wrap items-center gap-2">
-                <input className={`${input} w-28`} type="number" min={0} value={s.bookPrice} onChange={(e) => set({ bookPrice: Number(e.target.value) || 0 })} aria-label="Цена одной книги" />
+                <input className={input} style={{ width: '7.0rem' }} type="number" min={0} value={s.bookPrice} onChange={(e) => set({ bookPrice: Number(e.target.value) || 0 })} aria-label="Цена одной книги" />
                 <span className="text-sm text-cream/50">сомони за книгу, доступ</span>
-                <select className={`${input} w-40`} value={s.bookDays} onChange={(e) => set({ bookDays: Number(e.target.value) })} aria-label="Срок доступа к книге">
+                <select className={input} style={{ width: '10.0rem' }} value={s.bookDays} onChange={(e) => set({ bookDays: Number(e.target.value) })} aria-label="Срок доступа к книге">
                   <option value={30}>на 30 дней</option>
                   <option value={0}>навсегда</option>
                   <option value={90}>на 90 дней</option>
@@ -97,11 +106,11 @@ function Settings() {
             <Toggle checked={s.bundleEnabled} onChange={(v) => set({ bundleEnabled: v })} label="Набор на выбор (человек сам отмечает галочками)" />
             {s.bundleEnabled && (
               <div className="mt-4 flex flex-wrap items-center gap-2 text-sm text-cream/50">
-                <input className={`${input} w-20`} type="number" min={1} value={s.bundleSize} onChange={(e) => set({ bundleSize: Number(e.target.value) || 0 })} aria-label="Сколько материалов" />
+                <input className={input} style={{ width: '5.0rem' }} type="number" min={1} value={s.bundleSize} onChange={(e) => set({ bundleSize: Number(e.target.value) || 0 })} aria-label="Сколько материалов" />
                 материалов за
-                <input className={`${input} w-24`} type="number" min={0} value={s.bundlePrice} onChange={(e) => set({ bundlePrice: Number(e.target.value) || 0 })} aria-label="Цена набора" />
+                <input className={input} style={{ width: '6.0rem' }} type="number" min={0} value={s.bundlePrice} onChange={(e) => set({ bundlePrice: Number(e.target.value) || 0 })} aria-label="Цена набора" />
                 сомони на
-                <input className={`${input} w-20`} type="number" min={1} value={s.bundleDays} onChange={(e) => set({ bundleDays: Number(e.target.value) || 0 })} aria-label="Дней" />
+                <input className={input} style={{ width: '5.0rem' }} type="number" min={1} value={s.bundleDays} onChange={(e) => set({ bundleDays: Number(e.target.value) || 0 })} aria-label="Дней" />
                 дней
               </div>
             )}

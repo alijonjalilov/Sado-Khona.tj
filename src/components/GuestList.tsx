@@ -79,13 +79,13 @@ export function GuestList({ work }: { work: Work }) {
             const g = c.guest!;
             const meta = [date(c.date), partsLabel(g.parts), formatDuration(Math.round(c.durationSec / 60), t)].filter(Boolean).join(' · ');
             return (
-              <li key={c.id} className="border-t border-cream/10">
+              <li key={c.id} className="flex items-center gap-3 border-t border-cream/10">
                 <button
                   type="button"
                   disabled={!playable}
-                  onClick={() => (chapterLocked(work, i) ? requestLocked(work, i) : on ? player.toggle() : player.play(work, i, 0))}
+                  onClick={() => (on ? player.toggle() : player.play(work, i, 0))}
                   aria-label={`${on && player.playing ? t.common.pause : t.common.play}: ${g.name}`}
-                  className="group flex w-full items-center gap-4 py-3.5 text-left disabled:cursor-default"
+                  className="group flex min-w-0 flex-1 items-center gap-4 py-3.5 text-left disabled:cursor-default"
                 >
                   <GuestAvatar ch={c} on={on} />
                   <span className="min-w-0 flex-1">
@@ -98,16 +98,22 @@ export function GuestList({ work }: { work: Work }) {
                     )}
                     <span className="block truncate text-[0.75rem] tabular-nums text-cream/45">{meta}</span>
                   </span>
-                  {playable && chapterLocked(work, i) ? (
-                    <span className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border border-cream/20 px-3 text-[0.75rem] text-cream/75 group-hover:border-cream group-hover:text-cream">
-                      <LuLock size={12} aria-hidden="true" /> {pay().episodePrice} {t.profile.currency}
-                    </span>
-                  ) : playable && (
+                  {playable && (
                     <span className={`inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full transition-colors ${on ? 'bg-red text-paper' : 'border border-cream/20 text-cream/70 group-hover:border-cream group-hover:text-cream'}`}>
                       {on && player.playing ? <WaveBars active className="text-paper" /> : <LuPlay size={14} className="translate-x-[1px]" />}
                     </span>
                   )}
                 </button>
+                {playable && chapterLocked(work, i) && (
+                  <button
+                    type="button"
+                    onClick={() => requestLocked(work, i)}
+                    className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border border-cream/20 px-3 text-[0.75rem] text-cream/75 hover:border-cream hover:text-cream"
+                    aria-label={`${t.profile.buyBook}: ${g.name}`}
+                  >
+                    <LuLock size={12} aria-hidden="true" /> {pay().episodePrice} {t.profile.currency}
+                  </button>
+                )}
               </li>
             );
           })}
