@@ -169,6 +169,36 @@ r = await post(`/api/admin/payments/${pays[0].id}`, { action: 'confirm' }, token
 const bb = (await j(r))?.payment?.user?.books;
 ok('confirm bundle → each title for 50 days', Math.abs(bb?.a - (Date.now() + 50 * 86400000)) < 60000 && bb?.b === bb?.a);
 
+// promo codes
+await fetch(`${base}/api/content`, { method: 'PUT', headers: { Authorization: `Bearer ${token}` }, body: JSON.stringify({ ...content, home: { pay: { enabled: true, bookEnabled: true, bookPrice: 25, bookDays: 30, plans: [] } } }) });
+r = await post('/api/admin/promos', { code: 'half50', kind: 'discount', percent: 50, scope: 'all', maxUses: 2 }, utok);
+ok('listener cannot create promo → 401', r.status === 401);
+r = await post('/api/admin/promos', { code: 'half50', kind: 'discount', percent: 50, scope: 'all', maxUses: 2 }, token);
+ok('admin creates discount promo (code upper-cased)', (await j(r))?.promo?.code === 'HALF50');
+r = await post('/api/admin/promos', { code: 'GIFT', kind: 'free', scope: 'qiyomat', maxUses: 1 }, token);
+ok('admin creates free promo for one book', r.status === 200);
+r = await post('/api/user/promo', { code: 'half50', planId: 'book', workId: 'molkhona' }, utok);
+let pr = await j(r);
+ok('promo preview: 50% of 25 = 12.5', pr?.price === 12.5 && pr.original === 25);
+r = await post('/api/user/promo', { code: 'GIFT', planId: 'book', workId: 'molkhona' }, utok);
+ok('free promo for another book → not for this', (await j(r))?.error === 'promo-not-for-this');
+r = await post('/api/user/promo', { code: 'NOPE', planId: 'book', workId: 'molkhona' }, utok);
+ok('unknown promo → invalid', (await j(r))?.error === 'promo-invalid');
+r = await post('/api/user/payments', { planId: 'book', workId: 'qiyomat', promo: 'gift' }, utok);
+let pp = await j(r);
+ok('free promo → opened at once, amount 0', pp?.payments?.[0]?.status === 'confirmed' && pp.payments[0].amount === 0 && pp.user.books.qiyomat > Date.now());
+r = await post('/api/user/promo', { code: 'GIFT', planId: 'book', workId: 'qiyomat' }, utok);
+ok('same promo twice → used', (await j(r))?.error === 'promo-used');
+r = await post('/api/user/payments', { planId: 'book', workId: 'molkhona', promo: 'HALF50' }, utok);
+pp = await j(r);
+ok('discount claim → pending at 12.5', pp?.payments?.[0]?.status === 'pending' && pp.payments[0].amount === 12.5 && pp.payments[0].promo === 'HALF50');
+r = await post(`/api/user/payments/${pp.payments[0].id}`, null, utok, 'DELETE');
+r = await fetch(`${base}/api/admin/promos`, { headers: { Authorization: `Bearer ${token}` } });
+ok('cancelled claim gives the promo use back', (await j(r))?.promos?.find((x) => x.code === 'HALF50')?.uses.length === 0);
+r = await post('/api/admin/promos/HALF50', { active: false }, token);
+r = await post('/api/user/promo', { code: 'HALF50', planId: 'book', workId: 'molkhona' }, utok);
+ok('switched-off promo → invalid', (await j(r))?.error === 'promo-invalid');
+
 let last;
 for (let i = 0; i < 10; i++) last = await login('admin', 'guess' + i);
 ok('rate limit after repeated wrong passwords → 429', last.status === 429);

@@ -6,7 +6,7 @@ import { isPaidPart, itemDays, itemOf, itemPrice, pay } from '../data/pay';
 import { workById, works } from '../data/works';
 import { normalize } from '../lib/format';
 import {
-  ACCOUNTS_AVAILABLE, AccountError, cancelClaim, claimPayment, hasAccess, lastPurchase, login, logout, openUntil, ownsItem, refresh, register, useAccount,
+  ACCOUNTS_AVAILABLE, AccountError, cancelClaim, claimPayment, previewPromo, type PromoPreview, hasAccess, lastPurchase, login, logout, openUntil, ownsItem, refresh, register, useAccount,
 } from '../lib/account';
 import { fill } from '../lib/format';
 import { useMeta } from '../hooks/useMeta';
@@ -34,7 +34,7 @@ function useErr() {
     return (
       {
         'bad-credentials': p.errBadCredentials, 'phone-taken': p.errPhoneTaken, 'bad-phone': p.errBadPhone, 'short-password': p.errShortPassword,
-        'name-required': p.errName, 'too-many-attempts': p.errTooMany, network: p.errNetwork, 'already-pending': p.errPending,
+        'name-required': p.errName, 'too-many-attempts': p.errTooMany, network: p.errNetwork, 'already-pending': p.errPending, 'promo-invalid': p.errPromoInvalid, 'promo-used': p.errPromoUsed, 'promo-not-for-this': p.errPromoNotFor,
       } as Record<string, string>
     )[code] ?? p.errGeneric;
   };
@@ -189,6 +189,10 @@ function PayPanel({ wantKey }: { wantKey?: string }) {
   ];
   const [chosen, setChosen] = useState<string>(options[0]?.key ?? '');
   const plan = options.find((o) => o.key === chosen) ?? options[0] ?? null;
+  // optional promo code; checked by the server for exactly this purchase, so it resets when the choice changes
+  const [promoCode, setPromoCode] = useState('');
+  const [promo, setPromo] = useState<PromoPreview | null>(null);
+  const finalPrice = promo ? promo.price : plan?.price ?? 0;
   // titles for the "pick N" set: those with paid parts the listener does not own yet
   // everything that can go into the set: whole books, and single programme episodes (guests)
   const candidates: { key: string; title: string; kind: string }[] = works.flatMap((w) =>
@@ -200,6 +204,7 @@ function PayPanel({ wantKey }: { wantKey?: string }) {
   const [q, setQ] = useState('');
   const togglePick = (id: string) => {
     setErr('');
+    setPromo(null);
     if (picked.includes(id)) return setPicked(picked.filter((x) => x !== id));
     if (picked.length >= settings.bundleSize) return setErr(fill(p.bundleFull, { n: settings.bundleSize }));
     setPicked([...picked, id]);
@@ -258,7 +263,7 @@ function PayPanel({ wantKey }: { wantKey?: string }) {
             type="button"
             role="radio"
             aria-checked={plan?.key === x.key}
-            onClick={() => setChosen(x.key)}
+            onClick={() => (setChosen(x.key), setPromo(null))}
             className={`max-w-xs rounded-xl border px-5 py-3 text-left ${plan?.key === x.key ? 'border-cream bg-cream text-ink' : 'border-cream/20 hover:border-cream/50'}`}
           >
             <span className="block font-serif text-[1.3rem]">{money(x.price)}</span>
@@ -303,11 +308,68 @@ function PayPanel({ wantKey }: { wantKey?: string }) {
       )}
 
       {plan && (
+        <div className="mt-8">
+          <h2 className="text-sm text-cream/50">
+            {p.promo} <span className="text-cream/35">({p.promoHint})</span>
+          </h2>
+          {promo ? (
+            <p className="mt-2 flex flex-wrap items-center gap-3 text-[0.95rem]">
+              <LuCheck size={16} className="text-red-soft" />
+              <span className="font-medium tracking-wide">{promo.code}</span>
+              <span className="text-cream/70">{promo.kind === 'free' ? p.promoFreeApplied : fill(p.promoApplied, { p: promo.percent })}</span>
+              <button type="button" className="text-sm text-cream/50 underline underline-offset-4 hover:text-cream" onClick={() => setPromo(null)}>
+                {p.promoRemove}
+              </button>
+            </p>
+          ) : (
+            <div className="mt-2 flex max-w-sm gap-2">
+              <input
+                className="field h-11 uppercase placeholder:normal-case"
+                value={promoCode}
+                onChange={(e) => {
+                  setPromoCode(e.target.value);
+                  setErr('');
+                }}
+                aria-label={p.promo}
+                autoCapitalize="characters"
+                spellCheck={false}
+              />
+              <button
+                type="button"
+                className="btn-ghost shrink-0"
+                disabled={busy || !promoCode.trim()}
+                onClick={() =>
+                  plan.key === 'bundle' && !picked.length
+                    ? setErr(p.bundleEmpty)
+                    : act(async () => setPromo(await previewPromo(promoCode, plan.planId, plan.workId, plan.key === 'bundle' ? picked : undefined)))
+                }
+              >
+                {p.promoApply}
+              </button>
+            </div>
+          )}
+        </div>
+      )}
+
+      {plan && finalPrice === 0 && (
+        <div className="mt-8 border-t border-cream/10 pt-6">
+          <button type="button" className="btn-red" disabled={busy} onClick={() => act(() => claimPayment(plan.planId, plan.workId, plan.key === 'bundle' ? picked : undefined, promo?.code))}>
+            {p.getFree}
+          </button>
+          {err && <p role="alert" className="mt-3 text-sm text-red-soft">{err}</p>}
+        </div>
+      )}
+
+      {plan && finalPrice > 0 && (
         <>
           <h2 className="mt-10 text-sm text-cream/50">{p.howToPay}</h2>
           <ol className="mt-4 space-y-6">
             <li className="border-t border-cream/10 pt-4">
-              <p className="mb-2 text-[0.85rem] text-cream/60">1. {fill(p.step1, { amount: money(plan.price) })}{settings.bank ? ` (${settings.bank})` : ''}</p>
+              <p className="mb-2 text-[0.85rem] text-cream/60">
+                1. {fill(p.step1, { amount: money(finalPrice) })}
+                {promo && <span className="ml-1 text-cream/35 line-through">{money(plan.price)}</span>}
+                {settings.bank ? ` (${settings.bank})` : ''}
+              </p>
               {settings.number ? <CopyLine value={settings.number} /> : <span className="text-cream/40">—</span>}
               {settings.holder && <p className="mt-1 text-[0.8rem] text-cream/50">{p.holder}: {settings.holder}</p>}
               {settings.qr && <img src={settings.qr} alt="QR" className="mt-4 h-40 w-40 rounded-lg bg-paper object-contain p-2" />}
@@ -318,7 +380,7 @@ function PayPanel({ wantKey }: { wantKey?: string }) {
             </li>
             <li className="border-t border-cream/10 pt-4">
               <p className="mb-3 text-[0.85rem] text-cream/60">3. {p.step3}</p>
-              <button type="button" className="btn-red" disabled={busy || !settings.number} onClick={() => plan.key === 'bundle' && !picked.length ? setErr(p.bundleEmpty) : act(() => claimPayment(plan.planId, plan.workId, plan.key === 'bundle' ? picked : undefined))}>
+              <button type="button" className="btn-red" disabled={busy || !settings.number} onClick={() => plan.key === 'bundle' && !picked.length ? setErr(p.bundleEmpty) : act(() => claimPayment(plan.planId, plan.workId, plan.key === 'bundle' ? picked : undefined, promo?.code))}>
                 {p.paid}
               </button>
               {err && <p role="alert" className="mt-3 text-sm text-red-soft">{err}</p>}

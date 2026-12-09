@@ -102,9 +102,21 @@ export async function refresh() {
     /* offline: keep what we have */
   }
 }
-export async function claimPayment(planId: string, workId?: string, workIds?: string[]) {
-  const d = await call('/api/user/payments', { method: 'POST', body: JSON.stringify({ planId, workId, workIds }) });
-  set({ payments: d.payments || [] });
+export interface PromoPreview {
+  code: string;
+  kind: 'free' | 'discount';
+  percent: number;
+  price: number;
+  original: number;
+}
+/** Ask the server what a promo code does for this purchase (it never trusts the browser's price). */
+export async function previewPromo(code: string, planId: string, workId?: string, workIds?: string[]): Promise<PromoPreview> {
+  return call('/api/user/promo', { method: 'POST', body: JSON.stringify({ code, planId, workId, workIds }) });
+}
+export async function claimPayment(planId: string, workId?: string, workIds?: string[], promo?: string) {
+  const d = await call('/api/user/payments', { method: 'POST', body: JSON.stringify({ planId, workId, workIds, promo }) });
+  set({ payments: d.payments || [], ...(d.user ? { user: d.user } : {}) });
+  if (d.payments?.[0]?.status === 'confirmed') await refresh(); // free by promo code: purchases list changed
 }
 export async function cancelClaim(id: string) {
   const d = await call(`/api/user/payments/${id}`, { method: 'DELETE' });

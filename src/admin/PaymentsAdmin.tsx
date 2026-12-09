@@ -6,10 +6,11 @@ import { DEFAULT_PAY, type PaySettings } from '../data/pay';
 import { home } from '../data/store';
 import { workById, works } from '../data/works';
 import { useAdmin } from './AdminApp';
+import { PromosAdmin } from './PromosAdmin';
 import { btnDanger, btnGhost, btnPrimary, Field, input, PageHead, Toggle, useConfirm } from './ui';
 
 interface U { id: string; phone: string; firstName: string; lastName: string; accessUntil: number; books?: Record<string, number>; createdAt: number; lastSeen?: number; paidTotal?: number; paidCount?: number; claims?: number }
-interface P { id: string; workId?: string; workIds?: string[]; days: number; amount: number; comment: string; status: string; createdAt: number; decidedAt?: number; user: U | null }
+interface P { id: string; workId?: string; workIds?: string[]; promo?: string; fullPrice?: number; days: number; amount: number; comment: string; status: string; createdAt: number; decidedAt?: number; user: U | null }
 
 const dt = (ms?: number) => (ms ? new Date(ms).toLocaleString('ru-RU', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : '—');
 const d = (ms?: number) => (ms ? new Date(ms).toLocaleDateString('ru-RU') : '—');
@@ -252,7 +253,7 @@ export function PaymentsAdmin() {
                 {pending.map((x) => (
                   <li key={x.id} className="flex flex-col gap-3 p-4 sm:flex-row sm:items-center">
                     <div className="min-w-0 flex-1">
-                      <p className="font-serif text-lg">«{x.comment}» — {x.amount} сомони</p>
+                      <p className="font-serif text-lg">«{x.comment}» — {x.amount} сомони{x.promo && <span className="ml-2 text-sm text-cream/50">промокод {x.promo}, без скидки {x.fullPrice}</span>}</p>
                       <p className="text-[0.8rem] text-cream/55">{x.user ? phone(x.user.phone) : ''} · {what(x)} · заявка {dt(x.createdAt)}</p>
                     </div>
                     <div className="flex gap-2">
@@ -264,6 +265,8 @@ export function PaymentsAdmin() {
               </ul>
             )}
           </section>
+
+          <PromosAdmin />
 
           <section className="mt-10">
             <h2 className="font-serif text-[1.35rem]">Подписчики</h2>
@@ -389,7 +392,7 @@ export function PaymentsAdmin() {
                 {history.map((x) => (
                   <li key={x.id} className="flex flex-wrap gap-x-4 py-2.5">
                     <span className="w-36 tabular-nums text-cream/50">{dt(x.decidedAt ?? x.createdAt)}</span>
-                    <span className="flex-1">«{x.comment}» — {x.amount} сомони, {what(x)}</span>
+                    <span className="flex-1">«{x.comment}» — {x.amount} сомони, {what(x)}{x.promo ? ` · промокод ${x.promo}` : ''}</span>
                     <span className={x.status === 'confirmed' ? 'text-cream' : 'text-cream/45'}>{STATUS[x.status] ?? x.status}</span>
                   </li>
                 ))}

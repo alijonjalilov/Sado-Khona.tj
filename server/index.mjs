@@ -141,7 +141,7 @@ async function loadUsers() {
   try {
     usersCache = JSON.parse(await fs.readFile(USERS_FILE, 'utf8'));
   } catch {
-    usersCache = { users: [], payments: [] };
+    usersCache = { users: [], payments: [], promos: [] };
   }
   return usersCache;
 }
@@ -226,6 +226,58 @@ async function r2Put(key, body, contentType) {
 }
 
 const TYPES = { mp3: 'audio/mpeg', m4a: 'audio/mp4', ogg: 'audio/ogg', wav: 'audio/wav', jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp' };
+
+/* ── purchases: what a claim buys, and promo codes ─────────── */
+/** Plan for a purchase request; price and term come from the saved settings only. */
+function planFor(b, pay) {
+  if (!pay?.enabled) return null;
+  if (b?.planId === 'book') {
+    // one item: a whole book ("work-id") or one programme episode ("work-id/episode-id"); days 0 = forever
+    const workId = String(b.workId || '');
+    if (!pay.bookEnabled || !ITEM_ID.test(workId)) return null;
+    const episode = workId.includes('/');
+    // only programmes sold by episode can be bought by episode
+    const price = episode ? ((pay.paidPrograms || []).includes(workId.split('/')[0]) ? pay.episodePrice : 0) : pay.bookPrice;
+    return price > 0 ? { id: 'book', workId, days: Math.max(0, Number(episode ? pay.episodeDays : pay.bookDays) || 0), price } : null;
+  }
+  if (b?.planId === 'bundle') {
+    // a set of titles picked by the listener: up to bundleSize, fixed price and term
+    const ids = [...new Set(Array.isArray(b.workIds) ? b.workIds.map(String) : [])];
+    const size = Math.max(1, Number(pay.bundleSize) || 0);
+    if (pay.bundleEnabled && pay.bundlePrice > 0 && pay.bundleDays > 0 && ids.length >= 1 && ids.length <= size && ids.every((id) => ITEM_ID.test(id)))
+      return { id: 'bundle', workIds: ids, days: Number(pay.bundleDays), price: pay.bundlePrice };
+    return null;
+  }
+  return (pay.plans || []).find((x) => x.id === b?.planId && x.price > 0 && x.days > 0) || null;
+}
+const normCode = (v) => String(v || '').trim().toUpperCase().replace(/\s+/g, '');
+/**
+ * Check a promo code for this listener and this plan. Returns { promo, price } or { error }.
+ * scope "all" = any purchase; otherwise a book id or a programme id (then any episode of it).
+ */
+function checkPromo(db, codeRaw, u, plan) {
+  const code = normCode(codeRaw);
+  const promo = (db.promos || []).find((x) => x.code === code);
+  if (!promo || !promo.active || (promo.expiresAt && promo.expiresAt < Date.now())) return { error: 'promo-invalid' };
+  if (promo.uses.some((x) => x.userId === u.id)) return { error: 'promo-used' };
+  if (promo.maxUses > 0 && promo.uses.length >= promo.maxUses) return { error: 'promo-invalid' };
+  const fits = promo.scope === 'all' || (plan.workId && (plan.workId === promo.scope || plan.workId.split('/')[0] === promo.scope));
+  if (!fits) return { error: 'promo-not-for-this' };
+  const price = promo.kind === 'free' ? 0 : Math.max(0, Math.round(plan.price * (100 - promo.percent)) / 100);
+  return { promo, price };
+}
+/** Open what a confirmed claim bought. */
+function grant(u, x) {
+  if (x.workId || x.workIds) {
+    u.books = u.books || {};
+    for (const id of x.workIds || [x.workId]) u.books[id] = x.days > 0 ? Math.max(Date.now(), u.books[id] || 0) + x.days * DAY : FOREVER;
+  } else u.accessUntil = Math.max(Date.now(), u.accessUntil || 0) + x.days * DAY;
+}
+/** A claim that did not go through gives its promo use back. */
+function releasePromo(db, x) {
+  const promo = x.promo && (db.promos || []).find((p) => p.code === x.promo);
+  if (promo) promo.uses = promo.uses.filter((y) => y.paymentId !== x.id);
+}
 
 /* ── routes ──────────────────────────────────────────────── */
 async function handle(req, res) {
@@ -361,35 +413,45 @@ async function handle(req, res) {
         return send(res, 200, { user: publicUser(u), payments: mine(), purchases, token: fresh });
       }
 
+      // preview a promo code: { code, planId, workId?, workIds? } → { kind, percent, price, original }
+      if (url.pathname === '/api/user/promo' && req.method === 'POST') {
+        if (limited(`promo:${ip}`, 20)) return send(res, 429, { error: 'too-many-attempts' });
+        const b = await readJson(req);
+        const plan = planFor(b, await paySettings());
+        if (!plan) return send(res, 409, { error: 'plan-unavailable' });
+        attempts.get(`promo:${ip}`).push(Date.now());
+        const r = checkPromo(db, b.code, u, plan);
+        if (r.error) return send(res, 422, { error: r.error });
+        return send(res, 200, { code: r.promo.code, kind: r.promo.kind, percent: r.promo.percent || 0, price: r.price, original: plan.price });
+      }
+
       if (url.pathname === '/api/user/payments' && req.method === 'POST') {
         const b = await readJson(req);
-        const pay = await paySettings();
-        let plan;
-        if (b?.planId === 'book') {
-          // one item: a whole book ("work-id") or one programme episode ("work-id/episode-id");
-          // the price comes from the settings by the kind of item, never from the browser; days 0 = forever
-          const workId = String(b.workId || '');
-          if (pay?.enabled && pay.bookEnabled && ITEM_ID.test(workId)) {
-            const episode = workId.includes('/');
-            // only programmes sold by episode can be bought by episode
-            const price = episode ? ((pay.paidPrograms || []).includes(workId.split('/')[0]) ? pay.episodePrice : 0) : pay.bookPrice;
-            if (price > 0) plan = { id: 'book', workId, days: Math.max(0, Number(episode ? pay.episodeDays : pay.bookDays) || 0), price };
-          }
-        } else if (b?.planId === 'bundle') {
-          // a set of titles picked by the listener: up to bundleSize, fixed price and term
-          const ids = [...new Set(Array.isArray(b.workIds) ? b.workIds.map(String) : [])];
-          const size = Math.max(1, Number(pay?.bundleSize) || 0);
-          if (pay?.enabled && pay.bundleEnabled && pay.bundlePrice > 0 && pay.bundleDays > 0 && ids.length >= 1 && ids.length <= size && ids.every((id) => ITEM_ID.test(id)))
-            plan = { id: 'bundle', workIds: ids, days: Number(pay.bundleDays), price: pay.bundlePrice };
-        } else plan = pay?.enabled && (pay.plans || []).find((x) => x.id === b?.planId && x.price > 0 && x.days > 0);
+        const plan = planFor(b, await paySettings());
         if (!plan) return send(res, 409, { error: 'plan-unavailable' });
         if (db.payments.some((x) => x.userId === u.id && x.status === 'pending')) return send(res, 409, { error: 'already-pending' });
-        db.payments.push({
-          id: crypto.randomBytes(6).toString('hex'), userId: u.id, planId: plan.id, ...(plan.workId ? { workId: plan.workId } : {}), ...(plan.workIds ? { workIds: plan.workIds } : {}), days: plan.days, amount: plan.price,
+        let promo = null;
+        let price = plan.price;
+        if (b.promo) {
+          const r = checkPromo(db, b.promo, u, plan);
+          if (r.error) return send(res, 422, { error: r.error });
+          ({ promo, price } = r);
+        }
+        const x = {
+          id: crypto.randomBytes(6).toString('hex'), userId: u.id, planId: plan.id, ...(plan.workId ? { workId: plan.workId } : {}), ...(plan.workIds ? { workIds: plan.workIds } : {}),
+          days: plan.days, amount: price, ...(promo ? { promo: promo.code, fullPrice: plan.price } : {}),
           comment: `${u.firstName} ${u.lastName}`, status: 'pending', createdAt: Date.now(),
-        });
+        };
+        if (promo) promo.uses.push({ userId: u.id, paymentId: x.id, at: Date.now() });
+        if (price === 0) {
+          // free by promo code: nothing to check, open right away
+          grant(u, x);
+          x.status = 'confirmed';
+          x.decidedAt = Date.now();
+        }
+        db.payments.push(x);
         await saveUsers();
-        return send(res, 200, { payments: mine() });
+        return send(res, 200, { payments: mine(), user: publicUser(u) });
       }
 
       const m = url.pathname.match(/^\/api\/user\/payments\/([a-f0-9]+)$/);
@@ -398,6 +460,7 @@ async function handle(req, res) {
         if (!x) return send(res, 404, { error: 'not-found' });
         x.status = 'cancelled';
         x.decidedAt = Date.now();
+        releasePromo(db, x);
         await saveUsers();
         return send(res, 200, { payments: mine() });
       }
@@ -421,12 +484,12 @@ async function handle(req, res) {
       if (!x || x.status !== 'pending') return send(res, 409, { error: 'not-pending' });
       const u = db.users.find((y) => y.id === x.userId);
       if (b?.action === 'confirm' && u) {
-        if (x.workId || x.workIds) {
-          u.books = u.books || {};
-          for (const id of x.workIds || [x.workId]) u.books[id] = x.days > 0 ? Math.max(Date.now(), u.books[id] || 0) + x.days * DAY : FOREVER;
-        } else u.accessUntil = Math.max(Date.now(), u.accessUntil || 0) + x.days * DAY;
+        grant(u, x);
         x.status = 'confirmed';
-      } else if (b?.action === 'reject') x.status = 'rejected';
+      } else if (b?.action === 'reject') {
+        x.status = 'rejected';
+        releasePromo(db, x);
+      }
       else return send(res, 422, { error: 'bad-action' });
       x.decidedAt = Date.now();
       await saveUsers();
@@ -443,6 +506,41 @@ async function handle(req, res) {
           })
           .reverse(),
       });
+
+    /* promo codes */
+    db.promos = db.promos || [];
+    if (url.pathname === '/api/admin/promos' && req.method === 'GET') return send(res, 200, { promos: db.promos.slice().reverse() });
+    if (url.pathname === '/api/admin/promos' && req.method === 'POST') {
+      const b = await readJson(req);
+      const code = normCode(b?.code);
+      if (!/^[A-Z0-9А-ЯЁҒӢҚӮҲҶ_-]{3,24}$/.test(code)) return send(res, 422, { error: 'bad-code' });
+      if (db.promos.some((x) => x.code === code)) return send(res, 409, { error: 'code-taken' });
+      const kind = b.kind === 'free' ? 'free' : 'discount';
+      const percent = Math.round(Number(b.percent) || 0);
+      if (kind === 'discount' && (percent < 1 || percent > 99)) return send(res, 422, { error: 'bad-percent' });
+      const scope = String(b.scope || 'all');
+      if (scope !== 'all' && !ITEM_ID.test(scope)) return send(res, 422, { error: 'bad-scope' });
+      const promo = { code, kind, percent: kind === 'free' ? 100 : percent, scope, maxUses: Math.max(0, Math.round(Number(b.maxUses) || 0)), expiresAt: Number(b.expiresAt) || 0, active: true, uses: [], createdAt: Date.now() };
+      db.promos.push(promo);
+      await saveUsers();
+      return send(res, 200, { promo });
+    }
+    const pm = url.pathname.match(/^\/api\/admin\/promos\/([^/]+)$/);
+    if (pm) {
+      const promo = db.promos.find((x) => x.code === normCode(decodeURIComponent(pm[1])));
+      if (!promo) return send(res, 404, { error: 'not-found' });
+      if (req.method === 'DELETE') {
+        db.promos = db.promos.filter((x) => x !== promo);
+        await saveUsers();
+        return send(res, 204);
+      }
+      if (req.method === 'POST') {
+        const b = await readJson(req);
+        if (typeof b?.active === 'boolean') promo.active = b.active;
+        await saveUsers();
+        return send(res, 200, { promo });
+      }
+    }
 
     m = url.pathname.match(/^\/api\/admin\/users\/([a-f0-9]+)$/);
     if (m && req.method === 'POST') {
