@@ -36,6 +36,29 @@ export function MainLayout({ children }: { children: ReactNode }) {
   const { path } = useLocation();
   const player = usePlayer();
   useScrollTopOnNavigate();
+  // --bottom-h: how much of the screen the fixed bottom bars (phone tab bar, player) cover,
+  // so full-screen home sections end right above them
+  useEffect(() => {
+    const root = document.documentElement;
+    const update = () => {
+      let h = 0;
+      document.querySelectorAll<HTMLElement>('[data-bottom-ui]').forEach((el) => {
+        const r = el.getBoundingClientRect();
+        if (r.height > 0 && getComputedStyle(el).display !== 'none') h = Math.max(h, Math.round(window.innerHeight - r.top));
+      });
+      root.style.setProperty('--bottom-h', `${Math.max(0, h)}px`);
+    };
+    update();
+    const ro = new ResizeObserver(update);
+    document.querySelectorAll('[data-bottom-ui]').forEach((el) => ro.observe(el));
+    window.addEventListener('resize', update);
+    const id = window.setTimeout(update, 600); // after the player's slide-in animation
+    return () => {
+      ro.disconnect();
+      window.removeEventListener('resize', update);
+      window.clearTimeout(id);
+    };
+  }, [player.work?.id]);
   return (
     <>
       <SiteBanner />

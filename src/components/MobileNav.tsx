@@ -16,7 +16,7 @@ export function MobileNav() {
   ];
   const cls = 'flex flex-1 flex-col items-center gap-1 pt-2 pb-1 text-[0.66rem] leading-none';
   return (
-    <nav aria-label="Tabs" className="fixed inset-x-0 bottom-0 z-40 border-t border-cream/10 bg-ink/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md md:hidden">
+    <nav data-bottom-ui aria-label="Tabs" className="fixed inset-x-0 bottom-0 z-40 border-t border-cream/10 bg-ink/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md md:hidden">
       <div className="flex">
         {items.slice(0, 2).map((i) => (
           <Link key={i.to} to={i.to} aria-current={path === i.to ? 'page' : undefined} className={`${cls} ${path === i.to ? 'text-cream' : 'text-cream/50'}`}>

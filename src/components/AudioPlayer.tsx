@@ -360,7 +360,7 @@ export function AudioPlayer() {
 
   return (
     <>
-      <section data-player-bar aria-label={t.player.nowPlaying} className="fixed inset-x-0 bottom-[calc(56px+env(safe-area-inset-bottom))] z-50 animate-sheet md:bottom-0">
+      <section data-player-bar data-bottom-ui aria-label={t.player.nowPlaying} className="fixed inset-x-0 bottom-[calc(56px+env(safe-area-inset-bottom))] z-50 animate-sheet md:bottom-0">
         {/* Mobile compact bar */}
         <div className="relative mx-2 mb-2 overflow-hidden rounded-2xl border border-cream/10 bg-graphite/95 shadow-2xl backdrop-blur-md md:hidden">
           <div className="absolute inset-x-0 top-0 h-[2px] bg-cream/10">

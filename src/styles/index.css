@@ -49,22 +49,38 @@
 }
 
 /* Home page as full screens ("slides"): one section per screen, scroll snaps between them.
-   Only on large, tall enough screens; phones scroll normally. */
-@media (min-width: 1024px) and (min-height: 620px) {
+   Each screen ends above the fixed bottom bars (--bottom-h: phone tab bar and/or player). */
+@media (min-height: 520px) {
   html.home-snap { scroll-snap-type: y mandatory; }
   html.home-snap footer { scroll-snap-align: end; }
   .screen {
     box-sizing: border-box;
-    min-height: calc(100svh - var(--player-h, 0px));
+    min-height: calc(100svh - var(--bottom-h, 0px));
     display: flex;
     flex-direction: column;
     justify-content: center;
     margin-top: 0 !important;
-    padding-top: calc(72px + var(--banner-h, 0px) + 1.25rem);
-    padding-bottom: 1.75rem;
+    padding-top: calc(64px + var(--banner-h, 0px) + 1rem);
+    padding-bottom: 1.25rem;
     scroll-snap-align: start;
     scroll-snap-stop: always;
   }
+}
+@media (max-width: 639px) {
+  .home-cats a > span:nth-child(2) { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
+}
+/* short phones (iPhone SE and similar, with the player open): drop the extras so each screen still fits */
+@media (max-width: 1023px) and (max-height: 700px) {
+  .home-hero .lede { display: none; }
+  .home-hero h1 { font-size: 2.5rem; }
+  .home-cats a > div { display: none; }
+  .home-cats a { padding-top: 0.7rem; padding-bottom: 0.7rem; }
+  .home-new { max-width: none; }
+  .home-new article .mt-4 p { display: none; }
+  .screen .section-sub { display: none; }
+}
+@media (min-width: 1024px) and (min-height: 520px) {
+  .screen { padding-top: calc(72px + var(--banner-h, 0px) + 1.25rem); padding-bottom: 1.75rem; }
 }
 
 @layer components {

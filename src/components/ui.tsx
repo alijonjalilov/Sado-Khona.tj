@@ -48,7 +48,7 @@ export function SectionHeader({ title, sub, to, linkLabel, light }: { title: str
     <div className="mb-8 flex flex-wrap items-end justify-between gap-x-8 gap-y-3 sm:mb-10">
       <div className="max-w-2xl">
         <h2 className="section-title">{title}</h2>
-        {sub && <p className={`mt-2 text-[0.98rem] ${light ? 'text-ink/60' : 'text-cream/60'}`}>{sub}</p>}
+        {sub && <p className={`section-sub mt-2 text-[0.98rem] ${light ? 'text-ink/60' : 'text-cream/60'}`}>{sub}</p>}
       </div>
       {to && linkLabel && (
         <Link to={to} className={`text-sm underline decoration-1 underline-offset-[6px] transition-colors ${light ? 'decoration-ink/30 hover:decoration-ink' : 'decoration-cream/30 hover:decoration-cream'}`}>
