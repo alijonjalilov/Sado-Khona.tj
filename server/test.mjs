@@ -150,6 +150,14 @@ r = await post(`/api/admin/payments/${pays[0].id}`, { action: 'confirm' }, token
 const bu = (await j(r))?.payment?.user;
 ok('confirm book → only that book, forever', bu?.books?.kiyomat > Date.UTC(2099, 0, 1) && Object.keys(bu.books).length === 1);
 
+// one programme episode (a guest) has its own price
+await fetch(`${base}/api/content`, { method: 'PUT', headers: { Authorization: `Bearer ${token}` }, body: JSON.stringify({ ...content, home: { pay: { enabled: true, bookEnabled: true, bookPrice: 25, episodePrice: 15, plans: [] } } }) });
+r = await post('/api/user/payments', { planId: 'book', workId: 'press-klub/press-klub-2021-09-13-0135' }, utok);
+pays = (await j(r))?.payments;
+ok('episode claim → episode price', pays?.[0]?.amount === 15 && pays[0].days === 30);
+r = await post(`/api/admin/payments/${pays[0].id}`, { action: 'confirm' }, token);
+ok('confirm episode → that key opened', ((await j(r))?.payment?.user?.books?.['press-klub/press-klub-2021-09-13-0135'] ?? 0) > Date.now());
+
 // a set of titles
 await fetch(`${base}/api/content`, { method: 'PUT', headers: { Authorization: `Bearer ${token}` }, body: JSON.stringify({ ...content, home: { pay: { enabled: true, bundleEnabled: true, bundleSize: 3, bundlePrice: 300, bundleDays: 50, plans: [] } } }) });
 r = await post('/api/user/payments', { planId: 'bundle', workIds: ['a', 'b', 'c', 'd'] }, utok);

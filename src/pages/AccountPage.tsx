@@ -2,12 +2,11 @@ import { type FormEvent, useEffect, useState } from 'react';
 import { LuCheck, LuCopy, LuLock, LuLogOut, LuShoppingBag, LuUser } from 'react-icons/lu';
 import { useI18n } from '../context/I18nContext';
 import { useToast } from '../context/ToastContext';
-import { isPaidPart, pay } from '../data/pay';
-import type { Work } from '../data/types';
+import { isPaidPart, itemDays, itemOf, itemPrice, pay } from '../data/pay';
 import { workById, works } from '../data/works';
 import { normalize } from '../lib/format';
 import {
-  ACCOUNTS_AVAILABLE, AccountError, cancelClaim, claimPayment, hasAccess, lastPurchase, login, logout, openUntil, ownsWork, refresh, register, useAccount,
+  ACCOUNTS_AVAILABLE, AccountError, cancelClaim, claimPayment, hasAccess, lastPurchase, login, logout, openUntil, ownsItem, refresh, register, useAccount,
 } from '../lib/account';
 import { fill } from '../lib/format';
 import { useMeta } from '../hooks/useMeta';
@@ -15,6 +14,16 @@ import { Link, useLocation } from '../lib/router';
 
 const fmtDate = (ms: number) => new Date(ms).toLocaleDateString('ru-RU');
 const fmtPhone = (p: string) => (p.startsWith('992') && p.length === 12 ? `+992 ${p.slice(3, 5)} ${p.slice(5, 8)} ${p.slice(8, 10)} ${p.slice(10)}` : `+${p}`);
+
+/** "Қиёмат" for a book, "Пресс-клуб — Name" for a programme episode. */
+function useItemTitle() {
+  const { l } = useI18n();
+  return (key: string) => {
+    const { work, chapter } = itemOf(key);
+    if (!work) return key;
+    return chapter ? `${l(work.title)} — ${l(chapter.title)}` : l(work.title);
+  };
+}
 
 function useErr() {
   const { t } = useI18n();
@@ -134,16 +143,17 @@ function CopyLine({ value }: { value: string }) {
 
 interface Option { key: string; planId: string; workId?: string; price: number; label: string; sub: string }
 
-function PayPanel({ want }: { want?: Work }) {
+function PayPanel({ wantKey }: { wantKey?: string }) {
   const { t, l } = useI18n();
+  const titleOf = useItemTitle();
   const p = t.profile;
   const acc = useAccount();
   const errText = useErr();
   const settings = pay();
   const termOf = (days: number) => (days > 0 ? fill(p.openFor, { n: days }) : p.forever);
   const options: Option[] = [
-    ...(want && settings.bookEnabled && settings.bookPrice > 0 && isPaidPart(want, want.chapters.length - 1) && !ownsWork(want.id)
-      ? [{ key: 'book', planId: 'book', workId: want.id, price: settings.bookPrice, label: `${p.bookOnly}: «${l(want.title)}»`, sub: termOf(settings.bookDays) }]
+    ...(wantKey && settings.bookEnabled && itemPrice(wantKey) > 0 && !ownsItem(wantKey)
+      ? [{ key: 'book', planId: 'book', workId: wantKey, price: itemPrice(wantKey), label: `${wantKey.includes('/') ? p.episodeOnly : p.bookOnly}: «${titleOf(wantKey).split(' — ').pop()}»`, sub: termOf(itemDays(wantKey)) }]
       : []),
     ...(settings.bundleEnabled && settings.bundlePrice > 0 && settings.bundleDays > 0 && settings.bundleSize > 0
       ? [{ key: 'bundle', planId: 'bundle', price: settings.bundlePrice, label: fill(p.bundle, { n: settings.bundleSize }), sub: fill(p.days, { n: settings.bundleDays }) }]
@@ -152,8 +162,13 @@ function PayPanel({ want }: { want?: Work }) {
   const [chosen, setChosen] = useState<string>(options[0]?.key ?? '');
   const plan = options.find((o) => o.key === chosen) ?? options[0] ?? null;
   // titles for the "pick N" set: those with paid parts the listener does not own yet
-  const candidates = works.filter((w) => w.chapters.some((_, i) => isPaidPart(w, i)));
-  const [picked, setPicked] = useState<string[]>(want && !ownsWork(want.id) && candidates.some((w) => w.id === want.id) ? [want.id] : []);
+  // everything that can go into the set: whole books, and single programme episodes (guests)
+  const candidates: { key: string; title: string; kind: string }[] = works.flatMap((w) =>
+    w.type === 'podcast'
+      ? w.chapters.map((c, i) => ({ c, i })).filter(({ i }) => isPaidPart(w, i)).reverse().map(({ c }) => ({ key: `${w.id}/${c.id}`, title: l(c.title), kind: l(w.title) }))
+      : w.chapters.some((_, i) => isPaidPart(w, i)) ? [{ key: w.id, title: l(w.title), kind: t.types[w.type] }] : [],
+  );
+  const [picked, setPicked] = useState<string[]>(wantKey && !ownsItem(wantKey) && candidates.some((x) => x.key === wantKey) ? [wantKey] : []);
   const [q, setQ] = useState('');
   const togglePick = (id: string) => {
     setErr('');
@@ -161,7 +176,7 @@ function PayPanel({ want }: { want?: Work }) {
     if (picked.length >= settings.bundleSize) return setErr(fill(p.bundleFull, { n: settings.bundleSize }));
     setPicked([...picked, id]);
   };
-  const list = candidates.filter((w) => !q.trim() || normalize(`${l(w.title)} ${w.title.tg}`).includes(normalize(q)));
+  const list = candidates.filter((x) => !q.trim() || normalize(`${x.title} ${x.kind}`).includes(normalize(q)));
   const [err, setErr] = useState('');
   const [busy, setBusy] = useState(false);
   const pending = acc.payments.find((x) => x.status === 'pending');
@@ -188,7 +203,7 @@ function PayPanel({ want }: { want?: Work }) {
         <p className="font-serif text-xl">
           {fill(p.pending, {
             amount: money(pending.amount),
-            d: pending.workIds ? `${fill(p.bundleItems, { k: pending.workIds.length })}, ${fill(p.days, { n: pending.days })}` : pending.workId ? `«${l(workById(pending.workId)?.title ?? { tg: pending.workId, ru: pending.workId, en: pending.workId })}», ${termOf(pending.days)}` : fill(p.days, { n: pending.days }),
+            d: pending.workIds ? `${fill(p.bundleItems, { k: pending.workIds.length })}, ${fill(p.days, { n: pending.days })}` : pending.workId ? `«${titleOf(pending.workId)}», ${termOf(pending.days)}` : fill(p.days, { n: pending.days }),
           })}
         </p>
         <button type="button" className="btn-ghost mt-5" disabled={busy} onClick={() => act(() => cancelClaim(pending.id))}>
@@ -233,15 +248,15 @@ function PayPanel({ want }: { want?: Work }) {
           </div>
           <input className="field mt-3" value={q} onChange={(e) => setQ(e.target.value)} placeholder={p.search} aria-label={p.search} />
           <ul className="mt-3 max-h-[22rem] divide-y divide-cream/10 overflow-y-auto rounded-xl border border-cream/10">
-            {list.map((w) => {
-              const on = picked.includes(w.id);
-              const owned = ownsWork(w.id);
-              const before = lastPurchase(w.id);
+            {list.map((x) => {
+              const on = picked.includes(x.key);
+              const owned = ownsItem(x.key);
+              const before = lastPurchase(x.key);
               return (
-                <li key={w.id}>
+                <li key={x.key}>
                   <label className={`flex items-center gap-3 px-4 py-2.5 ${owned ? 'cursor-default opacity-55' : on ? 'cursor-pointer bg-cream/[0.06]' : 'cursor-pointer hover:bg-cream/[0.03]'}`}>
-                    <input type="checkbox" checked={on || owned} disabled={owned} onChange={() => togglePick(w.id)} className="h-4 w-4 accent-[#8F2929]" />
-                    <span className="min-w-0 flex-1 truncate font-serif text-[1.02rem]">{l(w.title)}</span>
+                    <input type="checkbox" checked={on || owned} disabled={owned} onChange={() => togglePick(x.key)} className="h-4 w-4 accent-[#8F2929]" />
+                    <span className="min-w-0 flex-1 truncate font-serif text-[1.02rem]">{x.title}</span>
                     {owned ? (
                       <span className="shrink-0 text-[0.75rem] text-cream/60">{p.alreadyOpen}</span>
                     ) : before ? (
@@ -249,7 +264,7 @@ function PayPanel({ want }: { want?: Work }) {
                         <LuShoppingBag size={12} aria-hidden="true" /> {p.boughtBefore}
                       </span>
                     ) : (
-                      <span className="shrink-0 text-[0.75rem] text-cream/45">{t.types[w.type]}</span>
+                      <span className="shrink-0 text-[0.75rem] text-cream/45">{x.kind}</span>
                     )}
                   </label>
                 </li>
@@ -288,11 +303,14 @@ function PayPanel({ want }: { want?: Work }) {
 }
 
 export function AccountPage() {
-  const { t, l } = useI18n();
+  const { t } = useI18n();
   const p = t.profile;
   const acc = useAccount();
   const { query } = useLocation();
   const want = workById(query.get('w') ?? '');
+  const wantChapter = want?.type === 'podcast' ? want.chapters.find((c) => c.id === query.get('c')) : undefined;
+  const wantKey = want ? (wantChapter ? `${want.id}/${wantChapter.id}` : want.type === 'podcast' ? undefined : want.id) : undefined;
+  const titleOf = useItemTitle();
   useMeta(`${p.title} — SADO-KHONA`, p.text);
   const waiting = acc.payments.some((x) => x.status === 'pending');
   useEffect(() => {
@@ -308,11 +326,11 @@ export function AccountPage() {
     <div className="wrap pt-28 sm:pt-32">
       <h1 className="display text-[clamp(3rem,8vw,6.5rem)]">{p.title}</h1>
 
-      {want && settings.enabled && !ownsWork(want.id) && isPaidPart(want, want.chapters.length - 1) && (
+      {wantKey && settings.enabled && !ownsItem(wantKey) && (
         <p className="mt-6 flex max-w-2xl items-start gap-3 rounded-xl border border-red-soft/40 bg-red/15 px-5 py-4 text-[0.95rem]">
           <LuLock size={18} className="mt-0.5 shrink-0 text-red-soft" />
           <span>
-            {p.lockedToast}: «{l(want.title)}». {settings.freeParts > 0 && <span className="text-cream/60">{p.freeParts}.</span>}
+            {p.lockedToast}: «{titleOf(wantKey)}». {settings.freeParts > 0 && <span className="text-cream/60">{p.freeParts}.</span>}
           </span>
         </p>
       )}
@@ -347,7 +365,7 @@ export function AccountPage() {
                 <h2 className="text-sm text-cream/50">{p.history}</h2>
                 <ul className="mt-2 divide-y divide-cream/10">
                   {acc.purchases.map((x, i) => {
-                    const w = workById(x.workId);
+                    const w = itemOf(x.workId).work;
                     const until = openUntil(x.workId);
                     // the newest purchase of a title shows its current state; older ones are history
                     const isLatest = acc.purchases.findIndex((y) => y.workId === x.workId) === i;
@@ -355,7 +373,7 @@ export function AccountPage() {
                       <li key={`${x.workId}-${x.at}`} className="flex items-baseline gap-3 py-2.5">
                         <LuShoppingBag size={13} className="shrink-0 translate-y-0.5 text-red-soft" aria-hidden="true" />
                         <span className="min-w-0 flex-1">
-                          <Link to={`/work/${w.id}`} className="font-serif text-lg hover:underline hover:underline-offset-4">{l(w.title)}</Link>
+                          <Link to={`/work/${w.id}`} className="font-serif text-lg hover:underline hover:underline-offset-4">{titleOf(x.workId)}</Link>
                           <span className="block text-[0.78rem] text-cream/50">
                             {fmtDate(x.at)}{x.bundle ? ` · ${p.inSet}` : ''} · {isLatest && until > Date.now() ? fill(p.bookOpenUntil, { d: fmtDate(until) }) : p.expired}
                           </span>
@@ -373,7 +391,7 @@ export function AccountPage() {
               </button>
             </div>
           </div>
-          {settings.enabled && <PayPanel key={want?.id ?? ''} want={want} />}
+          {settings.enabled && <PayPanel key={wantKey ?? ''} wantKey={wantKey} />}
         </div>
       )}
     </div>

@@ -3,7 +3,8 @@
  * in `home.pay`. The server reads the plan prices from the saved content, never from the browser.
  * store.ts binds the live settings here (same pattern as site.ts, to avoid import cycles).
  */
-import type { Work } from './types';
+import type { Chapter, Work } from './types';
+import { workById } from './works';
 
 export interface PayPlan {
   id: string;
@@ -21,6 +22,9 @@ export interface PaySettings {
   freePodcasts: boolean;
   /** Subscription to every title. Not offered any more (kept so older saved settings still load). */
   plans: PayPlan[];
+  /** One programme episode (one guest of the Press Club, whatever its number of parts). */
+  episodePrice: number;
+  episodeDays: number;
   /** Buying a single title: on/off, price, and how long it stays open (0 = forever). */
   bookEnabled: boolean;
   bookPrice: number;
@@ -40,8 +44,10 @@ export interface PaySettings {
 export const DEFAULT_PAY: PaySettings = {
   enabled: false,
   freeParts: 1,
-  freePodcasts: true,
+  freePodcasts: false,
   plans: [],
+  episodePrice: 15,
+  episodeDays: 30,
   bookEnabled: true,
   bookPrice: 25,
   bookDays: 30,
@@ -68,3 +74,18 @@ export function isPaidPart(work: Work, index: number): boolean {
   if (p.freePodcasts && work.type === 'podcast') return false;
   return index >= Math.max(0, p.freeParts);
 }
+
+/** What one purchase opens: a whole book ("id"), or one programme episode ("id/episode-id"). */
+export const itemKey = (work: Work, index: number) =>
+  work.type === 'podcast' && work.chapters[index] ? `${work.id}/${work.chapters[index].id}` : work.id;
+
+/** The book or episode behind a purchase key. */
+export function itemOf(key: string): { work?: Work; chapter?: Chapter } {
+  const [id, ch] = key.split('/');
+  const work = workById(id);
+  return { work, chapter: ch ? work?.chapters.find((c) => c.id === ch) : undefined };
+}
+
+/** Price and term of one item, by its kind. */
+export const itemPrice = (key: string) => (key.includes('/') ? current.episodePrice : current.bookPrice);
+export const itemDays = (key: string) => (key.includes('/') ? current.episodeDays : current.bookDays);

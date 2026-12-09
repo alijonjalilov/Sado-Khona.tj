@@ -10431,7 +10431,7 @@ export const generatedWorks: Work[] = [
   "sessionMin": 53,
   "chapters": [
    {
-    "id": "press-klub-1",
+    "id": "press-klub-2017-10-20-0001",
     "title": {
      "tg": "Сайёфи Мизроб",
      "ru": "Сайёфи Мизроб",
@@ -10449,7 +10449,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-2",
+    "id": "press-klub-2017-11-03-0002",
     "title": {
      "tg": "Абдуқодири Абдуқаҳор",
      "ru": "Абдуқодири Абдуқаҳор",
@@ -10467,7 +10467,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-3",
+    "id": "press-klub-2017-11-10-0003",
     "title": {
      "tg": "Ҳуриннисо Ализода",
      "ru": "Ҳуриннисо Ализода",
@@ -10485,7 +10485,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-4",
+    "id": "press-klub-2017-11-17-0004",
     "title": {
      "tg": "Ворис",
      "ru": "Ворис",
@@ -10503,7 +10503,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-5",
+    "id": "press-klub-2017-11-25-0005",
     "title": {
      "tg": "Шоҳона Сулаймон",
      "ru": "Шоҳона Сулаймон",
@@ -10521,7 +10521,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-6",
+    "id": "press-klub-2017-12-08-0006",
     "title": {
      "tg": "Дориюш Раҷабиён",
      "ru": "Дориюш Раҷабиён",
@@ -10539,7 +10539,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-7",
+    "id": "press-klub-2017-12-23-0007",
     "title": {
      "tg": "Шаҳло Акобирова",
      "ru": "Шаҳло Акобирова",
@@ -10557,7 +10557,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-8",
+    "id": "press-klub-2018-01-06-0008",
     "title": {
      "tg": "Нурали Давлатов",
      "ru": "Нурали Давлатов",
@@ -10575,7 +10575,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-9",
+    "id": "press-klub-2018-01-13-0009",
     "title": {
      "tg": "Сафаргул Олимӣ",
      "ru": "Сафаргул Олимӣ",
@@ -10593,7 +10593,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-10",
+    "id": "press-klub-2018-01-20-0010",
     "title": {
      "tg": "Адибаи Хуҷандӣ",
      "ru": "Адибаи Хуҷандӣ",
@@ -10611,7 +10611,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-11",
+    "id": "press-klub-2018-01-20-0011",
     "title": {
      "tg": "Шариф Ҳамдампур",
      "ru": "Шариф Ҳамдампур",
@@ -10629,7 +10629,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-12",
+    "id": "press-klub-2018-02-03-0012",
     "title": {
      "tg": "Зинатуллои Исмоил",
      "ru": "Зинатуллои Исмоил",
@@ -10647,7 +10647,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-13",
+    "id": "press-klub-2018-02-09-0013",
     "title": {
      "tg": "Гули Зард",
      "ru": "Гули Зард",
@@ -10665,7 +10665,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-14",
+    "id": "press-klub-2018-02-17-0014",
     "title": {
      "tg": "Шоираи Раҳимҷон",
      "ru": "Шоираи Раҳимҷон",
@@ -10683,7 +10683,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-15",
+    "id": "press-klub-2018-02-24-0015",
     "title": {
      "tg": "Хуршед Атовулло",
      "ru": "Хуршед Атовулло",
@@ -10701,7 +10701,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-16",
+    "id": "press-klub-2018-03-10-0016",
     "title": {
      "tg": "Ҷумҳур Ҷаъфаров",
      "ru": "Ҷумҳур Ҷаъфаров",
@@ -10718,7 +10718,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-17",
+    "id": "press-klub-2018-03-17-0017",
     "title": {
      "tg": "Орзу Исоев",
      "ru": "Орзу Исоев",
@@ -10736,7 +10736,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-18",
+    "id": "press-klub-2018-03-24-0018",
     "title": {
      "tg": "Сурайёи Шуҷоат",
      "ru": "Сурайёи Шуҷоат",
@@ -10754,7 +10754,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-19",
+    "id": "press-klub-2018-03-31-0019",
     "title": {
      "tg": "Сайрам Бақозода",
      "ru": "Сайрам Бақозода",
@@ -10772,7 +10772,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-20",
+    "id": "press-klub-2018-04-14-0020",
     "title": {
      "tg": "Шаҳобиддини Ҳақназар",
      "ru": "Шаҳобиддини Ҳақназар",
@@ -10790,7 +10790,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-21",
+    "id": "press-klub-2018-04-21-0021",
     "title": {
      "tg": "Қироншоҳ Шарифзода",
      "ru": "Қироншоҳ Шарифзода",
@@ -10808,7 +10808,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-22",
+    "id": "press-klub-2018-05-12-0022",
     "title": {
      "tg": "Раҷаби Мирзо",
      "ru": "Раҷаби Мирзо",
@@ -10826,7 +10826,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-23",
+    "id": "press-klub-2018-05-19-0023",
     "title": {
      "tg": "Ҷумъа Мирзо",
      "ru": "Ҷумъа Мирзо",
@@ -10844,7 +10844,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-24",
+    "id": "press-klub-2018-05-25-0024",
     "title": {
      "tg": "Абдулазиз Восиев",
      "ru": "Абдулазиз Восиев",
@@ -10862,7 +10862,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-25",
+    "id": "press-klub-2018-06-09-0025",
     "title": {
      "tg": "Сайфулло Салим",
      "ru": "Сайфулло Салим",
@@ -10880,7 +10880,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-26",
+    "id": "press-klub-2018-06-16-0026",
     "title": {
      "tg": "Латофат Кенҷаева",
      "ru": "Латофат Кенҷаева",
@@ -10898,7 +10898,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-27",
+    "id": "press-klub-2018-06-23-0027",
     "title": {
      "tg": "Ҳаёт Неъмати Самарқандӣ",
      "ru": "Ҳаёт Неъмати Самарқандӣ",
@@ -10916,7 +10916,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-28",
+    "id": "press-klub-2018-06-29-0029",
     "title": {
      "tg": "Иршод Сулаймонӣ",
      "ru": "Иршод Сулаймонӣ",
@@ -10934,7 +10934,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-29",
+    "id": "press-klub-2018-07-27-0030",
     "title": {
      "tg": "Суҳроб Зиё",
      "ru": "Суҳроб Зиё",
@@ -10952,7 +10952,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-30",
+    "id": "press-klub-2018-08-04-0031",
     "title": {
      "tg": "Лутфуллои Азиз",
      "ru": "Лутфуллои Азиз",
@@ -10970,7 +10970,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-31",
+    "id": "press-klub-2018-08-10-0032",
     "title": {
      "tg": "Адолати Мирзо",
      "ru": "Адолати Мирзо",
@@ -10988,7 +10988,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-32",
+    "id": "press-klub-2018-08-18-0033",
     "title": {
      "tg": "Саидҷаъфар Ашуров",
      "ru": "Саидҷаъфар Ашуров",
@@ -11006,7 +11006,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-33",
+    "id": "press-klub-2018-09-01-0034",
     "title": {
      "tg": "Бахтиёр Ҳамдамов",
      "ru": "Бахтиёр Ҳамдамов",
@@ -11024,7 +11024,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-34",
+    "id": "press-klub-2018-09-08-0035",
     "title": {
      "tg": "Наргис Қосимова",
      "ru": "Наргис Қосимова",
@@ -11042,7 +11042,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-35",
+    "id": "press-klub-2018-09-14-0036",
     "title": {
      "tg": "Ашрафи Афзал",
      "ru": "Ашрафи Афзал",
@@ -11060,7 +11060,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-36",
+    "id": "press-klub-2018-09-22-0037",
     "title": {
      "tg": "Мазҳаби Ҷумъа",
      "ru": "Мазҳаби Ҷумъа",
@@ -11078,7 +11078,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-37",
+    "id": "press-klub-2018-10-20-0038",
     "title": {
      "tg": "Хуршеди Ҳамдам",
      "ru": "Хуршеди Ҳамдам",
@@ -11096,7 +11096,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-38",
+    "id": "press-klub-2018-10-27-0039",
     "title": {
      "tg": "Ҷовид Муқим",
      "ru": "Ҷовид Муқим",
@@ -11114,7 +11114,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-39",
+    "id": "press-klub-2018-11-03-0040",
     "title": {
      "tg": "Робияи Холмирзо",
      "ru": "Робияи Холмирзо",
@@ -11132,7 +11132,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-40",
+    "id": "press-klub-2018-11-17-0041",
     "title": {
      "tg": "Маҳмадалии Мақсадулло",
      "ru": "Маҳмадалии Мақсадулло",
@@ -11150,7 +11150,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-41",
+    "id": "press-klub-2018-11-24-0042",
     "title": {
      "tg": "Зеваршоҳи Муҳаммад",
      "ru": "Зеваршоҳи Муҳаммад",
@@ -11168,7 +11168,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-42",
+    "id": "press-klub-2018-12-01-0043",
     "title": {
      "tg": "Маҳин Даврон",
      "ru": "Маҳин Даврон",
@@ -11186,7 +11186,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-43",
+    "id": "press-klub-2018-12-08-0044",
     "title": {
      "tg": "Носирҷон Маъмурзода",
      "ru": "Носирҷон Маъмурзода",
@@ -11204,7 +11204,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-44",
+    "id": "press-klub-2018-12-22-0045",
     "title": {
      "tg": "Умед Шарифзода",
      "ru": "Умед Шарифзода",
@@ -11222,7 +11222,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-45",
+    "id": "press-klub-2018-12-28-0046",
     "title": {
      "tg": "Афшин Муқим",
      "ru": "Афшин Муқим",
@@ -11240,7 +11240,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-46",
+    "id": "press-klub-2019-01-11-0047",
     "title": {
      "tg": "Гулчеҳра Сатторзода",
      "ru": "Гулчеҳра Сатторзода",
@@ -11258,7 +11258,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-47",
+    "id": "press-klub-2019-01-26-0048",
     "title": {
      "tg": "Далер Мерганов",
      "ru": "Далер Мерганов",
@@ -11276,7 +11276,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-48",
+    "id": "press-klub-2019-02-02-0049",
     "title": {
      "tg": "Садбарг Боқиева",
      "ru": "Садбарг Боқиева",
@@ -11294,7 +11294,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-49",
+    "id": "press-klub-2019-02-15-0050",
     "title": {
      "tg": "Беҳруз Шукруллоев",
      "ru": "Беҳруз Шукруллоев",
@@ -11312,7 +11312,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-50",
+    "id": "press-klub-2019-02-22-0052",
     "title": {
      "tg": "Аҳмадшоҳ Комилзода",
      "ru": "Аҳмадшоҳ Комилзода",
@@ -11330,7 +11330,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-51",
+    "id": "press-klub-2019-02-22-0053",
     "title": {
      "tg": "Умедҷон Аҳмадзода",
      "ru": "Умедҷон Аҳмадзода",
@@ -11348,7 +11348,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-52",
+    "id": "press-klub-2019-03-09-0054",
     "title": {
      "tg": "Шаҳноз Комилзода",
      "ru": "Шаҳноз Комилзода",
@@ -11366,7 +11366,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-53",
+    "id": "press-klub-2019-03-23-0055",
     "title": {
      "tg": "Суҳробшоҳи Фаррухшоҳ",
      "ru": "Суҳробшоҳи Фаррухшоҳ",
@@ -11384,7 +11384,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-54",
+    "id": "press-klub-2019-03-29-0056",
     "title": {
      "tg": "Искандар Мирзоев",
      "ru": "Искандар Мирзоев",
@@ -11402,7 +11402,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-55",
+    "id": "press-klub-2019-04-13-0057",
     "title": {
      "tg": "Дидор Саъдуллоев",
      "ru": "Дидор Саъдуллоев",
@@ -11420,7 +11420,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-56",
+    "id": "press-klub-2019-04-19-0058",
     "title": {
      "tg": "Абдувоҳиди Зевар",
      "ru": "Абдувоҳиди Зевар",
@@ -11438,7 +11438,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-57",
+    "id": "press-klub-2019-05-03-0059",
     "title": {
      "tg": "Карим Аминӣ ва Назарии Парёнӣ",
      "ru": "Карим Аминӣ ва Назарии Парёнӣ",
@@ -11456,7 +11456,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-58",
+    "id": "press-klub-2019-05-11-0060",
     "title": {
      "tg": "Ҳафиз Раҳмон",
      "ru": "Ҳафиз Раҳмон",
@@ -11474,7 +11474,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-59",
+    "id": "press-klub-2019-05-25-0061",
     "title": {
      "tg": "Фурқати Низом",
      "ru": "Фурқати Низом",
@@ -11492,7 +11492,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-60",
+    "id": "press-klub-2019-06-01-0062",
     "title": {
      "tg": "Худоёри Валӣ",
      "ru": "Худоёри Валӣ",
@@ -11510,7 +11510,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-61",
+    "id": "press-klub-2019-06-08-0063",
     "title": {
      "tg": "Гулнора Амиршоева",
      "ru": "Гулнора Амиршоева",
@@ -11528,7 +11528,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-62",
+    "id": "press-klub-2019-06-28-0064",
     "title": {
      "tg": "Султони Ҳамад",
      "ru": "Султони Ҳамад",
@@ -11546,7 +11546,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-63",
+    "id": "press-klub-2019-07-06-0065",
     "title": {
      "tg": "Сайидмухтор Боқизода",
      "ru": "Сайидмухтор Боқизода",
@@ -11564,7 +11564,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-64",
+    "id": "press-klub-2019-07-12-0066",
     "title": {
      "tg": "Адибаи Азиз",
      "ru": "Адибаи Азиз",
@@ -11582,7 +11582,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-65",
+    "id": "press-klub-2019-07-20-0067",
     "title": {
      "tg": "Насрулло Туйчизода",
      "ru": "Насрулло Туйчизода",
@@ -11600,7 +11600,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-66",
+    "id": "press-klub-2019-07-27-0068",
     "title": {
      "tg": "Нуриддин Қаршибоев",
      "ru": "Нуриддин Қаршибоев",
@@ -11618,7 +11618,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-67",
+    "id": "press-klub-2019-08-03-0069",
     "title": {
      "tg": "Манижа Анварӣ (Ахмедова)",
      "ru": "Манижа Анварӣ (Ахмедова)",
@@ -11636,7 +11636,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-68",
+    "id": "press-klub-2019-08-09-0070",
     "title": {
      "tg": "Акрами Санг",
      "ru": "Акрами Санг",
@@ -11654,7 +11654,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-69",
+    "id": "press-klub-2019-08-24-0071",
     "title": {
      "tg": "Нарзуллои Латиф",
      "ru": "Нарзуллои Латиф",
@@ -11672,7 +11672,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-70",
+    "id": "press-klub-2019-08-30-0072",
     "title": {
      "tg": "Аҳлиддини Тоҳир",
      "ru": "Аҳлиддини Тоҳир",
@@ -11690,7 +11690,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-71",
+    "id": "press-klub-2019-11-02-0073",
     "title": {
      "tg": "Нур Табаров",
      "ru": "Нур Табаров",
@@ -11708,7 +11708,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-72",
+    "id": "press-klub-2019-11-16-0074",
     "title": {
      "tg": "Ҷумъа Қудус",
      "ru": "Ҷумъа Қудус",
@@ -11726,7 +11726,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-73",
+    "id": "press-klub-2019-11-23-0075",
     "title": {
      "tg": "Фахриддини Холбек",
      "ru": "Фахриддини Холбек",
@@ -11744,7 +11744,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-74",
+    "id": "press-klub-2019-11-29-0076",
     "title": {
      "tg": "Зайниддин Орифӣ",
      "ru": "Зайниддин Орифӣ",
@@ -11762,7 +11762,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-75",
+    "id": "press-klub-2019-12-21-0077",
     "title": {
      "tg": "Наргис Раҳматшоева",
      "ru": "Наргис Раҳматшоева",
@@ -11780,7 +11780,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-76",
+    "id": "press-klub-2019-12-28-0078",
     "title": {
      "tg": "Ҷонибек Асрориён",
      "ru": "Ҷонибек Асрориён",
@@ -11799,7 +11799,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-77",
+    "id": "press-klub-2020-01-11-0079",
     "title": {
      "tg": "Рустами Ваҳҳоб",
      "ru": "Рустами Ваҳҳоб",
@@ -11817,7 +11817,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-78",
+    "id": "press-klub-2020-01-31-0080",
     "title": {
      "tg": "Шуҳрат Давлатшоев",
      "ru": "Шуҳрат Давлатшоев",
@@ -11835,7 +11835,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-79",
+    "id": "press-klub-2020-02-22-0081",
     "title": {
      "tg": "Фурқат Саидов",
      "ru": "Фурқат Саидов",
@@ -11853,7 +11853,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-80",
+    "id": "press-klub-2020-02-28-0082",
     "title": {
      "tg": "Зайнуриддин Заҳайризода",
      "ru": "Зайнуриддин Заҳайризода",
@@ -11871,7 +11871,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-81",
+    "id": "press-klub-2020-03-07-0083",
     "title": {
      "tg": "Ибодулло Одинаи Мафтун",
      "ru": "Ибодулло Одинаи Мафтун",
@@ -11889,7 +11889,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-82",
+    "id": "press-klub-2020-03-14-0084",
     "title": {
      "tg": "Убайдулло Раҷабов",
      "ru": "Убайдулло Раҷабов",
@@ -11908,7 +11908,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-83",
+    "id": "press-klub-2020-03-28-0085",
     "title": {
      "tg": "Илҳом Маҳкамов",
      "ru": "Илҳом Маҳкамов",
@@ -11926,7 +11926,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-84",
+    "id": "press-klub-2020-04-11-0086",
     "title": {
      "tg": "Саидабону Раҳимова",
      "ru": "Саидабону Раҳимова",
@@ -11944,7 +11944,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-85",
+    "id": "press-klub-2020-04-18-0087",
     "title": {
      "tg": "Рафоат Абдусаломова",
      "ru": "Рафоат Абдусаломова",
@@ -11962,7 +11962,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-86",
+    "id": "press-klub-2020-04-18-0088",
     "title": {
      "tg": "Таҳмина Раҷабова",
      "ru": "Таҳмина Раҷабова",
@@ -11980,7 +11980,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-87",
+    "id": "press-klub-2020-04-25-0089",
     "title": {
      "tg": "Завқибек Саидаминӣ",
      "ru": "Завқибек Саидаминӣ",
@@ -11998,7 +11998,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-88",
+    "id": "press-klub-2020-04-25-0090",
     "title": {
      "tg": "Иброҳим Усмонов",
      "ru": "Иброҳим Усмонов",
@@ -12016,7 +12016,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-89",
+    "id": "press-klub-2020-05-02-0091",
     "title": {
      "tg": "Парвона Аҳрорӣ",
      "ru": "Парвона Аҳрорӣ",
@@ -12034,7 +12034,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-90",
+    "id": "press-klub-2020-05-30-0092",
     "title": {
      "tg": "Субҳон Ҷалилов",
      "ru": "Субҳон Ҷалилов",
@@ -12053,7 +12053,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-91",
+    "id": "press-klub-2020-06-12-0093",
     "title": {
      "tg": "Бобоҷони Шафеъ",
      "ru": "Бобоҷони Шафеъ",
@@ -12071,7 +12071,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-92",
+    "id": "press-klub-2020-06-19-0095",
     "title": {
      "tg": "Ато Ҳамдам",
      "ru": "Ато Ҳамдам",
@@ -12089,7 +12089,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-93",
+    "id": "press-klub-2020-06-27-0096",
     "title": {
      "tg": "Ҷамила Ҳусейнова",
      "ru": "Ҷамила Ҳусейнова",
@@ -12107,7 +12107,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-94",
+    "id": "press-klub-2020-07-04-0097",
     "title": {
      "tg": "Нуралӣ Хоркашев",
      "ru": "Нуралӣ Хоркашев",
@@ -12125,7 +12125,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-95",
+    "id": "press-klub-2020-07-10-0098",
     "title": {
      "tg": "Нурулло Исобоев",
      "ru": "Нурулло Исобоев",
@@ -12143,7 +12143,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-96",
+    "id": "press-klub-2020-07-18-0099",
     "title": {
      "tg": "Тоҷинисои Азиз",
      "ru": "Тоҷинисои Азиз",
@@ -12161,7 +12161,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-97",
+    "id": "press-klub-2020-07-24-0100",
     "title": {
      "tg": "Абдурауф Муродӣ",
      "ru": "Абдурауф Муродӣ",
@@ -12179,7 +12179,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-98",
+    "id": "press-klub-2020-08-22-0101",
     "title": {
      "tg": "Сангин Гулов",
      "ru": "Сангин Гулов",
@@ -12197,7 +12197,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-99",
+    "id": "press-klub-2020-08-29-0102",
     "title": {
      "tg": "Эмомалӣ Тоҳиров",
      "ru": "Эмомалӣ Тоҳиров",
@@ -12215,7 +12215,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-100",
+    "id": "press-klub-2020-09-05-0103",
     "title": {
      "tg": "Хуршед Назаров",
      "ru": "Хуршед Назаров",
@@ -12233,7 +12233,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-101",
+    "id": "press-klub-2020-09-12-0104",
     "title": {
      "tg": "Раҳматуллои Шералӣ",
      "ru": "Раҳматуллои Шералӣ",
@@ -12251,7 +12251,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-102",
+    "id": "press-klub-2020-09-26-0105",
     "title": {
      "tg": "Қутбиддин Мухторӣ",
      "ru": "Қутбиддин Мухторӣ",
@@ -12269,7 +12269,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-103",
+    "id": "press-klub-2020-10-03-0106",
     "title": {
      "tg": "Саъди Маҳдӣ",
      "ru": "Саъди Маҳдӣ",
@@ -12288,7 +12288,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-104",
+    "id": "press-klub-2020-10-16-0107",
     "title": {
      "tg": "Абдумалик Қодиров",
      "ru": "Абдумалик Қодиров",
@@ -12306,7 +12306,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-105",
+    "id": "press-klub-2020-10-17-0108",
     "title": {
      "tg": "Ёқубҷон Абдуманонзода",
      "ru": "Ёқубҷон Абдуманонзода",
@@ -12324,7 +12324,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-106",
+    "id": "press-klub-2020-10-23-0109",
     "title": {
      "tg": "Абдуқаюм Қаюмзод",
      "ru": "Абдуқаюм Қаюмзод",
@@ -12342,7 +12342,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-107",
+    "id": "press-klub-2020-10-31-0110",
     "title": {
      "tg": "Олга Тутубалина",
      "ru": "Олга Тутубалина",
@@ -12360,7 +12360,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-108",
+    "id": "press-klub-2020-11-07-0111",
     "title": {
      "tg": "Раҳматулло Камолов",
      "ru": "Раҳматулло Камолов",
@@ -12378,7 +12378,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-109",
+    "id": "press-klub-2020-11-27-0112",
     "title": {
      "tg": "Бобоҷон Икромов",
      "ru": "Бобоҷон Икромов",
@@ -12396,7 +12396,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-110",
+    "id": "press-klub-2020-12-05-0113",
     "title": {
      "tg": "Аъзам Акбаров",
      "ru": "Аъзам Акбаров",
@@ -12414,7 +12414,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-111",
+    "id": "press-klub-2020-12-19-0114",
     "title": {
      "tg": "Хуршед Улмасов",
      "ru": "Хуршед Улмасов",
@@ -12433,7 +12433,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-112",
+    "id": "press-klub-2021-01-02-0115",
     "title": {
      "tg": "Абдураҳмон Пулотов",
      "ru": "Абдураҳмон Пулотов",
@@ -12451,7 +12451,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-113",
+    "id": "press-klub-2021-01-09-0116",
     "title": {
      "tg": "Ҷони Сафарзод",
      "ru": "Ҷони Сафарзод",
@@ -12469,7 +12469,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-114",
+    "id": "press-klub-2021-01-16-0117",
     "title": {
      "tg": "Нозир Ёдгорӣ",
      "ru": "Нозир Ёдгорӣ",
@@ -12487,7 +12487,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-115",
+    "id": "press-klub-2021-01-23-0118",
     "title": {
      "tg": "Зиё Абдулло",
      "ru": "Зиё Абдулло",
@@ -12505,7 +12505,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-116",
+    "id": "press-klub-2021-02-06-0119",
     "title": {
      "tg": "Мардони Муҳаммад",
      "ru": "Мардони Муҳаммад",
@@ -12524,7 +12524,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-117",
+    "id": "press-klub-2021-02-13-0120",
     "title": {
      "tg": "Фируза Сатторӣ",
      "ru": "Фируза Сатторӣ",
@@ -12542,7 +12542,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-118",
+    "id": "press-klub-2021-03-06-0121",
     "title": {
      "tg": "Насиба Гулямова",
      "ru": "Насиба Гулямова",
@@ -12560,7 +12560,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-119",
+    "id": "press-klub-2021-03-13-0122",
     "title": {
      "tg": "Гулчеҳра Фозилова",
      "ru": "Гулчеҳра Фозилова",
@@ -12578,7 +12578,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-120",
+    "id": "press-klub-2021-03-20-0123",
     "title": {
      "tg": "Наби Юсуф",
      "ru": "Наби Юсуф",
@@ -12596,7 +12596,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-121",
+    "id": "press-klub-2021-04-03-0124",
     "title": {
      "tg": "Рустами Раҳматулло",
      "ru": "Рустами Раҳматулло",
@@ -12614,7 +12614,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-122",
+    "id": "press-klub-2021-05-15-0125",
     "title": {
      "tg": "Муҳайё Нозимова",
      "ru": "Муҳайё Нозимова",
@@ -12632,7 +12632,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-123",
+    "id": "press-klub-2021-05-29-0126",
     "title": {
      "tg": "Фаррух Зиёзода",
      "ru": "Фаррух Зиёзода",
@@ -12650,7 +12650,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-124",
+    "id": "press-klub-2021-06-12-0127",
     "title": {
      "tg": "Парда Ҳабиб",
      "ru": "Парда Ҳабиб",
@@ -12668,7 +12668,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-125",
+    "id": "press-klub-2021-06-19-0128",
     "title": {
      "tg": "Фирузаи Саид",
      "ru": "Фирузаи Саид",
@@ -12686,7 +12686,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-126",
+    "id": "press-klub-2021-06-26-0129",
     "title": {
      "tg": "Маҳмадулло Табарӣ",
      "ru": "Маҳмадулло Табарӣ",
@@ -12704,7 +12704,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-127",
+    "id": "press-klub-2021-06-28-0130",
     "title": {
      "tg": "Хилватшоҳи Маҳмуд",
      "ru": "Хилватшоҳи Маҳмуд",
@@ -12722,7 +12722,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-128",
+    "id": "press-klub-2021-07-10-0131",
     "title": {
      "tg": "Зиёвиддин Нурзод",
      "ru": "Зиёвиддин Нурзод",
@@ -12740,7 +12740,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-129",
+    "id": "press-klub-2021-07-17-0132",
     "title": {
      "tg": "Қурбоналӣ Раҳмонзода",
      "ru": "Қурбоналӣ Раҳмонзода",
@@ -12758,7 +12758,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-130",
+    "id": "press-klub-2021-07-17-0133",
     "title": {
      "tg": "Ҳотами Ҳомид",
      "ru": "Ҳотами Ҳомид",
@@ -12776,7 +12776,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-131",
+    "id": "press-klub-2021-08-07-0134",
     "title": {
      "tg": "Абдураҳмон Раҳмонов",
      "ru": "Абдураҳмон Раҳмонов",
@@ -12794,7 +12794,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-132",
+    "id": "press-klub-2021-09-13-0135",
     "title": {
      "tg": "Абдуқодири Рустам",
      "ru": "Абдуқодири Рустам",
@@ -12812,7 +12812,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-133",
+    "id": "press-klub-2021-09-25-0136",
     "title": {
      "tg": "Амир Исаев",
      "ru": "Амир Исаев",
@@ -12830,7 +12830,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-134",
+    "id": "press-klub-2021-10-02-0137",
     "title": {
      "tg": "Субҳон Аъзамзод",
      "ru": "Субҳон Аъзамзод",
@@ -12848,7 +12848,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-135",
+    "id": "press-klub-2021-10-12-0138",
     "title": {
      "tg": "Саидэҳсон Ҷалолиён",
      "ru": "Саидэҳсон Ҷалолиён",
@@ -12866,7 +12866,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-136",
+    "id": "press-klub-2021-11-15-0139",
     "title": {
      "tg": "Осим Орифпур",
      "ru": "Осим Орифпур",
@@ -12885,7 +12885,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-137",
+    "id": "press-klub-2021-11-23-0140",
     "title": {
      "tg": "Заринаи Хушвахт",
      "ru": "Заринаи Хушвахт",
@@ -12903,7 +12903,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-138",
+    "id": "press-klub-2021-12-27-0141",
     "title": {
      "tg": "Шамсулло Фозилов",
      "ru": "Шамсулло Фозилов",
@@ -12922,7 +12922,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-139",
+    "id": "press-klub-2021-12-27-0142",
     "title": {
      "tg": "Зураб Кокоев",
      "ru": "Зураб Кокоев",
@@ -12941,7 +12941,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-140",
+    "id": "press-klub-2022-03-22-0143",
     "title": {
      "tg": "Баҳманёр Нодиров",
      "ru": "Баҳманёр Нодиров",
@@ -12959,7 +12959,7 @@ export const generatedWorks: Work[] = [
     }
    },
    {
-    "id": "press-klub-141",
+    "id": "press-klub-2022-04-09-0144",
     "title": {
      "tg": "Дилшод Алсамадов",
      "ru": "Дилшод Алсамадов",
@@ -13012,7 +13012,7 @@ export const generatedWorks: Work[] = [
   "sessionMin": 5,
   "chapters": [
    {
-    "id": "moliyai-man-1",
+    "id": "moliyai-man-2017-11-14-0001",
     "title": {
      "tg": "Молияи ман 1",
      "ru": "Молияи ман 1",
@@ -13023,7 +13023,7 @@ export const generatedWorks: Work[] = [
     "date": "2017-11-14"
    },
    {
-    "id": "moliyai-man-2",
+    "id": "moliyai-man-2017-11-15-0002",
     "title": {
      "tg": "Молияи ман 2",
      "ru": "Молияи ман 2",
@@ -13034,7 +13034,7 @@ export const generatedWorks: Work[] = [
     "date": "2017-11-15"
    },
    {
-    "id": "moliyai-man-3",
+    "id": "moliyai-man-2017-11-16-0003",
     "title": {
      "tg": "Молияи ман 3",
      "ru": "Молияи ман 3",
@@ -13045,7 +13045,7 @@ export const generatedWorks: Work[] = [
     "date": "2017-11-16"
    },
    {
-    "id": "moliyai-man-4",
+    "id": "moliyai-man-2017-11-16-0004",
     "title": {
      "tg": "Молияи ман 6",
      "ru": "Молияи ман 6",
@@ -13056,7 +13056,7 @@ export const generatedWorks: Work[] = [
     "date": "2017-11-16"
    },
    {
-    "id": "moliyai-man-5",
+    "id": "moliyai-man-2017-11-17-0005",
     "title": {
      "tg": "Молияи ман 4",
      "ru": "Молияи ман 4",
@@ -13067,7 +13067,7 @@ export const generatedWorks: Work[] = [
     "date": "2017-11-17"
    },
    {
-    "id": "moliyai-man-6",
+    "id": "moliyai-man-2017-11-17-0006",
     "title": {
      "tg": "Молияи ман 7",
      "ru": "Молияи ман 7",
@@ -13078,7 +13078,7 @@ export const generatedWorks: Work[] = [
     "date": "2017-11-17"
    },
    {
-    "id": "moliyai-man-7",
+    "id": "moliyai-man-2017-11-18-0007",
     "title": {
      "tg": "Молияи ман 8",
      "ru": "Молияи ман 8",
@@ -13089,7 +13089,7 @@ export const generatedWorks: Work[] = [
     "date": "2017-11-18"
    },
    {
-    "id": "moliyai-man-8",
+    "id": "moliyai-man-2017-11-18-0008",
     "title": {
      "tg": "Молияи ман 9",
      "ru": "Молияи ман 9",
@@ -13100,7 +13100,7 @@ export const generatedWorks: Work[] = [
     "date": "2017-11-18"
    },
    {
-    "id": "moliyai-man-9",
+    "id": "moliyai-man-2017-11-19-0009",
     "title": {
      "tg": "Молияи ман 10",
      "ru": "Молияи ман 10",
@@ -13111,7 +13111,7 @@ export const generatedWorks: Work[] = [
     "date": "2017-11-19"
    },
    {
-    "id": "moliyai-man-10",
+    "id": "moliyai-man-2017-11-20-0010",
     "title": {
      "tg": "Молияи ман 11",
      "ru": "Молияи ман 11",
@@ -13122,7 +13122,7 @@ export const generatedWorks: Work[] = [
     "date": "2017-11-20"
    },
    {
-    "id": "moliyai-man-11",
+    "id": "moliyai-man-2017-11-21-0011",
     "title": {
      "tg": "Молияи ман 12",
      "ru": "Молияи ман 12",
@@ -13133,7 +13133,7 @@ export const generatedWorks: Work[] = [
     "date": "2017-11-21"
    },
    {
-    "id": "moliyai-man-12",
+    "id": "moliyai-man-2018-01-01-0012",
     "title": {
      "tg": "Молияи ман 15",
      "ru": "Молияи ман 15",
@@ -13144,7 +13144,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-01-01"
    },
    {
-    "id": "moliyai-man-13",
+    "id": "moliyai-man-2018-01-02-0013",
     "title": {
      "tg": "Молияи ман 16",
      "ru": "Молияи ман 16",
@@ -13155,7 +13155,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-01-02"
    },
    {
-    "id": "moliyai-man-14",
+    "id": "moliyai-man-2018-01-04-0014",
     "title": {
      "tg": "Молияи ман 18",
      "ru": "Молияи ман 18",
@@ -13166,7 +13166,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-01-04"
    },
    {
-    "id": "moliyai-man-15",
+    "id": "moliyai-man-2018-02-01-0015",
     "title": {
      "tg": "Молияи ман 18",
      "ru": "Молияи ман 18",
@@ -13177,7 +13177,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-02-01"
    },
    {
-    "id": "moliyai-man-16",
+    "id": "moliyai-man-2018-02-02-0016",
     "title": {
      "tg": "Молияи ман 19",
      "ru": "Молияи ман 19",
@@ -13188,7 +13188,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-02-02"
    },
    {
-    "id": "moliyai-man-17",
+    "id": "moliyai-man-2018-02-03-0017",
     "title": {
      "tg": "Молияи ман 20",
      "ru": "Молияи ман 20",
@@ -13199,7 +13199,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-02-03"
    },
    {
-    "id": "moliyai-man-18",
+    "id": "moliyai-man-2018-02-04-0018",
     "title": {
      "tg": "Молияи ман 21",
      "ru": "Молияи ман 21",
@@ -13210,7 +13210,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-02-04"
    },
    {
-    "id": "moliyai-man-19",
+    "id": "moliyai-man-2018-02-05-0019",
     "title": {
      "tg": "Молияи ман 22",
      "ru": "Молияи ман 22",
@@ -13221,7 +13221,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-02-05"
    },
    {
-    "id": "moliyai-man-20",
+    "id": "moliyai-man-2018-02-07-0020",
     "title": {
      "tg": "Молияи ман 23",
      "ru": "Молияи ман 23",
@@ -13232,7 +13232,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-02-07"
    },
    {
-    "id": "moliyai-man-21",
+    "id": "moliyai-man-2018-02-08-0021",
     "title": {
      "tg": "Молияи ман 24",
      "ru": "Молияи ман 24",
@@ -13243,7 +13243,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-02-08"
    },
    {
-    "id": "moliyai-man-22",
+    "id": "moliyai-man-2018-02-08-0022",
     "title": {
      "tg": "Молияи ман 25",
      "ru": "Молияи ман 25",
@@ -13254,7 +13254,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-02-08"
    },
    {
-    "id": "moliyai-man-23",
+    "id": "moliyai-man-2018-02-09-0023",
     "title": {
      "tg": "Молияи ман 26",
      "ru": "Молияи ман 26",
@@ -13265,7 +13265,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-02-09"
    },
    {
-    "id": "moliyai-man-24",
+    "id": "moliyai-man-2018-02-10-0024",
     "title": {
      "tg": "Молияи ман 27",
      "ru": "Молияи ман 27",
@@ -13276,7 +13276,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-02-10"
    },
    {
-    "id": "moliyai-man-25",
+    "id": "moliyai-man-2018-02-11-0025",
     "title": {
      "tg": "Молияи ман 28",
      "ru": "Молияи ман 28",
@@ -13287,7 +13287,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-02-11"
    },
    {
-    "id": "moliyai-man-26",
+    "id": "moliyai-man-2018-02-14-0026",
     "title": {
      "tg": "Молияи ман 31",
      "ru": "Молияи ман 31",
@@ -13298,7 +13298,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-02-14"
    },
    {
-    "id": "moliyai-man-27",
+    "id": "moliyai-man-2018-02-15-0027",
     "title": {
      "tg": "Молияи ман 32",
      "ru": "Молияи ман 32",
@@ -13309,7 +13309,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-02-15"
    },
    {
-    "id": "moliyai-man-28",
+    "id": "moliyai-man-2018-02-17-0028",
     "title": {
      "tg": "Молияи ман 34",
      "ru": "Молияи ман 34",
@@ -13320,7 +13320,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-02-17"
    },
    {
-    "id": "moliyai-man-29",
+    "id": "moliyai-man-2018-02-18-0029",
     "title": {
      "tg": "Молияи ман 35",
      "ru": "Молияи ман 35",
@@ -13331,7 +13331,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-02-18"
    },
    {
-    "id": "moliyai-man-30",
+    "id": "moliyai-man-2018-02-20-0030",
     "title": {
      "tg": "Молияи ман 36",
      "ru": "Молияи ман 36",
@@ -13342,7 +13342,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-02-20"
    },
    {
-    "id": "moliyai-man-31",
+    "id": "moliyai-man-2018-02-21-0031",
     "title": {
      "tg": "Молияи ман 37",
      "ru": "Молияи ман 37",
@@ -13353,7 +13353,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-02-21"
    },
    {
-    "id": "moliyai-man-32",
+    "id": "moliyai-man-2018-02-22-0032",
     "title": {
      "tg": "Молияи ман 38",
      "ru": "Молияи ман 38",
@@ -13364,7 +13364,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-02-22"
    },
    {
-    "id": "moliyai-man-33",
+    "id": "moliyai-man-2018-02-23-0033",
     "title": {
      "tg": "Молияи ман 39",
      "ru": "Молияи ман 39",
@@ -13375,7 +13375,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-02-23"
    },
    {
-    "id": "moliyai-man-34",
+    "id": "moliyai-man-2018-02-25-0034",
     "title": {
      "tg": "Молияи ман 40",
      "ru": "Молияи ман 40",
@@ -13386,7 +13386,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-02-25"
    },
    {
-    "id": "moliyai-man-35",
+    "id": "moliyai-man-2018-03-01-0035",
     "title": {
      "tg": "Молияи ман 41",
      "ru": "Молияи ман 41",
@@ -13397,7 +13397,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-01"
    },
    {
-    "id": "moliyai-man-36",
+    "id": "moliyai-man-2018-03-02-0036",
     "title": {
      "tg": "Молияи ман 42",
      "ru": "Молияи ман 42",
@@ -13408,7 +13408,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-02"
    },
    {
-    "id": "moliyai-man-37",
+    "id": "moliyai-man-2018-03-03-0037",
     "title": {
      "tg": "Молияи ман 43",
      "ru": "Молияи ман 43",
@@ -13419,7 +13419,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-03"
    },
    {
-    "id": "moliyai-man-38",
+    "id": "moliyai-man-2018-03-04-0038",
     "title": {
      "tg": "Молияи ман 44",
      "ru": "Молияи ман 44",
@@ -13430,7 +13430,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-04"
    },
    {
-    "id": "moliyai-man-39",
+    "id": "moliyai-man-2018-03-05-0039",
     "title": {
      "tg": "Молияи ман 45",
      "ru": "Молияи ман 45",
@@ -13441,7 +13441,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-05"
    },
    {
-    "id": "moliyai-man-40",
+    "id": "moliyai-man-2018-03-05-0040",
     "title": {
      "tg": "Молияи ман 46",
      "ru": "Молияи ман 46",
@@ -13452,7 +13452,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-05"
    },
    {
-    "id": "moliyai-man-41",
+    "id": "moliyai-man-2018-03-09-0041",
     "title": {
      "tg": "Молияи ман 47",
      "ru": "Молияи ман 47",
@@ -13463,7 +13463,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-09"
    },
    {
-    "id": "moliyai-man-42",
+    "id": "moliyai-man-2018-03-10-0042",
     "title": {
      "tg": "Молияи ман 48",
      "ru": "Молияи ман 48",
@@ -13474,7 +13474,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-10"
    },
    {
-    "id": "moliyai-man-43",
+    "id": "moliyai-man-2018-03-12-0043",
     "title": {
      "tg": "Молияи ман 49",
      "ru": "Молияи ман 49",
@@ -13485,7 +13485,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-12"
    },
    {
-    "id": "moliyai-man-44",
+    "id": "moliyai-man-2018-03-14-0044",
     "title": {
      "tg": "Молияи ман 50",
      "ru": "Молияи ман 50",
@@ -13496,7 +13496,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-14"
    },
    {
-    "id": "moliyai-man-45",
+    "id": "moliyai-man-2018-03-15-0045",
     "title": {
      "tg": "Молияи ман 51",
      "ru": "Молияи ман 51",
@@ -13507,7 +13507,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-15"
    },
    {
-    "id": "moliyai-man-46",
+    "id": "moliyai-man-2018-03-15-0046",
     "title": {
      "tg": "Молияи ман 52",
      "ru": "Молияи ман 52",
@@ -13518,7 +13518,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-15"
    },
    {
-    "id": "moliyai-man-47",
+    "id": "moliyai-man-2018-03-16-0047",
     "title": {
      "tg": "Молияи ман 53",
      "ru": "Молияи ман 53",
@@ -13529,7 +13529,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-16"
    },
    {
-    "id": "moliyai-man-48",
+    "id": "moliyai-man-2018-03-17-0048",
     "title": {
      "tg": "Молияи ман 54",
      "ru": "Молияи ман 54",
@@ -13540,7 +13540,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-17"
    },
    {
-    "id": "moliyai-man-49",
+    "id": "moliyai-man-2018-03-18-0049",
     "title": {
      "tg": "Молияи ман 55",
      "ru": "Молияи ман 55",
@@ -13551,7 +13551,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-18"
    },
    {
-    "id": "moliyai-man-50",
+    "id": "moliyai-man-2018-03-19-0050",
     "title": {
      "tg": "Молияи ман 56",
      "ru": "Молияи ман 56",
@@ -13562,7 +13562,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-19"
    },
    {
-    "id": "moliyai-man-51",
+    "id": "moliyai-man-2018-03-20-0051",
     "title": {
      "tg": "Молияи ман 57",
      "ru": "Молияи ман 57",
@@ -13573,7 +13573,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-20"
    },
    {
-    "id": "moliyai-man-52",
+    "id": "moliyai-man-2018-03-21-0052",
     "title": {
      "tg": "Молияи ман 58",
      "ru": "Молияи ман 58",
@@ -13584,7 +13584,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-21"
    },
    {
-    "id": "moliyai-man-53",
+    "id": "moliyai-man-2018-03-22-0053",
     "title": {
      "tg": "Молияи ман 59",
      "ru": "Молияи ман 59",
@@ -13595,7 +13595,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-22"
    },
    {
-    "id": "moliyai-man-54",
+    "id": "moliyai-man-2018-03-23-0054",
     "title": {
      "tg": "Молияи ман 60",
      "ru": "Молияи ман 60",
@@ -13606,7 +13606,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-23"
    },
    {
-    "id": "moliyai-man-55",
+    "id": "moliyai-man-2018-03-24-0055",
     "title": {
      "tg": "Молияи ман 61",
      "ru": "Молияи ман 61",
@@ -13617,7 +13617,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-24"
    },
    {
-    "id": "moliyai-man-56",
+    "id": "moliyai-man-2018-03-25-0056",
     "title": {
      "tg": "Молияи ман 62",
      "ru": "Молияи ман 62",
@@ -13628,7 +13628,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-25"
    },
    {
-    "id": "moliyai-man-57",
+    "id": "moliyai-man-2018-03-26-0057",
     "title": {
      "tg": "Молияи ман 63",
      "ru": "Молияи ман 63",
@@ -13639,7 +13639,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-26"
    },
    {
-    "id": "moliyai-man-58",
+    "id": "moliyai-man-2018-03-27-0058",
     "title": {
      "tg": "Молияи ман 64",
      "ru": "Молияи ман 64",
@@ -13650,7 +13650,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-27"
    },
    {
-    "id": "moliyai-man-59",
+    "id": "moliyai-man-2018-03-28-0059",
     "title": {
      "tg": "Молияи ман 65",
      "ru": "Молияи ман 65",
@@ -13661,7 +13661,7 @@ export const generatedWorks: Work[] = [
     "date": "2018-03-28"
    },
    {
-    "id": "moliyai-man-60",
+    "id": "moliyai-man-2019-02-13-0060",
     "title": {
      "tg": "Молияи ман 30",
      "ru": "Молияи ман 30",
@@ -13672,7 +13672,7 @@ export const generatedWorks: Work[] = [
     "date": "2019-02-13"
    },
    {
-    "id": "moliyai-man-61",
+    "id": "moliyai-man-2020-11-01-0061",
     "title": {
      "tg": "Молияи ман (1). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ",
      "ru": "Молияи ман (1). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ",
@@ -13683,7 +13683,7 @@ export const generatedWorks: Work[] = [
     "date": "2020-11-01"
    },
    {
-    "id": "moliyai-man-62",
+    "id": "moliyai-man-2020-11-02-0062",
     "title": {
      "tg": "Молияи ман (2). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ",
      "ru": "Молияи ман (2). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ",
@@ -13694,7 +13694,7 @@ export const generatedWorks: Work[] = [
     "date": "2020-11-02"
    },
    {
-    "id": "moliyai-man-63",
+    "id": "moliyai-man-2020-11-03-0063",
     "title": {
      "tg": "Молияи ман (3). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ",
      "ru": "Молияи ман (3). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ",
@@ -13705,7 +13705,7 @@ export const generatedWorks: Work[] = [
     "date": "2020-11-03"
    },
    {
-    "id": "moliyai-man-64",
+    "id": "moliyai-man-2020-11-04-0064",
     "title": {
      "tg": "Молияи ман (4). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ",
      "ru": "Молияи ман (4). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи маблағ",
@@ -13716,7 +13716,7 @@ export const generatedWorks: Work[] = [
     "date": "2020-11-04"
    },
    {
-    "id": "moliyai-man-65",
+    "id": "moliyai-man-2020-11-06-0065",
     "title": {
      "tg": "Молияи ман (6). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
      "ru": "Молияи ман (6). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
@@ -13727,7 +13727,7 @@ export const generatedWorks: Work[] = [
     "date": "2020-11-06"
    },
    {
-    "id": "moliyai-man-66",
+    "id": "moliyai-man-2020-11-07-0066",
     "title": {
      "tg": "Молияи ман (7). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
      "ru": "Молияи ман (7). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
@@ -13738,7 +13738,7 @@ export const generatedWorks: Work[] = [
     "date": "2020-11-07"
    },
    {
-    "id": "moliyai-man-67",
+    "id": "moliyai-man-2020-11-08-0067",
     "title": {
      "tg": "Молияи ман (8). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
      "ru": "Молияи ман (8). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
@@ -13749,7 +13749,7 @@ export const generatedWorks: Work[] = [
     "date": "2020-11-08"
    },
    {
-    "id": "moliyai-man-68",
+    "id": "moliyai-man-2020-11-09-0068",
     "title": {
      "tg": "Молияи ман (9). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
      "ru": "Молияи ман (9). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
@@ -13760,7 +13760,7 @@ export const generatedWorks: Work[] = [
     "date": "2020-11-09"
    },
    {
-    "id": "moliyai-man-69",
+    "id": "moliyai-man-2020-11-10-0069",
     "title": {
      "tg": "Молияи ман (10). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
      "ru": "Молияи ман (10). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
@@ -13771,7 +13771,7 @@ export const generatedWorks: Work[] = [
     "date": "2020-11-10"
    },
    {
-    "id": "moliyai-man-70",
+    "id": "moliyai-man-2020-11-11-0070",
     "title": {
      "tg": "Молияи ман (11). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
      "ru": "Молияи ман (11). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
@@ -13782,7 +13782,7 @@ export const generatedWorks: Work[] = [
     "date": "2020-11-11"
    },
    {
-    "id": "moliyai-man-71",
+    "id": "moliyai-man-2020-11-11-0071",
     "title": {
      "tg": "Молияи ман (12). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
      "ru": "Молияи ман (12). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
@@ -13793,7 +13793,7 @@ export const generatedWorks: Work[] = [
     "date": "2020-11-11"
    },
    {
-    "id": "moliyai-man-72",
+    "id": "moliyai-man-2020-11-13-0072",
     "title": {
      "tg": "Молияи ман (13). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
      "ru": "Молияи ман (13). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
@@ -13804,7 +13804,7 @@ export const generatedWorks: Work[] = [
     "date": "2020-11-13"
    },
    {
-    "id": "moliyai-man-73",
+    "id": "moliyai-man-2020-11-14-0073",
     "title": {
      "tg": "Молияи ман (14). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
      "ru": "Молияи ман (14). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
@@ -13815,7 +13815,7 @@ export const generatedWorks: Work[] = [
     "date": "2020-11-14"
    },
    {
-    "id": "moliyai-man-74",
+    "id": "moliyai-man-2020-11-15-0074",
     "title": {
      "tg": "Молияи ман (15). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
      "ru": "Молияи ман (15). Роҳу усулҳои пул ёфтан. Истифодаи имконият ва идораи сарват",
@@ -13826,7 +13826,7 @@ export const generatedWorks: Work[] = [
     "date": "2020-11-15"
    },
    {
-    "id": "moliyai-man-75",
+    "id": "moliyai-man-2021-07-14-0075",
     "title": {
      "tg": "Молияи ман 5",
      "ru": "Молияи ман 5",
@@ -13837,7 +13837,7 @@ export const generatedWorks: Work[] = [
     "date": "2021-07-14"
    },
    {
-    "id": "moliyai-man-76",
+    "id": "moliyai-man-2021-07-29-0076",
     "title": {
      "tg": "Молияи ман 17",
      "ru": "Молияи ман 17",
@@ -13848,7 +13848,7 @@ export const generatedWorks: Work[] = [
     "date": "2021-07-29"
    },
    {
-    "id": "moliyai-man-77",
+    "id": "moliyai-man-2021-08-05-0077",
     "title": {
      "tg": "Молияи ман 33",
      "ru": "Молияи ман 33",
@@ -13859,7 +13859,7 @@ export const generatedWorks: Work[] = [
     "date": "2021-08-05"
    },
    {
-    "id": "moliyai-man-78",
+    "id": "moliyai-man-2021-08-12-0078",
     "title": {
      "tg": "Молияи ман 29",
      "ru": "Молияи ман 29",
@@ -13870,7 +13870,7 @@ export const generatedWorks: Work[] = [
     "date": "2021-08-12"
    },
    {
-    "id": "moliyai-man-79",
+    "id": "moliyai-man-2021-08-21-0079",
     "title": {
      "tg": "Молияи ман 66",
      "ru": "Молияи ман 66",
@@ -13919,7 +13919,7 @@ export const generatedWorks: Work[] = [
   "sessionMin": 3,
   "chapters": [
    {
-    "id": "payrokha-1",
+    "id": "payrokha-2021-12-11-0001",
     "title": {
      "tg": "Пайроха-5-12-12-2021",
      "ru": "Пайроха-5-12-12-2021",
@@ -13930,7 +13930,7 @@ export const generatedWorks: Work[] = [
     "date": "2021-12-11"
    },
    {
-    "id": "payrokha-2",
+    "id": "payrokha-2021-12-12-0002",
     "title": {
      "tg": "Пайроха-2-12-12-2021",
      "ru": "Пайроха-2-12-12-2021",
@@ -13941,7 +13941,7 @@ export const generatedWorks: Work[] = [
     "date": "2021-12-12"
    },
    {
-    "id": "payrokha-3",
+    "id": "payrokha-2021-12-13-0003",
     "title": {
      "tg": "Пайроха-1-13-12-2021",
      "ru": "Пайроха-1-13-12-2021",
@@ -13952,7 +13952,7 @@ export const generatedWorks: Work[] = [
     "date": "2021-12-13"
    },
    {
-    "id": "payrokha-4",
+    "id": "payrokha-2021-12-13-0004",
     "title": {
      "tg": "Пайроха-3-13-12-2021",
      "ru": "Пайроха-3-13-12-2021",
@@ -13963,7 +13963,7 @@ export const generatedWorks: Work[] = [
     "date": "2021-12-13"
    },
    {
-    "id": "payrokha-5",
+    "id": "payrokha-2021-12-13-0005",
     "title": {
      "tg": "Пайроха-4-13-12-2021",
      "ru": "Пайроха-4-13-12-2021",
@@ -13974,7 +13974,7 @@ export const generatedWorks: Work[] = [
     "date": "2021-12-13"
    },
    {
-    "id": "payrokha-6",
+    "id": "payrokha-2021-12-14-0006",
     "title": {
      "tg": "Пайроха-6-14-12-2021",
      "ru": "Пайроха-6-14-12-2021",
@@ -13985,7 +13985,7 @@ export const generatedWorks: Work[] = [
     "date": "2021-12-14"
    },
    {
-    "id": "payrokha-7",
+    "id": "payrokha-2021-12-14-0007",
     "title": {
      "tg": "Пайроха-7-14-12-2021",
      "ru": "Пайроха-7-14-12-2021",
@@ -13996,7 +13996,7 @@ export const generatedWorks: Work[] = [
     "date": "2021-12-14"
    },
    {
-    "id": "payrokha-8",
+    "id": "payrokha-2021-12-14-0008",
     "title": {
      "tg": "Пайроха-8-14-12-2021",
      "ru": "Пайроха-8-14-12-2021",
@@ -14007,7 +14007,7 @@ export const generatedWorks: Work[] = [
     "date": "2021-12-14"
    },
    {
-    "id": "payrokha-9",
+    "id": "payrokha-2021-12-14-0009",
     "title": {
      "tg": "Пайроха-9-14-12-2021",
      "ru": "Пайроха-9-14-12-2021",

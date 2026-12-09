@@ -5,7 +5,7 @@
 import { useSyncExternalStore } from 'react';
 import { readSession } from '../admin/api';
 import { API_URL } from '../config';
-import { isPaidPart } from '../data/pay';
+import { isPaidPart, itemKey } from '../data/pay';
 import type { Work } from '../data/types';
 import { load, save } from './storage';
 
@@ -115,6 +115,8 @@ export async function cancelClaim(id: string) {
 export const hasAccess = () => !!state.user && state.user.accessUntil > Date.now();
 /** This title is open: subscription, or bought on its own. */
 export const ownsWork = (id: string) => hasAccess() || (state.user?.books?.[id] ?? 0) > Date.now();
+/** A book or one programme episode (see itemKey) is open. */
+export const ownsItem = (key: string) => ownsWork(key);
 
 /** Last time the listener bought this title (even if access has ended since). */
 export const lastPurchase = (id: string) => state.purchases.find((p) => p.workId === id);
@@ -123,7 +125,7 @@ export const openUntil = (id: string) => state.user?.books?.[id] ?? 0;
 
 /** This part needs a subscription the listener does not have (the admin, logged in, hears everything). */
 export function chapterLocked(work: Work, index: number) {
-  return isPaidPart(work, index) && !ownsWork(work.id) && !readSession();
+  return isPaidPart(work, index) && !ownsItem(itemKey(work, index)) && !readSession();
 }
 
 /** Player hook: called when a locked part is requested; set by the app shell. */

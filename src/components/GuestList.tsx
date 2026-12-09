@@ -1,5 +1,7 @@
 import { useMemo, useState } from 'react';
-import { LuPlay, LuSearch } from 'react-icons/lu';
+import { LuLock, LuPlay, LuSearch, LuShoppingBag } from 'react-icons/lu';
+import { itemKey, pay } from '../data/pay';
+import { chapterLocked, lastPurchase, requestLocked, useAccount } from '../lib/account';
 import { useI18n } from '../context/I18nContext';
 import { usePlayer } from '../context/PlayerContext';
 import { isPlayable } from '../data/works';
@@ -30,6 +32,7 @@ function GuestAvatar({ ch, on }: { ch: Chapter; on: boolean }) {
 export function GuestList({ work }: { work: Work }) {
   const { t, l } = useI18n();
   const player = usePlayer();
+  useAccount();
   const [q, setQ] = useState('');
   const playable = isPlayable(work);
   const current = player.isCurrent(work.id);
@@ -80,7 +83,7 @@ export function GuestList({ work }: { work: Work }) {
                 <button
                   type="button"
                   disabled={!playable}
-                  onClick={() => (on ? player.toggle() : player.play(work, i, 0))}
+                  onClick={() => (chapterLocked(work, i) ? requestLocked(work, i) : on ? player.toggle() : player.play(work, i, 0))}
                   aria-label={`${on && player.playing ? t.common.pause : t.common.play}: ${g.name}`}
                   className="group flex w-full items-center gap-4 py-3.5 text-left disabled:cursor-default"
                 >
@@ -88,9 +91,18 @@ export function GuestList({ work }: { work: Work }) {
                   <span className="min-w-0 flex-1">
                     <span className={`block truncate font-serif text-[1.1rem] leading-snug ${on ? 'text-red-soft' : 'group-hover:underline group-hover:underline-offset-4'}`}>{g.name}</span>
                     {g.role && <span className="block truncate text-[0.78rem] text-cream/60">{l(g.role)}</span>}
+                    {lastPurchase(itemKey(work, i)) && (
+                      <span className="inline-flex items-center gap-1 text-[0.72rem] text-red-soft">
+                        <LuShoppingBag size={11} aria-hidden="true" /> {t.profile.purchased}
+                      </span>
+                    )}
                     <span className="block truncate text-[0.75rem] tabular-nums text-cream/45">{meta}</span>
                   </span>
-                  {playable && (
+                  {playable && chapterLocked(work, i) ? (
+                    <span className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border border-cream/20 px-3 text-[0.75rem] text-cream/75 group-hover:border-cream group-hover:text-cream">
+                      <LuLock size={12} aria-hidden="true" /> {pay().episodePrice} {t.profile.currency}
+                    </span>
+                  ) : playable && (
                     <span className={`inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full transition-colors ${on ? 'bg-red text-paper' : 'border border-cream/20 text-cream/70 group-hover:border-cream group-hover:text-cream'}`}>
                       {on && player.playing ? <WaveBars active className="text-paper" /> : <LuPlay size={14} className="translate-x-[1px]" />}
                     </span>

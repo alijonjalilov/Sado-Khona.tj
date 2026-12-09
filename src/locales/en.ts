@@ -81,6 +81,8 @@ const en: Dict = {
     alreadyOpen: "already open",
     boughtBefore: "bought before",
     inSet: "in a set",
+    episodeOnly: "Just this guest",
+    episodeLocked: "Buy this episode to listen",
   },
   hero: {
     title: 'The World of Audio',

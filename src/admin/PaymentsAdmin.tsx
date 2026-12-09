@@ -14,8 +14,14 @@ interface P { id: string; workId?: string; workIds?: string[]; days: number; amo
 const dt = (ms?: number) => (ms ? new Date(ms).toLocaleString('ru-RU', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : '—');
 const d = (ms?: number) => (ms ? new Date(ms).toLocaleDateString('ru-RU') : '—');
 const phone = (p: string) => `+${p}`;
-const bookName = (id?: string) => (id ? workById(id)?.title.tg ?? id : '');
-const what = (x: P) => (x.workIds ? `${x.workIds.length} на выбор (${x.workIds.map(bookName).join(', ')}), ${x.days} дней` : x.workId ? `книга «${bookName(x.workId)}», ${x.days > 0 ? `${x.days} дней` : 'навсегда'}` : `все книги, ${x.days} дней`);
+const bookName = (id?: string) => {
+  if (!id) return '';
+  const [w, c] = id.split('/');
+  const work = workById(w);
+  const ch = c ? work?.chapters.find((x) => x.id === c) : undefined;
+  return ch ? `${work?.title.tg ?? w}: ${ch.title.tg}` : work?.title.tg ?? id;
+};
+const what = (x: P) => (x.workId?.includes('/') ? `выпуск «${bookName(x.workId)}», ${x.days > 0 ? `${x.days} дней` : 'навсегда'}` : x.workIds ? `${x.workIds.length} на выбор (${x.workIds.map(bookName).join(', ')}), ${x.days} дней` : x.workId ? `книга «${bookName(x.workId)}», ${x.days > 0 ? `${x.days} дней` : 'навсегда'}` : `все книги, ${x.days} дней`);
 const ownedBooks = (u: U) => Object.entries(u.books ?? {}).filter(([, until]) => until > Date.now()).map(([id]) => bookName(id));
 const hasAny = (u: U) => u.accessUntil > Date.now() || ownedBooks(u).length > 0;
 const STATUS: Record<string, string> = { pending: 'Ждёт проверки', confirmed: 'Подтверждена', rejected: 'Отклонена', cancelled: 'Отменена пользователем' };
@@ -63,8 +69,17 @@ function Settings() {
             <input className={input} type="number" min={0} max={50} value={s.freeParts} onChange={(e) => set({ freeParts: Math.max(0, Number(e.target.value) || 0) })} />
           </Field>
           <Toggle checked={s.freePodcasts} onChange={(v) => set({ freePodcasts: v })} label="Программы (Пресс-клуб и др.) бесплатно" />
+          {!s.freePodcasts && (
+            <div className="flex flex-wrap items-center gap-2 text-sm text-cream/50">
+              Один гость или выпуск программы:
+              <input className={`${input} w-24`} type="number" min={0} value={s.episodePrice} onChange={(e) => set({ episodePrice: Number(e.target.value) || 0 })} aria-label="Цена выпуска" />
+              сомони на
+              <input className={`${input} w-20`} type="number" min={1} value={s.episodeDays} onChange={(e) => set({ episodeDays: Number(e.target.value) || 0 })} aria-label="Дней доступа к выпуску" />
+              дней
+            </div>
+          )}
           <div className="rounded-lg border border-cream/10 p-4">
-            <Toggle checked={s.bookEnabled} onChange={(v) => set({ bookEnabled: v })} label="Можно купить одну книгу" />
+            <Toggle checked={s.bookEnabled} onChange={(v) => set({ bookEnabled: v })} label="Можно купить по одной (книгу или гостя)" />
             {s.bookEnabled && (
               <div className="mt-4 flex flex-wrap items-center gap-2">
                 <input className={`${input} w-28`} type="number" min={0} value={s.bookPrice} onChange={(e) => set({ bookPrice: Number(e.target.value) || 0 })} aria-label="Цена одной книги" />
@@ -323,7 +338,7 @@ export function PaymentsAdmin() {
                                   <p className="mb-1.5 text-[0.75rem] text-cream/45">Открытые книги</p>
                                   {Object.entries(u.books ?? {}).length ? (
                                     <ul className="space-y-1 text-[0.82rem]">
-                                      {Object.entries(u.books ?? {}).map(([id, until]) => (
+                                      {(Object.entries(u.books ?? {}) as [string, number][]).map(([id, until]) => (
                                         <li key={id} className={until > Date.now() ? '' : 'text-cream/35 line-through'}>
                                           {bookName(id)} <span className="text-cream/45">· {until > Date.UTC(2099, 0, 1) ? 'навсегда' : `до ${d(until)}`}</span>
                                         </li>

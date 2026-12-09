@@ -81,6 +81,8 @@ const ru: Dict = {
     alreadyOpen: "уже открыта",
     boughtBefore: "покупали раньше",
     inSet: "в наборе",
+    episodeOnly: "Только этот гость",
+    episodeLocked: "Чтобы послушать этот выпуск, купите его",
   },
   hero: {
     title: 'Истории, которые стоит услышать',

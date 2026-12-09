@@ -98,7 +98,9 @@ def main(r2_path, cat_path):
             else:
                 raw = clean(titles.get(x['guid'], {}).get('title') or x['title'])
                 t = L(raw, raw, raw)
-            ch = {'id': f'{wid}-{i}', 'title': t, 'durationSec': int(x.get('duration_sec') or 0), 'audio': x['url']}
+            # programme episodes are bought one by one, so their id must not depend on list position
+            cid = f"{wid}-{x['key'].rsplit('/', 1)[-1].rsplit('.', 1)[0]}" if kind == 'podcast' else f'{wid}-{i}'
+            ch = {'id': cid, 'title': t, 'durationSec': int(x.get('duration_sec') or 0), 'audio': x['url']}
             if kind == 'podcast':
                 ch['date'] = x['date']
             if wid in GUEST_SHOWS:

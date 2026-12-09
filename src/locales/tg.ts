@@ -95,6 +95,8 @@ const tg = {
     alreadyOpen: "аллакай кушода",
     boughtBefore: "пештар харида будед",
     inSet: "дар маҷмӯа",
+    episodeOnly: "Танҳо ин меҳмон",
+    episodeLocked: "Барои шунидани ин барнома онро харед",
   },
   hero: {
     title: 'Ҳикояҳое, ки бояд шунид',

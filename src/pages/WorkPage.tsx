@@ -39,7 +39,7 @@ export default function WorkPage({ id }: { id: string }) {
   const hasGuests = work.chapters.some((c) => c.guest);
   const settings = pay();
   const bought = lastPurchase(work.id);
-  const canBuy = settings.bookEnabled && settings.bookPrice > 0 && work.chapters.some((_, i) => chapterLocked(work, i));
+  const canBuy = work.type !== 'podcast' && settings.bookEnabled && settings.bookPrice > 0 && work.chapters.some((_, i) => chapterLocked(work, i));
   const current = player.isCurrent(work.id);
   const playing = current && player.playing;
   const pos = lib.getPosition(work.id);

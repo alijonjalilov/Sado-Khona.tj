@@ -179,6 +179,8 @@ async function checkPassword(pw, stored) {
   return crypto.timingSafeEqual(Buffer.from(again, 'hex'), Buffer.from(hex, 'hex'));
 }
 const FOREVER = Date.UTC(2100, 0, 1);
+/** A book id, or a programme episode as "work-id/episode-id". */
+const ITEM_ID = /^[a-z0-9-]{1,80}(\/[a-z0-9-]{1,80})?$/;
 const publicUser = (u) => ({ id: u.id, phone: u.phone, firstName: u.firstName, lastName: u.lastName, accessUntil: u.accessUntil || 0, books: u.books || {}, createdAt: u.createdAt });
 const userToken = (u) => sign({ sub: u.id, role: 'user', exp: Date.now() + USER_SESSION_MS });
 async function readJson(req) {
@@ -190,7 +192,7 @@ async function readJson(req) {
 }
 /** Payment settings come from the saved site content (set in the admin panel), never from the browser. */
 // Same defaults as the site (src/data/pay.ts → DEFAULT_PAY), for fields saved before they existed.
-const PAY_DEFAULTS = { bookEnabled: true, bookPrice: 25, bookDays: 30, bundleEnabled: true, bundleSize: 10, bundlePrice: 200, bundleDays: 30 };
+const PAY_DEFAULTS = { freePodcasts: false, episodePrice: 15, episodeDays: 30, bookEnabled: true, bookPrice: 25, bookDays: 30, bundleEnabled: true, bundleSize: 10, bundlePrice: 200, bundleDays: 30 };
 async function paySettings() {
   try {
     const pay = JSON.parse(await fs.readFile(CONTENT_FILE, 'utf8'))?.home?.pay;
@@ -364,15 +366,19 @@ async function handle(req, res) {
         const pay = await paySettings();
         let plan;
         if (b?.planId === 'book') {
-          // one title: price and term from the settings; days 0 = forever
+          // one item: a whole book ("work-id") or one programme episode ("work-id/episode-id");
+          // the price comes from the settings by the kind of item, never from the browser; days 0 = forever
           const workId = String(b.workId || '');
-          if (pay?.enabled && pay.bookEnabled && pay.bookPrice > 0 && /^[a-z0-9-]{1,80}$/.test(workId))
-            plan = { id: 'book', workId, days: Math.max(0, Number(pay.bookDays) || 0), price: pay.bookPrice };
+          if (pay?.enabled && pay.bookEnabled && ITEM_ID.test(workId)) {
+            const episode = workId.includes('/');
+            const price = episode ? pay.episodePrice : pay.bookPrice;
+            if (price > 0) plan = { id: 'book', workId, days: Math.max(0, Number(episode ? pay.episodeDays : pay.bookDays) || 0), price };
+          }
         } else if (b?.planId === 'bundle') {
           // a set of titles picked by the listener: up to bundleSize, fixed price and term
           const ids = [...new Set(Array.isArray(b.workIds) ? b.workIds.map(String) : [])];
           const size = Math.max(1, Number(pay?.bundleSize) || 0);
-          if (pay?.enabled && pay.bundleEnabled && pay.bundlePrice > 0 && pay.bundleDays > 0 && ids.length >= 1 && ids.length <= size && ids.every((id) => /^[a-z0-9-]{1,80}$/.test(id)))
+          if (pay?.enabled && pay.bundleEnabled && pay.bundlePrice > 0 && pay.bundleDays > 0 && ids.length >= 1 && ids.length <= size && ids.every((id) => ITEM_ID.test(id)))
             plan = { id: 'bundle', workIds: ids, days: Number(pay.bundleDays), price: pay.bundlePrice };
         } else plan = pay?.enabled && (pay.plans || []).find((x) => x.id === b?.planId && x.price > 0 && x.days > 0);
         if (!plan) return send(res, 409, { error: 'plan-unavailable' });

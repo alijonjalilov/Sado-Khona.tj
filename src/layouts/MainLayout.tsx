@@ -27,9 +27,10 @@ export function MainLayout({ children }: { children: ReactNode }) {
     };
   }, []);
   useEffect(() => {
-    onLocked((work) => {
+    onLocked((work, index) => {
       toast(t.profile.lockedToast);
-      navigate(`/profile?w=${encodeURIComponent(work.id)}`);
+      const ch = work.type === 'podcast' ? work.chapters[index]?.id : undefined;
+      navigate(`/profile?w=${encodeURIComponent(work.id)}${ch ? `&c=${encodeURIComponent(ch)}` : ''}`);
     });
   }, [t, toast]);
   const { path } = useLocation();
