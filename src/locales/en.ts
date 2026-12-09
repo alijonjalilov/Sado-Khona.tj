@@ -95,6 +95,11 @@ const en: Dict = {
     errPromoUsed: "You have already used this promo code.",
     errPromoNotFor: "This promo code is not for this purchase.",
     gotFree: "Done! Opened for free.",
+    tgLogin: "Sign in with Telegram",
+    tgWaiting: "Press Start in Telegram, then come back to this page.",
+    tgOpenAgain: "Open Telegram again",
+    or: "or",
+    tgExpired: "This took too long. Try again.",
   },
   hero: {
     title: 'The World of Audio',

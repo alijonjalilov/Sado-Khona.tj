@@ -29,6 +29,32 @@ const fakeR2 = http.createServer((req, res) => {
 });
 await new Promise((r) => fakeR2.listen(R2_PORT, r));
 
+// fake Telegram Bot API: getMe / deleteWebhook / getUpdates (serves queued updates) / sendMessage (records)
+const TG_PORT = R2_PORT + 1;
+const tgQueue = [];
+const tgSent = [];
+let tgUpdateId = 1;
+const fakeTg = http.createServer((req, res) => {
+  const chunks = [];
+  req.on('data', (c) => chunks.push(c));
+  req.on('end', async () => {
+    const method = req.url.split('/').pop();
+    const body = JSON.parse(Buffer.concat(chunks).toString() || '{}');
+    const reply = (result) => res.writeHead(200, { 'Content-Type': 'application/json' }).end(JSON.stringify({ ok: true, result }));
+    if (method === 'getMe') return reply({ username: 'sadokhona_test_bot' });
+    if (method === 'deleteWebhook') return reply(true);
+    if (method === 'sendMessage') return tgSent.push(body), reply({});
+    if (method === 'getUpdates') {
+      for (let i = 0; i < 20 && !tgQueue.length; i++) await new Promise((r) => setTimeout(r, 50));
+      return reply(tgQueue.splice(0).map((m) => ({ update_id: tgUpdateId++, message: m })));
+    }
+    reply({});
+  });
+});
+await new Promise((r) => fakeTg.listen(TG_PORT, r));
+const tgSay = (text, from = { id: 777, first_name: 'Алиҷон', last_name: 'Ҷалилов', username: 'alijon' }) =>
+  tgQueue.push({ text, from, chat: { id: from.id, type: 'private' } });
+
 const server = spawn(process.execPath, ['index.mjs'], {
   cwd: path.dirname(new URL(import.meta.url).pathname),
   env: {
@@ -36,6 +62,7 @@ const server = spawn(process.execPath, ['index.mjs'], {
     SESSION_SECRET: 'test-secret-0123456789-abcdefghij', ALLOWED_ORIGINS: ORIGIN,
     R2_ENDPOINT: `http://127.0.0.1:${R2_PORT}`, R2_ACCESS_KEY_ID: 'a'.repeat(32), R2_SECRET_ACCESS_KEY: 'b'.repeat(64),
     R2_BUCKET: 'sado-khona', R2_PUBLIC_URL: 'https://pub-test.r2.dev',
+    TELEGRAM_BOT_TOKEN: '123:test', TELEGRAM_API_BASE: `http://127.0.0.1:${TG_PORT}`, SITE_URL: 'https://example.test/site/',
   },
   stdio: ['ignore', 'pipe', 'pipe'],
 });
@@ -199,12 +226,46 @@ r = await post('/api/admin/promos/HALF50', { active: false }, token);
 r = await post('/api/user/promo', { code: 'HALF50', planId: 'book', workId: 'molkhona' }, utok);
 ok('switched-off promo → invalid', (await j(r))?.error === 'promo-invalid');
 
+// Telegram sign-in
+r = await fetch(`${base}/api/tg/config`);
+ok('telegram config: on, bot name from getMe', (await j(r))?.bot === 'sadokhona_test_bot');
+r = await fetch(`${base}/api/tg/start`, { method: 'POST' });
+const tgs = await j(r);
+ok('tg start → t.me deep link', tgs?.url === `https://t.me/sadokhona_test_bot?start=${tgs?.nonce}`);
+r = await fetch(`${base}/api/tg/status?nonce=${tgs.nonce}`);
+ok('tg status before Start → waiting', (await j(r))?.status === 'waiting');
+tgSay(`/start ${tgs.nonce}`);
+let tgDone = null;
+for (let i = 0; i < 40 && !tgDone; i++) {
+  await new Promise((res) => setTimeout(res, 100));
+  const d = await j(await fetch(`${base}/api/tg/status?nonce=${tgs.nonce}`));
+  if (d?.status === 'done') tgDone = d;
+}
+ok('tg Start → signed in, account made from Telegram name', tgDone?.token && tgDone.user.firstName === 'Алиҷон' && tgDone.user.telegram?.username === 'alijon');
+ok('bot replied with a link back to the site', tgSent.some((m) => m.chat_id === 777 && JSON.stringify(m).includes('https://example.test/site/#/profile')));
+r = await fetch(`${base}/api/tg/status?nonce=${tgs.nonce}`);
+ok('nonce works once', r.status === 410);
+r = await fetch(`${base}/api/user/me`, { headers: { Authorization: `Bearer ${tgDone.token}` } });
+ok('telegram token works for the profile', (await j(r))?.user?.id === tgDone.user.id);
+const s2 = await j(await fetch(`${base}/api/tg/start`, { method: 'POST' }));
+tgSay(`/start ${s2.nonce}`);
+let again = null;
+for (let i = 0; i < 40 && !again; i++) {
+  await new Promise((res) => setTimeout(res, 100));
+  const d = await j(await fetch(`${base}/api/tg/status?nonce=${s2.nonce}`));
+  if (d?.status === 'done') again = d;
+}
+ok('second Telegram sign-in → same account', again?.user?.id === tgDone.user.id);
+r = await post('/api/user/login', { phone: '', password: '' });
+ok('telegram account cannot be entered by empty phone/password', r.status === 401);
+
 let last;
 for (let i = 0; i < 10; i++) last = await login('admin', 'guess' + i);
 ok('rate limit after repeated wrong passwords → 429', last.status === 429);
 
 server.kill();
 fakeR2.close();
+fakeTg.close();
 await fs.rm(dataDir, { recursive: true, force: true });
 console.log(`\n${pass}/${pass + fail} passed`);
 process.exit(fail ? 1 : 0);

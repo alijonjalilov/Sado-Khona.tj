@@ -15,6 +15,8 @@ export interface AccountUser {
   firstName: string;
   lastName: string;
   accessUntil: number;
+  /** Set for accounts made through Telegram (they have no phone number). */
+  telegram?: { username: string };
   /** Titles bought one by one: work id → open until (ms). */
   books?: Record<string, number>;
 }
@@ -152,4 +154,29 @@ export function requireAccount(onBlocked: () => void): boolean {
   if (!ACCOUNTS_AVAILABLE || state.user) return true;
   onBlocked();
   return false;
+}
+
+/* ── sign-in with Telegram: the bot confirms, the site polls (see server/index.mjs) ── */
+let tgConfig: Promise<{ enabled: boolean; bot: string }> | null = null;
+export function telegramConfig() {
+  if (!API_URL) return Promise.resolve({ enabled: false, bot: '' });
+  tgConfig ??= fetch(`${API_URL}/api/tg/config`).then((r) => r.json()).catch(() => ({ enabled: false, bot: '' }));
+  return tgConfig;
+}
+export async function startTelegram(): Promise<{ nonce: string; url: string }> {
+  return call('/api/tg/start', { method: 'POST' });
+}
+/** One check: 'waiting' | 'done' (signed in) | 'expired'. */
+export async function checkTelegram(nonce: string): Promise<'waiting' | 'done' | 'expired'> {
+  try {
+    const d = await call(`/api/tg/status?nonce=${encodeURIComponent(nonce)}`);
+    if (d.status === 'done') {
+      set({ token: d.token, user: d.user, payments: [], purchases: [] });
+      await refresh();
+      return 'done';
+    }
+    return 'waiting';
+  } catch (e) {
+    return e instanceof AccountError && (e.message === 'expired' || e.message === 'not-found') ? 'expired' : 'waiting';
+  }
 }

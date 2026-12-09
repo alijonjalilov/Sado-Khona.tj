@@ -181,7 +181,7 @@ async function checkPassword(pw, stored) {
 const FOREVER = Date.UTC(2100, 0, 1);
 /** A book id, or a programme episode as "work-id/episode-id". */
 const ITEM_ID = /^[a-z0-9-]{1,80}(\/[a-z0-9-]{1,80})?$/;
-const publicUser = (u) => ({ id: u.id, phone: u.phone, firstName: u.firstName, lastName: u.lastName, accessUntil: u.accessUntil || 0, books: u.books || {}, createdAt: u.createdAt });
+const publicUser = (u) => ({ id: u.id, phone: u.phone, telegram: u.telegramId ? { username: u.telegramUsername || '' } : undefined, firstName: u.firstName, lastName: u.lastName, accessUntil: u.accessUntil || 0, books: u.books || {}, createdAt: u.createdAt });
 const userToken = (u) => sign({ sub: u.id, role: 'user', exp: Date.now() + USER_SESSION_MS });
 async function readJson(req) {
   try {
@@ -226,6 +226,82 @@ async function r2Put(key, body, contentType) {
 }
 
 const TYPES = { mp3: 'audio/mpeg', m4a: 'audio/mp4', ogg: 'audio/ogg', wav: 'audio/wav', jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp' };
+
+/* ── sign-in with Telegram (bot + deep link) ─────────────────
+ * Site → POST /api/tg/start → { nonce, url: t.me/<bot>?start=<nonce> } → the listener presses Start in Telegram
+ * → this server reads the bot's updates (long polling, no webhook to set up) and marks the nonce as signed in
+ * → the site polls GET /api/tg/status?nonce= and receives the listener's token.
+ * Needs TELEGRAM_BOT_TOKEN; SITE_URL (optional) is where the bot's "back to the site" button points. */
+const TG_API = (env.TELEGRAM_API_BASE || 'https://api.telegram.org').replace(/\/$/, '');
+const tgLogins = new Map(); // nonce → { createdAt, userId? }
+let tgBot = ''; // the bot's @username, from getMe
+async function tg(method, body) {
+  const r = await fetch(`${TG_API}/bot${env.TELEGRAM_BOT_TOKEN}/${method}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body || {}),
+  });
+  const d = await r.json().catch(() => ({}));
+  if (!d.ok) throw new Error(d.description || `telegram ${r.status}`);
+  return d.result;
+}
+const SITE_LINK = (env.SITE_URL || (ORIGINS[0] ? `${ORIGINS[0]}/Sado-Khona.tj/` : '')).replace(/\/?$/, '/');
+async function onTelegramMessage(msg) {
+  const text = String(msg?.text || '');
+  const from = msg?.from;
+  if (!from || msg.chat?.type !== 'private') return;
+  const m = text.match(/^\/start(?:\s+([a-f0-9]{24}))?/);
+  const pending = m?.[1] && tgLogins.get(m[1]);
+  if (!pending || Date.now() - pending.createdAt > 10 * 60 * 1000) {
+    await tg('sendMessage', {
+      chat_id: msg.chat.id,
+      text: 'Салом! Ин боти воридшавӣ ба SADO-KHONA аст. Барои ворид шудан дар сайт тугмаи «Ворид шудан бо Telegram»-ро пахш кунед.',
+      ...(SITE_LINK.startsWith('https://') ? { reply_markup: { inline_keyboard: [[{ text: 'Ба сайт', url: SITE_LINK }]] } } : {}),
+    }).catch(() => {});
+    return;
+  }
+  const db = await loadUsers();
+  let u = db.users.find((x) => x.telegramId === from.id);
+  if (!u) {
+    u = {
+      id: crypto.randomBytes(8).toString('hex'), phone: '', telegramId: from.id, telegramUsername: from.username || '',
+      firstName: cleanName(from.first_name) || 'Telegram', lastName: cleanName(from.last_name), password: '', createdAt: Date.now(), accessUntil: 0,
+    };
+    db.users.push(u);
+  } else if (from.username) u.telegramUsername = from.username;
+  await saveUsers();
+  pending.userId = u.id;
+  await tg('sendMessage', {
+    chat_id: msg.chat.id,
+    text: `✅ ${u.firstName}, шумо ворид шудед. Ба сайт баргардед — он аллакай шуморо мешиносад.`,
+    ...(SITE_LINK.startsWith('https://') ? { reply_markup: { inline_keyboard: [[{ text: 'Ба сайт баргаштан', url: `${SITE_LINK}#/profile` }]] } } : {}),
+  }).catch(() => {});
+}
+async function pollTelegram() {
+  if (!env.TELEGRAM_BOT_TOKEN) return;
+  try {
+    tgBot = (await tg('getMe')).username;
+    await tg('deleteWebhook', {}); // getUpdates does not work while a webhook is set
+    console.log(`Telegram sign-in: @${tgBot}`);
+  } catch (e) {
+    console.error('Telegram bot token does not work:', e.message);
+    return;
+  }
+  let offset = 0;
+  for (;;) {
+    try {
+      const updates = await tg('getUpdates', { offset, timeout: 25, allowed_updates: ['message'] });
+      for (const up of updates) {
+        offset = up.update_id + 1;
+        await onTelegramMessage(up.message).catch((e) => console.error('telegram message:', e.message));
+      }
+    } catch (e) {
+      console.error('telegram poll:', e.message);
+      await new Promise((r) => setTimeout(r, 5000));
+    }
+    for (const [k, v] of tgLogins) if (Date.now() - v.createdAt > 15 * 60 * 1000) tgLogins.delete(k);
+  }
+}
 
 /* ── purchases: what a claim buys, and promo codes ─────────── */
 /** Plan for a purchase request; price and term come from the saved settings only. */
@@ -355,6 +431,28 @@ async function handle(req, res) {
   }
 
   /* ── listener accounts ── */
+  /* ── Telegram sign-in ── */
+  if (url.pathname === '/api/tg/config' && req.method === 'GET') return send(res, 200, { enabled: !!(env.TELEGRAM_BOT_TOKEN && tgBot && env.SESSION_SECRET), bot: tgBot });
+  if (url.pathname === '/api/tg/start' && req.method === 'POST') {
+    if (!env.TELEGRAM_BOT_TOKEN || !tgBot || !env.SESSION_SECRET) return send(res, 503, { error: 'not-configured' });
+    if (limited(`tg:${clientIp(req)}`, 30)) return send(res, 429, { error: 'too-many-attempts' });
+    attempts.get(`tg:${clientIp(req)}`).push(Date.now());
+    const nonce = crypto.randomBytes(12).toString('hex');
+    tgLogins.set(nonce, { createdAt: Date.now() });
+    return send(res, 200, { nonce, url: `https://t.me/${tgBot}?start=${nonce}`, bot: tgBot });
+  }
+  if (url.pathname === '/api/tg/status' && req.method === 'GET') {
+    const nonce = url.searchParams.get('nonce') || '';
+    const p = tgLogins.get(nonce);
+    if (!p || Date.now() - p.createdAt > 10 * 60 * 1000) return send(res, 410, { error: 'expired' });
+    if (!p.userId) return send(res, 200, { status: 'waiting' });
+    const db = await loadUsers();
+    const u = db.users.find((x) => x.id === p.userId);
+    tgLogins.delete(nonce); // one use
+    if (!u) return send(res, 410, { error: 'expired' });
+    return send(res, 200, { status: 'done', token: userToken(u), user: publicUser(u) });
+  }
+
   if (url.pathname.startsWith('/api/user/') || url.pathname.startsWith('/api/admin/')) {
     if (!env.SESSION_SECRET) return send(res, 503, { error: 'not-configured' });
     const db = await loadUsers();
@@ -384,8 +482,8 @@ async function handle(req, res) {
       const phone = normPhone(b.phone);
       const key = `user:${ip}:${phone}`;
       if (limited(key)) return send(res, 429, { error: 'too-many-attempts' });
-      const u = db.users.find((x) => x.phone === phone);
-      if (!u || !(await checkPassword(b.password, u.password))) {
+      const u = phone ? db.users.find((x) => x.phone === phone) : null;
+      if (!u || !u.password || !(await checkPassword(b.password, u.password))) {
         attempts.get(key).push(Date.now());
         return send(res, 401, { error: 'bad-credentials' });
       }
@@ -440,7 +538,7 @@ async function handle(req, res) {
         const x = {
           id: crypto.randomBytes(6).toString('hex'), userId: u.id, planId: plan.id, ...(plan.workId ? { workId: plan.workId } : {}), ...(plan.workIds ? { workIds: plan.workIds } : {}),
           days: plan.days, amount: price, ...(promo ? { promo: promo.code, fullPrice: plan.price } : {}),
-          comment: `${u.firstName} ${u.lastName}`, status: 'pending', createdAt: Date.now(),
+          comment: `${u.firstName} ${u.lastName}`.trim(), status: 'pending', createdAt: Date.now(),
         };
         if (promo) promo.uses.push({ userId: u.id, paymentId: x.id, at: Date.now() });
         if (price === 0) {
@@ -570,4 +668,7 @@ http
       if (!res.headersSent) send(res, e.status || 500, { error: e.status === 413 ? 'too-large' : 'server-error' });
     });
   })
-  .listen(PORT, () => console.log(`SADO-KHONA API on :${PORT}`));
+  .listen(PORT, () => {
+    console.log(`SADO-KHONA API on :${PORT}`);
+    void pollTelegram();
+  });

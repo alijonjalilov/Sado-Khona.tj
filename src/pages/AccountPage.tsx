@@ -6,7 +6,7 @@ import { isPaidPart, itemDays, itemOf, itemPrice, pay } from '../data/pay';
 import { workById, works } from '../data/works';
 import { normalize } from '../lib/format';
 import {
-  ACCOUNTS_AVAILABLE, AccountError, cancelClaim, claimPayment, previewPromo, type PromoPreview, hasAccess, lastPurchase, login, logout, openUntil, ownsItem, refresh, register, useAccount,
+  ACCOUNTS_AVAILABLE, AccountError, cancelClaim, checkTelegram, claimPayment, startTelegram, telegramConfig, previewPromo, type PromoPreview, hasAccess, lastPurchase, login, logout, openUntil, ownsItem, refresh, register, useAccount,
 } from '../lib/account';
 import { fill } from '../lib/format';
 import { useMeta } from '../hooks/useMeta';
@@ -38,6 +38,97 @@ function useErr() {
       } as Record<string, string>
     )[code] ?? p.errGeneric;
   };
+}
+
+/** "Sign in with Telegram": the link is ready before the tap (no pop-up blockers), then the page waits for the bot. */
+function TelegramLogin() {
+  const { t } = useI18n();
+  const p = t.profile;
+  const [on, setOn] = useState(false);
+  const [link, setLink] = useState<{ nonce: string; url: string; at: number } | null>(null);
+  const [waiting, setWaiting] = useState(false);
+  const [err, setErr] = useState('');
+  const prepare = async () => {
+    try {
+      const d = await startTelegram();
+      setLink({ ...d, at: Date.now() });
+    } catch {
+      setOn(false);
+    }
+  };
+  useEffect(() => {
+    void telegramConfig().then((c) => {
+      setOn(c.enabled);
+      if (c.enabled) void prepare();
+    });
+  }, []);
+  // a link lives 10 minutes: renew it quietly before it runs out
+  useEffect(() => {
+    if (!link || waiting) return;
+    const id = window.setTimeout(prepare, 8 * 60 * 1000);
+    return () => window.clearTimeout(id);
+  }, [link, waiting]);
+  // after the tap: ask the server every 2 s, and at once when the listener comes back to this tab
+  useEffect(() => {
+    if (!waiting || !link) return;
+    let stop = false;
+    const check = async () => {
+      const r = await checkTelegram(link.nonce);
+      if (stop) return;
+      if (r === 'expired') {
+        setWaiting(false);
+        setErr(p.tgExpired);
+        void prepare();
+      }
+    };
+    const id = window.setInterval(check, 2000);
+    const onBack = () => document.visibilityState === 'visible' && void check();
+    document.addEventListener('visibilitychange', onBack);
+    window.addEventListener('focus', onBack);
+    return () => {
+      stop = true;
+      window.clearInterval(id);
+      document.removeEventListener('visibilitychange', onBack);
+      window.removeEventListener('focus', onBack);
+    };
+  }, [waiting, link]);
+  if (!on) return null;
+  return (
+    <div className="mb-8">
+      <a
+        href={link?.url ?? '#'}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-disabled={!link}
+        onClick={(e) => {
+          if (!link) return e.preventDefault();
+          setErr('');
+          setWaiting(true);
+        }}
+        className="inline-flex h-12 w-full items-center justify-center gap-2.5 rounded-full bg-[#2AABEE] px-6 font-medium text-white transition-colors hover:bg-[#229ED9] sm:w-auto"
+      >
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor">
+          <path d="M21.9 4.3 18.7 19.5c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.2 1.4 11.7c-1-.3-1-1 .2-1.5l18.9-7.3c.9-.3 1.6.2 1.4 1.4Z" />
+        </svg>
+        {p.tgLogin}
+      </a>
+      {waiting && (
+        <p role="status" className="mt-4 flex items-start gap-3 text-[0.92rem] text-cream/75">
+          <span className="mt-1.5 h-2 w-2 shrink-0 animate-pulse rounded-full bg-[#2AABEE]" />
+          <span>
+            {p.tgWaiting}{' '}
+            {link && <a href={link.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-cream">{p.tgOpenAgain}</a>}
+          </span>
+        </p>
+      )}
+      {err && <p role="alert" className="mt-3 text-sm text-red-soft">{err}</p>}
+      <div className="mt-8 flex items-center gap-4 text-[0.8rem] text-cream/40">
+        <span className="h-px flex-1 bg-cream/15" />
+        {p.or}
+        <span className="h-px flex-1 bg-cream/15" />
+      </div>
+    </div>
+  );
 }
 
 function AuthForm() {
@@ -87,7 +178,9 @@ function AuthForm() {
 
   const label = 'mb-1.5 block text-[0.8rem] text-cream/60';
   return (
-    <form onSubmit={submit} noValidate className="max-w-md">
+    <div className="max-w-md">
+      <TelegramLogin />
+    <form onSubmit={submit} noValidate>
       <div className="mb-8 flex gap-6 border-b border-cream/15" role="tablist">
         {(['register', 'login'] as const).map((m) => (
           <button
@@ -148,6 +241,7 @@ function AuthForm() {
       </button>
       {mode === 'login' && <p className="mt-6 text-[0.8rem] text-cream/45">{p.forgot}</p>}
     </form>
+    </div>
   );
 }
 
@@ -444,7 +538,7 @@ export function AccountPage() {
               </span>
               <div className="min-w-0">
                 <p className="truncate font-serif text-2xl">{user.firstName} {user.lastName}</p>
-                <p className="text-sm tabular-nums text-cream/55">{fmtPhone(user.phone)}</p>
+                <p className="text-sm tabular-nums text-cream/55">{user.phone ? fmtPhone(user.phone) : `Telegram${user.telegram?.username ? ` @${user.telegram.username}` : ''}`}</p>
               </div>
             </div>
             <p className={`mt-6 text-[0.95rem] ${hasAccess() ? 'text-cream' : 'text-cream/55'}`}>

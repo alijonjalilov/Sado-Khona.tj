@@ -9,12 +9,12 @@ import { useAdmin } from './AdminApp';
 import { PromosAdmin } from './PromosAdmin';
 import { btnDanger, btnGhost, btnPrimary, Field, input, PageHead, Toggle, useConfirm } from './ui';
 
-interface U { id: string; phone: string; firstName: string; lastName: string; accessUntil: number; books?: Record<string, number>; createdAt: number; lastSeen?: number; paidTotal?: number; paidCount?: number; claims?: number }
+interface U { id: string; phone: string; telegram?: { username: string }; firstName: string; lastName: string; accessUntil: number; books?: Record<string, number>; createdAt: number; lastSeen?: number; paidTotal?: number; paidCount?: number; claims?: number }
 interface P { id: string; workId?: string; workIds?: string[]; promo?: string; fullPrice?: number; days: number; amount: number; comment: string; status: string; createdAt: number; decidedAt?: number; user: U | null }
 
 const dt = (ms?: number) => (ms ? new Date(ms).toLocaleString('ru-RU', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : '—');
 const d = (ms?: number) => (ms ? new Date(ms).toLocaleDateString('ru-RU') : '—');
-const phone = (p: string) => `+${p}`;
+const phone = (p: string) => (p ? `+${p}` : 'Telegram');
 const bookName = (id?: string) => {
   if (!id) return '';
   const [w, c] = id.split('/');
@@ -318,7 +318,7 @@ export function PaymentsAdmin() {
                               {u.firstName} {u.lastName}
                             </button>
                           </td>
-                          <td className="px-4 py-3 tabular-nums text-cream/70">{phone(u.phone)}</td>
+                          <td className="px-4 py-3 tabular-nums text-cream/70">{u.phone ? phone(u.phone) : `Telegram${u.telegram?.username ? ` @${u.telegram.username}` : ''}`}</td>
                           <td className="px-4 py-3 text-[0.82rem]">
                             {on && <span className="block text-cream">Все книги до {d(u.accessUntil)}</span>}
                             {books.length > 0 && <span className="block text-cream/75">{books.length === 1 ? books[0] : `${books.length} книг`}</span>}
