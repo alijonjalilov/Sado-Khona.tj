@@ -1,5 +1,5 @@
 import { Fragment, useCallback, useEffect, useMemo, useState } from 'react';
-import { LuCheck, LuChevronDown, LuDownload, LuPlus, LuRefreshCw, LuSearch, LuTrash2, LuX } from 'react-icons/lu';
+import { LuCheck, LuChevronDown, LuDownload, LuRefreshCw, LuSearch, LuX } from 'react-icons/lu';
 import { API_URL, IS_DEMO } from '../config';
 import { useI18n } from '../context/I18nContext';
 import { DEFAULT_PAY, type PaySettings } from '../data/pay';
@@ -42,13 +42,11 @@ function Settings() {
   const { save } = useAdmin();
   const saved: PaySettings = { ...DEFAULT_PAY, ...(home.pay ?? {}) };
   const [s, setS] = useState<PaySettings>(() => structuredClone(saved));
-  const dirty = JSON.stringify(s) !== JSON.stringify(saved);
+  const dirty = JSON.stringify(s) !== JSON.stringify(saved) || saved.plans.length > 0;
   const set = (patch: Partial<PaySettings>) => setS({ ...s, ...patch });
-  const plans = s.plans;
-  const setPlan = (i: number, patch: Partial<PaySettings['plans'][number]>) => set({ plans: plans.map((p, j) => (j === i ? { ...p, ...patch } : p)) });
   const problems = [
     s.enabled && !s.number.trim() && 'Укажите номер для перевода',
-    s.enabled && !plans.some((p) => p.price > 0 && p.days > 0) && !(s.bookEnabled && s.bookPrice > 0) && !(s.bundleEnabled && s.bundlePrice > 0) && 'Укажите хотя бы одну цену',
+    s.enabled && !(s.bookEnabled && s.bookPrice > 0) && !(s.bundleEnabled && s.bundlePrice > 0) && 'Включите покупку одной книги или набор и укажите цену',
     s.bundleEnabled && (s.bundleSize < 1 || s.bundleDays < 1 || s.bundlePrice <= 0) && 'Для набора на выбор укажите количество, цену и дни',
   ].filter(Boolean) as string[];
 
@@ -72,8 +70,8 @@ function Settings() {
                 <input className={`${input} w-28`} type="number" min={0} value={s.bookPrice} onChange={(e) => set({ bookPrice: Number(e.target.value) || 0 })} aria-label="Цена одной книги" />
                 <span className="text-sm text-cream/50">сомони за книгу, доступ</span>
                 <select className={`${input} w-40`} value={s.bookDays} onChange={(e) => set({ bookDays: Number(e.target.value) })} aria-label="Срок доступа к книге">
-                  <option value={0}>навсегда</option>
                   <option value={30}>на 30 дней</option>
+                  <option value={0}>навсегда</option>
                   <option value={90}>на 90 дней</option>
                   <option value={365}>на год</option>
                 </select>
@@ -92,27 +90,6 @@ function Settings() {
                 дней
               </div>
             )}
-          </div>
-          <div>
-            <p className="mb-2 text-[0.8rem] text-cream/60">Подписка на все книги</p>
-            <div className="space-y-2">
-              {plans.map((p, i) => (
-                <div key={p.id} className="flex items-center gap-2">
-                  <input className={`${input} w-24`} type="number" min={1} value={p.days} onChange={(e) => setPlan(i, { days: Number(e.target.value) || 0 })} aria-label="Дней" />
-                  <span className="text-sm text-cream/50">дней за</span>
-                  <input className={`${input} w-28`} type="number" min={0} value={p.price} onChange={(e) => setPlan(i, { price: Number(e.target.value) || 0 })} aria-label="Цена" />
-                  <span className="text-sm text-cream/50">сомони</span>
-                  {plans.length > 1 && (
-                    <button type="button" className="ml-auto inline-flex h-9 w-9 items-center justify-center rounded-lg text-cream/50 hover:bg-cream/10 hover:text-cream" onClick={() => set({ plans: plans.filter((_, j) => j !== i) })} aria-label="Удалить подписку">
-                      <LuTrash2 size={15} />
-                    </button>
-                  )}
-                </div>
-              ))}
-            </div>
-            <button type="button" className={`${btnGhost} mt-3`} onClick={() => set({ plans: [...plans, { id: `p${Date.now().toString(36)}`, days: 90, price: 0 }] })}>
-              <LuPlus size={15} /> Добавить подписку
-            </button>
           </div>
         </div>
         <div className="space-y-5">
@@ -133,7 +110,7 @@ function Settings() {
 
       {problems.length > 0 && <ul className="mt-5 space-y-1 text-sm text-red-soft">{problems.map((p) => <li key={p}>{p}</li>)}</ul>}
       <div className="mt-6 flex items-center gap-3">
-        <button type="button" className={btnPrimary} disabled={!dirty || problems.length > 0} onClick={() => save((c) => void (c.home = { ...c.home, pay: s }), 'Настройки оплаты сохранены')}>
+        <button type="button" className={btnPrimary} disabled={!dirty || problems.length > 0} onClick={() => save((c) => void (c.home = { ...c.home, pay: { ...s, plans: [] } }), 'Настройки оплаты сохранены')}>
           Сохранить настройки
         </button>
         {dirty && <span className="text-[0.8rem] text-cream/50">Есть несохранённые изменения</span>}
@@ -325,7 +302,6 @@ export function PaymentsAdmin() {
                           <td className="px-4 py-3 tabular-nums text-cream/50">{u.lastSeen ? d(u.lastSeen) : '—'}</td>
                           <td className="px-4 py-3">
                             <div className="flex justify-end gap-1.5">
-                              <button type="button" className={`${btnGhost} h-8 px-3 text-[0.8rem]`} onClick={() => userAction(u, { grantDays: 30 }, `Дать ${u.firstName} ${u.lastName} доступ ко всем книгам ещё на 30 дней без заявки?`, 'Дать доступ')}>+30 дней</button>
                               {on && <button type="button" className={`${btnGhost} h-8 px-3 text-[0.8rem]`} onClick={() => userAction(u, { revoke: true }, `Закрыть доступ ко всем книгам для ${u.firstName} ${u.lastName}?`, 'Закрыть')}>Закрыть</button>}
                               <button type="button" className={`${btnGhost} h-8 px-3 text-[0.8rem]`} onClick={() => resetPassword(u)}>Новый пароль</button>
                             </div>

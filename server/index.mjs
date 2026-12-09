@@ -190,7 +190,7 @@ async function readJson(req) {
 }
 /** Payment settings come from the saved site content (set in the admin panel), never from the browser. */
 // Same defaults as the site (src/data/pay.ts → DEFAULT_PAY), for fields saved before they existed.
-const PAY_DEFAULTS = { bookEnabled: true, bookPrice: 15, bookDays: 0, bundleEnabled: true, bundleSize: 10, bundlePrice: 300, bundleDays: 50 };
+const PAY_DEFAULTS = { bookEnabled: true, bookPrice: 25, bookDays: 30, bundleEnabled: true, bundleSize: 10, bundlePrice: 200, bundleDays: 30 };
 async function paySettings() {
   try {
     const pay = JSON.parse(await fs.readFile(CONTENT_FILE, 'utf8'))?.home?.pay;
@@ -351,7 +351,12 @@ async function handle(req, res) {
         }
         // sliding session: refresh the token once it is more than a week old
         const fresh = p.exp - Date.now() < USER_SESSION_MS - 7 * DAY ? userToken(u) : undefined;
-        return send(res, 200, { user: publicUser(u), payments: mine(), token: fresh });
+        // every title ever bought (also expired), newest purchase first: lets the site mark "bought by you"
+        const purchases = db.payments
+          .filter((x) => x.userId === u.id && x.status === 'confirmed' && (x.workId || x.workIds))
+          .flatMap((x) => (x.workIds || [x.workId]).map((workId) => ({ workId, at: x.decidedAt || x.createdAt, days: x.days, amount: x.amount, bundle: !!x.workIds })))
+          .sort((a, b) => b.at - a.at);
+        return send(res, 200, { user: publicUser(u), payments: mine(), purchases, token: fresh });
       }
 
       if (url.pathname === '/api/user/payments' && req.method === 'POST') {

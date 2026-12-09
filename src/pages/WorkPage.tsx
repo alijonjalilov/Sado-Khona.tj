@@ -1,9 +1,9 @@
-import { LuDownload, LuInfo, LuLock, LuPause, LuPlay, LuStar } from 'react-icons/lu';
+import { LuDownload, LuInfo, LuLock, LuPause, LuPlay, LuShoppingBag, LuStar } from 'react-icons/lu';
 import { AddToPlaylist } from '../components/AddToPlaylist';
 import { AudioCard } from '../components/AudioCard';
 import { GuestList } from '../components/GuestList';
 import { pay } from '../data/pay';
-import { chapterLocked, useAccount } from '../lib/account';
+import { chapterLocked, lastPurchase, openUntil, useAccount } from '../lib/account';
 import { Cover } from '../components/Cover';
 import { EmptyState, FavoriteButton, Reveal, WaveBars } from '../components/ui';
 import { useI18n } from '../context/I18nContext';
@@ -13,7 +13,7 @@ import { authorById } from '../data/authors';
 import { isPlayable, workById, works } from '../data/works';
 import { listeningClosed, siteMessage } from '../data/site';
 import { useMeta } from '../hooks/useMeta';
-import { formatDuration, formatTime } from '../lib/format';
+import { fill, formatDuration, formatTime } from '../lib/format';
 import { Link } from '../lib/router';
 
 export default function WorkPage({ id }: { id: string }) {
@@ -38,6 +38,7 @@ export default function WorkPage({ id }: { id: string }) {
   const playable = isPlayable(work);
   const hasGuests = work.chapters.some((c) => c.guest);
   const settings = pay();
+  const bought = lastPurchase(work.id);
   const canBuy = settings.bookEnabled && settings.bookPrice > 0 && work.chapters.some((_, i) => chapterLocked(work, i));
   const current = player.isCurrent(work.id);
   const playing = current && player.playing;
@@ -94,6 +95,16 @@ export default function WorkPage({ id }: { id: string }) {
             </div>}
           </dl>
 
+          {bought && (
+            <p className="mt-6 inline-flex flex-wrap items-center gap-x-2 gap-y-1 rounded-full border border-cream/15 px-4 py-2 text-[0.85rem]">
+              <LuShoppingBag size={14} className="text-red-soft" aria-hidden="true" />
+              {fill(t.profile.boughtOn, { d: new Date(bought.at).toLocaleDateString('ru-RU') })}
+              <span className="text-cream/50">
+                · {openUntil(work.id) > Date.now() ? fill(t.profile.bookOpenUntil, { d: new Date(openUntil(work.id)).toLocaleDateString('ru-RU') }) : t.profile.expired}
+              </span>
+            </p>
+          )}
+
           <div className="mt-8 flex flex-wrap items-center gap-3">
             {playable ? (
               <button type="button" className="btn-red h-12 px-6" onClick={() => (current ? player.toggle() : player.play(work))}>
@@ -103,7 +114,7 @@ export default function WorkPage({ id }: { id: string }) {
             ) : null}
             {playable && canBuy && (
               <Link to={`/profile?w=${encodeURIComponent(work.id)}`} className="btn-ghost h-12 px-5">
-                <LuLock size={15} /> {t.profile.buyBook} · {pay().bookPrice} {t.profile.currency}
+                <LuLock size={15} /> {bought ? t.profile.buyAgain : t.profile.buyBook} · {pay().bookPrice} {t.profile.currency}
               </Link>
             )}
             <FavoriteButton work={work} withLabel />

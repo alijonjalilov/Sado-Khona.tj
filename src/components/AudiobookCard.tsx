@@ -2,6 +2,7 @@ import { useI18n } from '../context/I18nContext';
 import { authorById } from '../data/authors';
 import type { Work } from '../data/types';
 import { Link } from '../lib/router';
+import { PurchasedBadge } from './PurchasedBadge';
 import { Cover } from './Cover';
 import { FavoriteButton, PlayControl, WorkFacts } from './ui';
 
@@ -11,7 +12,8 @@ export function AudiobookCard({ work, light, reverse }: { work: Work; light?: bo
   const author = authorById(work.authorId);
   return (
     <article className={`group grid grid-cols-1 items-end gap-6 sm:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] sm:gap-10 ${reverse ? 'sm:[&>*:first-child]:order-2' : ''}`}>
-      <Link to={`/work/${work.id}`} className="block overflow-hidden" aria-label={l(work.title)}>
+      <Link to={`/work/${work.id}`} className="relative block overflow-hidden" aria-label={l(work.title)}>
+        <PurchasedBadge work={work} />
         <Cover
           uid={`book-${work.id}`}
           spec={work.cover}

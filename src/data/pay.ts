@@ -19,6 +19,7 @@ export interface PaySettings {
   freeParts: number;
   /** Programmes (podcasts) stay free. */
   freePodcasts: boolean;
+  /** Subscription to every title. Not offered any more (kept so older saved settings still load). */
   plans: PayPlan[];
   /** Buying a single title: on/off, price, and how long it stays open (0 = forever). */
   bookEnabled: boolean;
@@ -40,14 +41,14 @@ export const DEFAULT_PAY: PaySettings = {
   enabled: false,
   freeParts: 1,
   freePodcasts: true,
-  plans: [{ id: 'm1', days: 30, price: 30 }],
+  plans: [],
   bookEnabled: true,
-  bookPrice: 15,
-  bookDays: 0,
+  bookPrice: 25,
+  bookDays: 30,
   bundleEnabled: true,
   bundleSize: 10,
-  bundlePrice: 300,
-  bundleDays: 50,
+  bundlePrice: 200,
+  bundleDays: 30,
   bank: 'Алиф',
   number: '',
   holder: '',

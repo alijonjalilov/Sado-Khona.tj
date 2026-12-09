@@ -1,5 +1,5 @@
 import { type FormEvent, useEffect, useState } from 'react';
-import { LuCheck, LuCopy, LuLock, LuLogOut, LuUser } from 'react-icons/lu';
+import { LuCheck, LuCopy, LuLock, LuLogOut, LuShoppingBag, LuUser } from 'react-icons/lu';
 import { useI18n } from '../context/I18nContext';
 import { useToast } from '../context/ToastContext';
 import { isPaidPart, pay } from '../data/pay';
@@ -7,7 +7,7 @@ import type { Work } from '../data/types';
 import { workById, works } from '../data/works';
 import { normalize } from '../lib/format';
 import {
-  ACCOUNTS_AVAILABLE, AccountError, cancelClaim, claimPayment, hasAccess, login, logout, ownsWork, refresh, register, useAccount,
+  ACCOUNTS_AVAILABLE, AccountError, cancelClaim, claimPayment, hasAccess, lastPurchase, login, logout, openUntil, ownsWork, refresh, register, useAccount,
 } from '../lib/account';
 import { fill } from '../lib/format';
 import { useMeta } from '../hooks/useMeta';
@@ -148,13 +148,12 @@ function PayPanel({ want }: { want?: Work }) {
     ...(settings.bundleEnabled && settings.bundlePrice > 0 && settings.bundleDays > 0 && settings.bundleSize > 0
       ? [{ key: 'bundle', planId: 'bundle', price: settings.bundlePrice, label: fill(p.bundle, { n: settings.bundleSize }), sub: fill(p.days, { n: settings.bundleDays }) }]
       : []),
-    ...settings.plans.filter((x) => x.price > 0 && x.days > 0).map((x) => ({ key: x.id, planId: x.id, price: x.price, label: p.allBooks, sub: fill(p.days, { n: x.days }) })),
   ];
   const [chosen, setChosen] = useState<string>(options[0]?.key ?? '');
   const plan = options.find((o) => o.key === chosen) ?? options[0] ?? null;
   // titles for the "pick N" set: those with paid parts the listener does not own yet
-  const candidates = works.filter((w) => w.chapters.some((_, i) => isPaidPart(w, i)) && !ownsWork(w.id));
-  const [picked, setPicked] = useState<string[]>(want && candidates.some((w) => w.id === want.id) ? [want.id] : []);
+  const candidates = works.filter((w) => w.chapters.some((_, i) => isPaidPart(w, i)));
+  const [picked, setPicked] = useState<string[]>(want && !ownsWork(want.id) && candidates.some((w) => w.id === want.id) ? [want.id] : []);
   const [q, setQ] = useState('');
   const togglePick = (id: string) => {
     setErr('');
@@ -236,12 +235,22 @@ function PayPanel({ want }: { want?: Work }) {
           <ul className="mt-3 max-h-[22rem] divide-y divide-cream/10 overflow-y-auto rounded-xl border border-cream/10">
             {list.map((w) => {
               const on = picked.includes(w.id);
+              const owned = ownsWork(w.id);
+              const before = lastPurchase(w.id);
               return (
                 <li key={w.id}>
-                  <label className={`flex cursor-pointer items-center gap-3 px-4 py-2.5 ${on ? 'bg-cream/[0.06]' : 'hover:bg-cream/[0.03]'}`}>
-                    <input type="checkbox" checked={on} onChange={() => togglePick(w.id)} className="h-4 w-4 accent-[#8F2929]" />
+                  <label className={`flex items-center gap-3 px-4 py-2.5 ${owned ? 'cursor-default opacity-55' : on ? 'cursor-pointer bg-cream/[0.06]' : 'cursor-pointer hover:bg-cream/[0.03]'}`}>
+                    <input type="checkbox" checked={on || owned} disabled={owned} onChange={() => togglePick(w.id)} className="h-4 w-4 accent-[#8F2929]" />
                     <span className="min-w-0 flex-1 truncate font-serif text-[1.02rem]">{l(w.title)}</span>
-                    <span className="shrink-0 text-[0.75rem] text-cream/45">{t.types[w.type]}</span>
+                    {owned ? (
+                      <span className="shrink-0 text-[0.75rem] text-cream/60">{p.alreadyOpen}</span>
+                    ) : before ? (
+                      <span className="inline-flex shrink-0 items-center gap-1 text-[0.75rem] text-red-soft">
+                        <LuShoppingBag size={12} aria-hidden="true" /> {p.boughtBefore}
+                      </span>
+                    ) : (
+                      <span className="shrink-0 text-[0.75rem] text-cream/45">{t.types[w.type]}</span>
+                    )}
                   </label>
                 </li>
               );
@@ -331,18 +340,26 @@ export function AccountPage() {
               </div>
             </div>
             <p className={`mt-6 text-[0.95rem] ${hasAccess() ? 'text-cream' : 'text-cream/55'}`}>
-              {hasAccess() ? fill(p.accessUntil, { d: fmtDate(user.accessUntil) }) : settings.enabled ? p.noAccess : p.allFree}
+              {hasAccess() ? fill(p.accessUntil, { d: fmtDate(user.accessUntil) }) : settings.enabled ? '' : p.allFree}
             </p>
-            {Object.entries(user.books ?? {}).some(([, until]) => until > Date.now()) && (
+            {acc.purchases.length > 0 && (
               <div className="mt-8">
-                <h2 className="text-sm text-cream/50">{p.myBooks}</h2>
+                <h2 className="text-sm text-cream/50">{p.history}</h2>
                 <ul className="mt-2 divide-y divide-cream/10">
-                  {Object.entries(user.books ?? {}).filter(([, until]) => until > Date.now()).map(([id, until]) => {
-                    const w = workById(id);
+                  {acc.purchases.map((x, i) => {
+                    const w = workById(x.workId);
+                    const until = openUntil(x.workId);
+                    // the newest purchase of a title shows its current state; older ones are history
+                    const isLatest = acc.purchases.findIndex((y) => y.workId === x.workId) === i;
                     return w ? (
-                      <li key={id} className="py-2.5">
-                        <Link to={`/work/${id}`} className="font-serif text-lg hover:underline hover:underline-offset-4">{l(w.title)}</Link>
-                        <span className="ml-2 text-[0.8rem] text-cream/50">{until > Date.UTC(2099, 0, 1) ? p.bookOpenForever : fill(p.bookOpenUntil, { d: fmtDate(until) })}</span>
+                      <li key={`${x.workId}-${x.at}`} className="flex items-baseline gap-3 py-2.5">
+                        <LuShoppingBag size={13} className="shrink-0 translate-y-0.5 text-red-soft" aria-hidden="true" />
+                        <span className="min-w-0 flex-1">
+                          <Link to={`/work/${w.id}`} className="font-serif text-lg hover:underline hover:underline-offset-4">{l(w.title)}</Link>
+                          <span className="block text-[0.78rem] text-cream/50">
+                            {fmtDate(x.at)}{x.bundle ? ` · ${p.inSet}` : ''} · {isLatest && until > Date.now() ? fill(p.bookOpenUntil, { d: fmtDate(until) }) : p.expired}
+                          </span>
+                        </span>
                       </li>
                     ) : null;
                   })}

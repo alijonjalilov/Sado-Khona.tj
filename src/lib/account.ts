@@ -30,19 +30,27 @@ export interface PaymentClaim {
   createdAt: number;
   decidedAt?: number;
 }
+export interface Purchase {
+  workId: string;
+  at: number;
+  days: number;
+  amount: number;
+  bundle: boolean;
+}
 export interface AccountState {
   token: string | null;
   user: AccountUser | null;
   payments: PaymentClaim[];
+  purchases: Purchase[];
 }
 
 const KEY = 'account';
 const saved = load<Partial<AccountState>>(KEY, {});
-let state: AccountState = { token: saved.token ?? null, user: saved.user ?? null, payments: saved.payments ?? [] };
+let state: AccountState = { token: saved.token ?? null, user: saved.user ?? null, payments: saved.payments ?? [], purchases: saved.purchases ?? [] };
 const listeners = new Set<() => void>();
 function set(patch: Partial<AccountState>) {
   state = { ...state, ...patch };
-  save(KEY, { token: state.token, user: state.user, payments: state.payments });
+  save(KEY, { token: state.token, user: state.user, payments: state.payments, purchases: state.purchases });
   listeners.forEach((l) => l());
 }
 const subscribe = (l: () => void) => {
@@ -67,14 +75,14 @@ async function call(path: string, init: RequestInit = {}) {
     throw new AccountError('network');
   }
   const data = await r.json().catch(() => ({}));
-  if (r.status === 401 && state.token && !path.endsWith('/login')) set({ token: null, user: null, payments: [] });
+  if (r.status === 401 && state.token && !path.endsWith('/login')) set({ token: null, user: null, payments: [], purchases: [] });
   if (!r.ok) throw new AccountError(data?.error || 'server');
   return data;
 }
 
 export async function register(phone: string, password: string, firstName: string, lastName: string) {
   const d = await call('/api/user/register', { method: 'POST', body: JSON.stringify({ phone, password, firstName, lastName }) });
-  set({ token: d.token, user: d.user, payments: [] });
+  set({ token: d.token, user: d.user, payments: [], purchases: [] });
 }
 export async function login(phone: string, password: string) {
   const d = await call('/api/user/login', { method: 'POST', body: JSON.stringify({ phone, password }) });
@@ -82,14 +90,14 @@ export async function login(phone: string, password: string) {
   await refresh();
 }
 export function logout() {
-  set({ token: null, user: null, payments: [] });
+  set({ token: null, user: null, payments: [], purchases: [] });
 }
 /** Reload the profile (access date, claims); refreshes the 6-month token when it gets old. */
 export async function refresh() {
   if (!state.token || !API_URL) return;
   try {
     const d = await call('/api/user/me');
-    set({ user: d.user, payments: d.payments || [], ...(d.token ? { token: d.token } : {}) });
+    set({ user: d.user, payments: d.payments || [], purchases: d.purchases || [], ...(d.token ? { token: d.token } : {}) });
   } catch {
     /* offline: keep what we have */
   }
@@ -107,6 +115,11 @@ export async function cancelClaim(id: string) {
 export const hasAccess = () => !!state.user && state.user.accessUntil > Date.now();
 /** This title is open: subscription, or bought on its own. */
 export const ownsWork = (id: string) => hasAccess() || (state.user?.books?.[id] ?? 0) > Date.now();
+
+/** Last time the listener bought this title (even if access has ended since). */
+export const lastPurchase = (id: string) => state.purchases.find((p) => p.workId === id);
+/** Open until (ms) for a title bought on its own or in a set; 0 if never. */
+export const openUntil = (id: string) => state.user?.books?.[id] ?? 0;
 
 /** This part needs a subscription the listener does not have (the admin, logged in, hears everything). */
 export function chapterLocked(work: Work, index: number) {

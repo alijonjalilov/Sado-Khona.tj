@@ -4,6 +4,7 @@ import { authorById } from '../data/authors';
 import type { Work } from '../data/types';
 import { isPlayable } from '../data/works';
 import { Link } from '../lib/router';
+import { PurchasedBadge } from './PurchasedBadge';
 import { Cover } from './Cover';
 import { PlayControl, WaveBars, WorkFacts } from './ui';
 
@@ -16,7 +17,8 @@ export function AudioCard({ work, light, priority }: { work: Work; light?: boole
   return (
     <article className="group relative flex flex-col" data-work={work.id}>
       <Link to={`/work/${work.id}`} className="block" aria-label={l(work.title)}>
-        <div className="overflow-hidden">
+        <div className="relative overflow-hidden">
+          <PurchasedBadge work={work} />
           <Cover
             uid={`card-${work.id}${priority ? '-p' : ''}`}
             spec={work.cover}
