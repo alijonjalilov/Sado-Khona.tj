@@ -235,8 +235,11 @@ const TYPES = { mp3: 'audio/mpeg', m4a: 'audio/mp4', ogg: 'audio/ogg', wav: 'aud
 const TG_API = (env.TELEGRAM_API_BASE || 'https://api.telegram.org').replace(/\/$/, '');
 const tgLogins = new Map(); // nonce → { createdAt, userId? }
 let tgBot = ''; // the bot's @username, from getMe
+let tgProblem = ''; // why sign-in is off, shown by /api/tg/config (never the token itself)
+// tolerate spaces, line breaks and quotes pasted around the token
+const TG_TOKEN = String(env.TELEGRAM_BOT_TOKEN || '').trim().replace(/^["'`]+|["'`]+$/g, '').trim();
 async function tg(method, body) {
-  const r = await fetch(`${TG_API}/bot${env.TELEGRAM_BOT_TOKEN}/${method}`, {
+  const r = await fetch(`${TG_API}/bot${TG_TOKEN}/${method}`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(body || {}),
@@ -278,14 +281,28 @@ async function onTelegramMessage(msg) {
   }).catch(() => {});
 }
 async function pollTelegram() {
-  if (!env.TELEGRAM_BOT_TOKEN) return;
-  try {
-    tgBot = (await tg('getMe')).username;
-    await tg('deleteWebhook', {}); // getUpdates does not work while a webhook is set
-    console.log(`Telegram sign-in: @${tgBot}`);
-  } catch (e) {
-    console.error('Telegram bot token does not work:', e.message);
+  if (!TG_TOKEN) {
+    tgProblem = 'no-token';
     return;
+  }
+  if (!/^\d+:[\w-]+$/.test(TG_TOKEN)) {
+    tgProblem = 'bad-format';
+    console.error('TELEGRAM_BOT_TOKEN does not look like a bot token (expected 123456789:AA…)');
+    return;
+  }
+  // keep trying until Telegram accepts the token (network hiccups at start-up, token fixed later, …)
+  for (;;) {
+    try {
+      tgBot = (await tg('getMe')).username;
+      await tg('deleteWebhook', {}); // getUpdates does not work while a webhook is set
+      tgProblem = '';
+      console.log(`Telegram sign-in: @${tgBot}`);
+      break;
+    } catch (e) {
+      tgProblem = /unauthorized|not found/i.test(e.message) ? 'token-rejected' : `telegram-unreachable: ${String(e.message).slice(0, 80)}`;
+      console.error('Telegram bot token does not work:', e.message);
+      await new Promise((r) => setTimeout(r, 30_000));
+    }
   }
   let offset = 0;
   for (;;) {
@@ -432,9 +449,10 @@ async function handle(req, res) {
 
   /* ── listener accounts ── */
   /* ── Telegram sign-in ── */
-  if (url.pathname === '/api/tg/config' && req.method === 'GET') return send(res, 200, { enabled: !!(env.TELEGRAM_BOT_TOKEN && tgBot && env.SESSION_SECRET), bot: tgBot });
+  if (url.pathname === '/api/tg/config' && req.method === 'GET')
+    return send(res, 200, { enabled: !!(TG_TOKEN && tgBot && env.SESSION_SECRET), bot: tgBot, ...(tgBot ? {} : { problem: tgProblem || (env.SESSION_SECRET ? 'starting' : 'no-session-secret') }) });
   if (url.pathname === '/api/tg/start' && req.method === 'POST') {
-    if (!env.TELEGRAM_BOT_TOKEN || !tgBot || !env.SESSION_SECRET) return send(res, 503, { error: 'not-configured' });
+    if (!TG_TOKEN || !tgBot || !env.SESSION_SECRET) return send(res, 503, { error: 'not-configured' });
     if (limited(`tg:${clientIp(req)}`, 30)) return send(res, 429, { error: 'too-many-attempts' });
     attempts.get(`tg:${clientIp(req)}`).push(Date.now());
     const nonce = crypto.randomBytes(12).toString('hex');
