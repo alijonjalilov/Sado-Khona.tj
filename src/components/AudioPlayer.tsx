@@ -337,6 +337,22 @@ export function AudioPlayer() {
   const { t, l } = useI18n();
   const p = usePlayer();
   const { time, duration } = usePlayerTime();
+  const on = !!p.work;
+  // expose the bar's height as --player-h, so full-screen sections can stop above it
+  useEffect(() => {
+    const root = document.documentElement;
+    const el = document.querySelector<HTMLElement>('[data-player-bar]');
+    if (!on || !el) {
+      root.style.setProperty('--player-h', '0px');
+      return;
+    }
+    const ro = new ResizeObserver(() => root.style.setProperty('--player-h', `${window.innerWidth >= 768 ? el.offsetHeight : 0}px`));
+    ro.observe(el);
+    return () => {
+      ro.disconnect();
+      root.style.setProperty('--player-h', '0px');
+    };
+  }, [on]);
   if (!p.work) return null;
   const w = p.work;
   const author = authorById(w.authorId);
@@ -344,7 +360,7 @@ export function AudioPlayer() {
 
   return (
     <>
-      <section aria-label={t.player.nowPlaying} className="fixed inset-x-0 bottom-[calc(56px+env(safe-area-inset-bottom))] z-50 animate-sheet md:bottom-0">
+      <section data-player-bar aria-label={t.player.nowPlaying} className="fixed inset-x-0 bottom-[calc(56px+env(safe-area-inset-bottom))] z-50 animate-sheet md:bottom-0">
         {/* Mobile compact bar */}
         <div className="relative mx-2 mb-2 overflow-hidden rounded-2xl border border-cream/10 bg-graphite/95 shadow-2xl backdrop-blur-md md:hidden">
           <div className="absolute inset-x-0 top-0 h-[2px] bg-cream/10">

@@ -15,7 +15,7 @@ import { isPlayable, works } from '../data/works';
 import { useMeta } from '../hooks/useMeta';
 import { home, type HomeSectionId } from '../data/store';
 import { workById } from '../data/works';
-import type { ReactNode } from 'react';
+import { type ReactNode, useEffect } from 'react';
 import { formatDuration, formatPlays } from '../lib/format';
 import { Link, navigate } from '../lib/router';
 
@@ -36,10 +36,10 @@ function Hero() {
   const pick = pickOfTheDay();
   const first = works.find((w) => w.id === '1984') ?? works.find(isPlayable) ?? pick;
   return (
-    <section className="relative overflow-hidden pt-24 sm:pt-28 lg:pt-32">
-      <div className="wrap grid grid-cols-1 items-end gap-10 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] lg:gap-16">
-        <div className="pb-4 lg:pb-16">
-          <h1 className="display animate-rise text-[clamp(2.9rem,8.4vw,7.2rem)]">{t.hero.title}</h1>
+    <section className="screen relative overflow-hidden pt-24 sm:pt-28 lg:pt-32">
+      <div className="wrap grid w-full grid-cols-1 items-end gap-10 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] lg:items-center lg:gap-16">
+        <div className="pb-4 lg:pb-0">
+          <h1 className="display animate-rise text-[clamp(2.6rem,min(8.4vw,11.5svh),7.2rem)]">{t.hero.title}</h1>
           <p className="lede mt-6 max-w-xl animate-rise text-cream/75 [animation-delay:120ms]">{t.hero.subtitle}</p>
           <div className="mt-9 flex animate-rise flex-wrap items-center gap-3 [animation-delay:220ms]">
             <button
@@ -58,7 +58,7 @@ function Hero() {
           </div>
 
           {/* Pick of the day */}
-          <div className="mt-14 flex max-w-md animate-rise items-center gap-4 border-t border-cream/15 pt-5 [animation-delay:340ms]">
+          <div className="mt-14 flex max-w-md animate-rise lg:mt-[5svh] items-center gap-4 border-t border-cream/15 pt-5 [animation-delay:340ms]">
             <Link to={`/work/${pick.id}`} className="w-16 shrink-0" aria-label={l(pick.title)}>
               <Cover uid="pick" spec={pick.cover} bare label="" />
             </Link>
@@ -74,8 +74,8 @@ function Hero() {
             <PlayControl work={pick} />
           </div>
         </div>
-        <div className="relative mx-auto w-full max-w-[460px] animate-fade lg:max-w-none">
-          <HeroArt label={t.hero.imageAlt} className="w-full" />
+        <div className="relative mx-auto w-full max-w-[460px] animate-fade lg:flex lg:h-[calc(100svh-var(--player-h,0px)-9rem)] lg:max-w-none lg:justify-center">
+          <HeroArt label={t.hero.imageAlt} className="w-full lg:h-full lg:w-auto" />
         </div>
       </div>
     </section>
@@ -86,7 +86,7 @@ function Popular() {
   const { t, l, lang } = useI18n();
   const top = [...works].sort((a, b) => b.plays - a.plays || b.chapters.length - a.chapters.length).slice(0, 6);
   return (
-    <Reveal className="wrap mt-28">
+    <Reveal className="screen wrap mt-28">
       <SectionHeader title={t.home.popular} sub={t.home.popularSub} to="/catalog?sort=popular" linkLabel={t.home.seeAll} />
       <ol className="grid grid-cols-1 gap-x-12 md:grid-cols-2">
         {top.map((w, i) => (
@@ -120,39 +120,63 @@ export default function HomePage() {
   const editors = works.filter((w) => w.editorsChoice);
   const newest = [...works].sort((a, b) => b.addedAt.localeCompare(a.addedAt)).slice(0, 4);
   const hasContinue = inProgress(lib.positions).length > 0;
+  // full-screen "slides": snap scrolling only while the home page is open
+  useEffect(() => {
+    document.documentElement.classList.add('home-snap');
+    return () => document.documentElement.classList.remove('home-snap');
+  }, []);
 
   const sections: Record<HomeSectionId, ReactNode> = {
     editors: editors.length > 0 && (
-      <Reveal key="editors" className="light mt-24 py-20 sm:py-28">
-        <div className="wrap">
-          <SectionHeader light title={t.home.editors} sub={t.home.editorsSub} to="/collections" linkLabel={t.home.seeAll} />
-          <AudiobookCard work={editors[0]} light />
-          {editors.length > 1 && (
-            <div className="mt-16 grid grid-cols-2 gap-x-5 gap-y-10 border-t border-ink/15 pt-10 sm:gap-x-8 lg:grid-cols-4">
-              {editors.slice(1, 5).map((w) => (
-                <AudioCard key={w.id} work={w} light />
-              ))}
+      <Reveal key="editors" className="screen light mt-24 py-20 sm:py-28">
+        <div className="wrap w-full">
+          <SectionHeader light title={t.home.editors} sub={t.home.editorsSub} to="/catalog" linkLabel={t.home.seeAll} />
+          <div className="grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] lg:gap-16">
+            <div className="lg:[&_a:first-child]:max-w-[calc((100svh-var(--player-h,0px)-19rem)*0.75)]">
+              <AudiobookCard work={editors[0]} light />
             </div>
-          )}
+            {editors.length > 1 && (
+              <ol className="self-end">
+                {editors.slice(1, 5).map((w) => (
+                  <li key={w.id} className="group relative flex items-center gap-4 border-t border-ink/15 py-4">
+                    <div className="w-12 shrink-0 overflow-hidden">
+                      <Cover uid={`ed-${w.id}`} spec={w.cover} bare label="" className="transition-transform duration-500 group-hover:scale-110" />
+                    </div>
+                    <div className="min-w-0 flex-1">
+                      <Link to={`/work/${w.id}`} className="block truncate font-serif text-[1.15rem] after:absolute after:inset-0 after:content-[''] hover:underline hover:underline-offset-4">
+                        {l(w.title)}
+                      </Link>
+                      <p className="truncate text-[0.8rem] text-ink/55">{l(authorById(w.authorId)?.name)}</p>
+                    </div>
+                    <div className="relative z-10">
+                      <PlayControl work={w} size="sm" light />
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            )}
+          </div>
         </div>
       </Reveal>
     ),
     popular: <Popular key="popular" />,
     categories: (
-      <Reveal key="categories" className="wrap mt-28 grid grid-cols-1 gap-10 lg:grid-cols-[1fr_2fr] lg:gap-20">
+      <Reveal key="categories" className="screen wrap mt-28">
+        <div className="grid w-full grid-cols-1 gap-10 lg:grid-cols-[1fr_2.4fr] lg:gap-16">
         <div>
           <h2 className="section-title">{t.home.categories}</h2>
           <p className="mt-3 max-w-xs text-cream/60">{t.catalog.intro.split('.')[0]}.</p>
         </div>
-        <div className="grid grid-cols-1 gap-x-10 sm:grid-cols-2">
+        <div className="grid grid-cols-1 gap-x-10 sm:grid-cols-2 xl:grid-cols-3">
           {getHomeCategories().map((c) => (
             <CategoryCard key={c.id} tile={c} />
           ))}
         </div>
+        </div>
       </Reveal>
     ),
     moods: (
-      <Reveal key="moods" className="mt-28">
+      <Reveal key="moods" className="screen mt-28">
         <div className="wrap">
           <SectionHeader title={t.home.moods} sub={t.home.moodsSub} to="/discover" linkLabel={t.nav.discover} />
         </div>
@@ -180,9 +204,10 @@ export default function HomePage() {
       </Reveal>
     ),
     new: (
-      <Reveal key="new" className="wrap mt-28">
+      <Reveal key="new" className="screen wrap mt-28">
         <SectionHeader title={t.home.newest} sub={t.home.newestSub} to="/catalog?sort=new" linkLabel={t.home.seeAll} />
-        <div className="grid grid-cols-2 gap-x-5 gap-y-10 sm:gap-x-8 lg:grid-cols-4">
+        {/* on large screens the cards shrink so the whole row fits one screen */}
+        <div className="grid grid-cols-2 gap-x-5 gap-y-10 sm:gap-x-8 lg:max-w-[calc((100svh-var(--player-h,0px)-21rem)*3+6rem)] lg:grid-cols-4">
           {newest.map((w) => (
             <AudioCard key={w.id} work={w} />
           ))}
@@ -190,7 +215,7 @@ export default function HomePage() {
       </Reveal>
     ),
     continue: hasContinue && (
-      <Reveal key="continue" className="wrap mt-28">
+      <Reveal key="continue" className="screen wrap mt-28">
         <SectionHeader title={t.home.continue} sub={t.home.continueSub} to="/library" linkLabel={t.nav.library} />
         <ContinueList limit={4} />
       </Reveal>
