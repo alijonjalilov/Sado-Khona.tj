@@ -10,7 +10,8 @@ import {
 } from '../lib/account';
 import { fill } from '../lib/format';
 import { useMeta } from '../hooks/useMeta';
-import { Link, useLocation } from '../lib/router';
+import { login as adminLogin } from '../admin/api';
+import { Link, navigate, useLocation } from '../lib/router';
 
 const fmtDate = (ms: number) => new Date(ms).toLocaleDateString('ru-RU');
 const fmtPhone = (p: string) => (p.startsWith('992') && p.length === 12 ? `+992 ${p.slice(3, 5)} ${p.slice(5, 8)} ${p.slice(8, 10)} ${p.slice(10)}` : `+${p}`);
@@ -52,8 +53,24 @@ function AuthForm() {
     setErr('');
   };
 
+  // the administrator signs in through this same form with the admin login (letters, not a phone number)
+  const isAdminLogin = mode === 'login' && /[a-zа-яё]/i.test(f.phone);
   const submit = async (e: FormEvent) => {
     e.preventDefault();
+    if (isAdminLogin) {
+      if (!f.password) return setErr(p.errBadCredentials);
+      setBusy(true);
+      try {
+        await adminLogin(f.phone, f.password);
+        navigate('/admin');
+      } catch (x) {
+        const code = (x as Error).message;
+        setErr(code === 'too-many-attempts' ? p.errTooMany : code === 'bad-credentials' ? p.errBadCredentials : p.errGeneric);
+      } finally {
+        setBusy(false);
+      }
+      return;
+    }
     if (f.phone.replace(/\D/g, '').length < 9) return setErr(p.errBadPhone);
     if (f.password.length < 6) return setErr(p.errShortPassword);
     if (mode === 'register' && (!f.firstName.trim() || !f.lastName.trim())) return setErr(p.errName);
@@ -89,8 +106,19 @@ function AuthForm() {
         <label className="block">
           <span className={label}>{p.phone}</span>
           <span className="relative block">
-            <span className="pointer-events-none absolute left-5 top-1/2 -translate-y-1/2 text-[0.95rem] text-cream/50">+992</span>
-            <input className="field pl-[4.2rem]" type="tel" inputMode="tel" autoComplete="tel" placeholder="93 123 45 67" value={f.phone} onChange={up('phone')} />
+            {!isAdminLogin && <span className="pointer-events-none absolute left-5 top-1/2 -translate-y-1/2 text-[0.95rem] text-cream/50">+992</span>}
+            <input
+              className={`field ${isAdminLogin ? '' : 'pl-[4.2rem]'}`}
+              type={mode === 'register' ? 'tel' : 'text'}
+              inputMode={mode === 'register' ? 'tel' : undefined}
+              autoComplete={mode === 'register' ? 'tel' : 'username'}
+              autoCapitalize="off"
+              autoCorrect="off"
+              spellCheck={false}
+              placeholder="93 123 45 67"
+              value={f.phone}
+              onChange={up('phone')}
+            />
           </span>
         </label>
         <label className="block">

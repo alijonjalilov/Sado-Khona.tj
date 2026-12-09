@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { LuLibrary, LuLogIn, LuMenu, LuSearch, LuUser, LuX } from 'react-icons/lu';
+import { LuLibrary, LuMenu, LuSearch, LuUser, LuX } from 'react-icons/lu';
 import { useI18n } from '../context/I18nContext';
 import { useUi } from '../context/UiContext';
 import { Link, useLocation } from '../lib/router';
@@ -80,9 +80,6 @@ export function Header() {
             </Link>
             <Link to="/profile" aria-label={t.nav.profile} title={t.nav.profile} className="hidden h-10 w-10 items-center justify-center rounded-full hover:bg-cream/10 sm:inline-flex">
               <LuUser size={19} />
-            </Link>
-            <Link to="/admin" aria-label={t.nav.admin} title={t.nav.admin} className="inline-flex h-10 w-10 items-center justify-center rounded-full hover:bg-cream/10">
-              <LuLogIn size={19} />
             </Link>
             <button
               type="button"
