@@ -16,7 +16,15 @@ export function MainLayout({ children }: { children: ReactNode }) {
   const { t } = useI18n();
   const toast = useToast();
   useEffect(() => {
-    void refresh(); // access date and claim status may have changed since the last visit
+    // access date and claim status may have changed since the last visit / while the tab was in the background
+    void refresh();
+    const onBack = () => document.visibilityState === 'visible' && void refresh();
+    document.addEventListener('visibilitychange', onBack);
+    window.addEventListener('focus', onBack);
+    return () => {
+      document.removeEventListener('visibilitychange', onBack);
+      window.removeEventListener('focus', onBack);
+    };
   }, []);
   useEffect(() => {
     onLocked((work) => {

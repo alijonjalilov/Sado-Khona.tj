@@ -1,18 +1,23 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
-import { LuCheck, LuPlus, LuRefreshCw, LuSearch, LuTrash2, LuX } from 'react-icons/lu';
+import { Fragment, useCallback, useEffect, useMemo, useState } from 'react';
+import { LuCheck, LuChevronDown, LuDownload, LuPlus, LuRefreshCw, LuSearch, LuTrash2, LuX } from 'react-icons/lu';
 import { API_URL, IS_DEMO } from '../config';
 import { useI18n } from '../context/I18nContext';
 import { DEFAULT_PAY, type PaySettings } from '../data/pay';
 import { home } from '../data/store';
+import { workById } from '../data/works';
 import { useAdmin } from './AdminApp';
 import { btnDanger, btnGhost, btnPrimary, Field, input, PageHead, Toggle, useConfirm } from './ui';
 
-interface U { id: string; phone: string; firstName: string; lastName: string; accessUntil: number; createdAt: number; lastSeen?: number }
-interface P { id: string; days: number; amount: number; comment: string; status: string; createdAt: number; decidedAt?: number; user: U | null }
+interface U { id: string; phone: string; firstName: string; lastName: string; accessUntil: number; books?: Record<string, number>; createdAt: number; lastSeen?: number; paidTotal?: number; paidCount?: number; claims?: number }
+interface P { id: string; workId?: string; workIds?: string[]; days: number; amount: number; comment: string; status: string; createdAt: number; decidedAt?: number; user: U | null }
 
 const dt = (ms?: number) => (ms ? new Date(ms).toLocaleString('ru-RU', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : '—');
 const d = (ms?: number) => (ms ? new Date(ms).toLocaleDateString('ru-RU') : '—');
 const phone = (p: string) => `+${p}`;
+const bookName = (id?: string) => (id ? workById(id)?.title.tg ?? id : '');
+const what = (x: P) => (x.workIds ? `${x.workIds.length} на выбор (${x.workIds.map(bookName).join(', ')}), ${x.days} дней` : x.workId ? `книга «${bookName(x.workId)}», ${x.days > 0 ? `${x.days} дней` : 'навсегда'}` : `все книги, ${x.days} дней`);
+const ownedBooks = (u: U) => Object.entries(u.books ?? {}).filter(([, until]) => until > Date.now()).map(([id]) => bookName(id));
+const hasAny = (u: U) => u.accessUntil > Date.now() || ownedBooks(u).length > 0;
 const STATUS: Record<string, string> = { pending: 'Ждёт проверки', confirmed: 'Подтверждена', rejected: 'Отклонена', cancelled: 'Отменена пользователем' };
 
 /** Calls the listener-accounts admin API on the Railway server. */
@@ -43,7 +48,8 @@ function Settings() {
   const setPlan = (i: number, patch: Partial<PaySettings['plans'][number]>) => set({ plans: plans.map((p, j) => (j === i ? { ...p, ...patch } : p)) });
   const problems = [
     s.enabled && !s.number.trim() && 'Укажите номер для перевода',
-    s.enabled && !plans.some((p) => p.price > 0 && p.days > 0) && 'Добавьте хотя бы одну подписку с ценой',
+    s.enabled && !plans.some((p) => p.price > 0 && p.days > 0) && !(s.bookEnabled && s.bookPrice > 0) && !(s.bundleEnabled && s.bundlePrice > 0) && 'Укажите хотя бы одну цену',
+    s.bundleEnabled && (s.bundleSize < 1 || s.bundleDays < 1 || s.bundlePrice <= 0) && 'Для набора на выбор укажите количество, цену и дни',
   ].filter(Boolean) as string[];
 
   return (
@@ -59,8 +65,36 @@ function Settings() {
             <input className={input} type="number" min={0} max={50} value={s.freeParts} onChange={(e) => set({ freeParts: Math.max(0, Number(e.target.value) || 0) })} />
           </Field>
           <Toggle checked={s.freePodcasts} onChange={(v) => set({ freePodcasts: v })} label="Программы (Пресс-клуб и др.) бесплатно" />
+          <div className="rounded-lg border border-cream/10 p-4">
+            <Toggle checked={s.bookEnabled} onChange={(v) => set({ bookEnabled: v })} label="Можно купить одну книгу" />
+            {s.bookEnabled && (
+              <div className="mt-4 flex flex-wrap items-center gap-2">
+                <input className={`${input} w-28`} type="number" min={0} value={s.bookPrice} onChange={(e) => set({ bookPrice: Number(e.target.value) || 0 })} aria-label="Цена одной книги" />
+                <span className="text-sm text-cream/50">сомони за книгу, доступ</span>
+                <select className={`${input} w-40`} value={s.bookDays} onChange={(e) => set({ bookDays: Number(e.target.value) })} aria-label="Срок доступа к книге">
+                  <option value={0}>навсегда</option>
+                  <option value={30}>на 30 дней</option>
+                  <option value={90}>на 90 дней</option>
+                  <option value={365}>на год</option>
+                </select>
+              </div>
+            )}
+          </div>
+          <div className="rounded-lg border border-cream/10 p-4">
+            <Toggle checked={s.bundleEnabled} onChange={(v) => set({ bundleEnabled: v })} label="Набор на выбор (человек сам отмечает галочками)" />
+            {s.bundleEnabled && (
+              <div className="mt-4 flex flex-wrap items-center gap-2 text-sm text-cream/50">
+                <input className={`${input} w-20`} type="number" min={1} value={s.bundleSize} onChange={(e) => set({ bundleSize: Number(e.target.value) || 0 })} aria-label="Сколько материалов" />
+                материалов за
+                <input className={`${input} w-24`} type="number" min={0} value={s.bundlePrice} onChange={(e) => set({ bundlePrice: Number(e.target.value) || 0 })} aria-label="Цена набора" />
+                сомони на
+                <input className={`${input} w-20`} type="number" min={1} value={s.bundleDays} onChange={(e) => set({ bundleDays: Number(e.target.value) || 0 })} aria-label="Дней" />
+                дней
+              </div>
+            )}
+          </div>
           <div>
-            <p className="mb-2 text-[0.8rem] text-cream/60">Подписки</p>
+            <p className="mb-2 text-[0.8rem] text-cream/60">Подписка на все книги</p>
             <div className="space-y-2">
               {plans.map((p, i) => (
                 <div key={p.id} className="flex items-center gap-2">
@@ -115,6 +149,8 @@ export function PaymentsAdmin() {
   const [users, setUsers] = useState<U[]>([]);
   const [err, setErr] = useState('');
   const [q, setQ] = useState('');
+  const [filter, setFilter] = useState<'all' | 'active' | 'none'>('all');
+  const [open, setOpen] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
 
   const load = useCallback(async () => {
@@ -138,7 +174,7 @@ export function PaymentsAdmin() {
   const decide = async (x: P, action: 'confirm' | 'reject') => {
     const who = x.user ? `${x.user.firstName} ${x.user.lastName}` : 'пользователь';
     const text = action === 'confirm'
-      ? `Подтвердить оплату ${x.amount} сомони от «${x.comment}»? ${who} получит доступ на ${x.days} дней.`
+      ? `Подтвердить оплату ${x.amount} сомони от «${x.comment}»? ${who} получит доступ: ${what(x)}.`
       : `Отклонить заявку «${x.comment}» на ${x.amount} сомони? Доступ не откроется.`;
     if (!(await confirm(text, action === 'confirm' ? 'Подтвердить' : 'Отклонить'))) return;
     try {
@@ -175,9 +211,21 @@ export function PaymentsAdmin() {
   const shown = useMemo(() => {
     const s = q.trim().toLowerCase();
     const digits = s.replace(/\D/g, '');
-    return s ? users.filter((u) => `${u.firstName} ${u.lastName}`.toLowerCase().includes(s) || (digits.length > 2 && u.phone.includes(digits))) : users;
-  }, [users, q]);
-  const active = users.filter((u) => u.accessUntil > Date.now()).length;
+    const byText = s ? users.filter((u) => `${u.firstName} ${u.lastName}`.toLowerCase().includes(s) || (digits.length > 2 && u.phone.includes(digits))) : users;
+    return byText.filter((u) => (filter === 'all' ? true : filter === 'active' ? hasAny(u) : !hasAny(u)));
+  }, [users, q, filter]);
+  const exportCsv = () => {
+    const rows = [['Имя', 'Фамилия', 'Телефон', 'Подписка до', 'Книги', 'Оплачено, сомони', 'Оплат', 'Регистрация', 'Последний визит']];
+    for (const u of users) rows.push([u.firstName, u.lastName, phone(u.phone), u.accessUntil > Date.now() ? d(u.accessUntil) : '', ownedBooks(u).join('; '), String(u.paidTotal ?? 0), String(u.paidCount ?? 0), dt(u.createdAt), u.lastSeen ? dt(u.lastSeen) : '']);
+    const csv = '\ufeff' + rows.map((r) => r.map((c) => `"${String(c).replace(/"/g, '""')}"`).join(';')).join('\n');
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
+    a.download = `sado-khona-subscribers-${new Date().toISOString().slice(0, 10)}.csv`;
+    a.click();
+    URL.revokeObjectURL(a.href);
+  };
+  const active = users.filter(hasAny).length;
+  const revenue = users.reduce((n, u) => n + (u.paidTotal ?? 0), 0);
 
   return (
     <>
@@ -204,7 +252,7 @@ export function PaymentsAdmin() {
                   <li key={x.id} className="flex flex-col gap-3 p-4 sm:flex-row sm:items-center">
                     <div className="min-w-0 flex-1">
                       <p className="font-serif text-lg">«{x.comment}» — {x.amount} сомони</p>
-                      <p className="text-[0.8rem] text-cream/55">{x.user ? phone(x.user.phone) : ''} · {x.days} дней · заявка {dt(x.createdAt)}</p>
+                      <p className="text-[0.8rem] text-cream/55">{x.user ? phone(x.user.phone) : ''} · {what(x)} · заявка {dt(x.createdAt)}</p>
                     </div>
                     <div className="flex gap-2">
                       <button type="button" className={btnPrimary} onClick={() => decide(x, 'confirm')}><LuCheck size={15} /> Подтвердить</button>
@@ -217,48 +265,117 @@ export function PaymentsAdmin() {
           </section>
 
           <section className="mt-10">
-            <div className="flex flex-wrap items-end justify-between gap-4">
-              <h2 className="font-serif text-[1.35rem]">
-                Слушатели <span className="text-cream/40">{users.length}</span>
-                <span className="ml-3 text-sm text-cream/50">с подпиской: {active}</span>
-              </h2>
+            <h2 className="font-serif text-[1.35rem]">Подписчики</h2>
+            <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
+              {[['Зарегистрировано', users.length], ['С доступом сейчас', active], ['Без доступа', users.length - active], ['Получено всего', `${revenue} сом.`]].map(([k, v]) => (
+                <div key={k as string} className="rounded-lg bg-cream/[0.05] px-4 py-3">
+                  <p className="text-[0.75rem] text-cream/50">{k}</p>
+                  <p className="mt-1 font-serif text-2xl tabular-nums">{v}</p>
+                </div>
+              ))}
+            </div>
+            <div className="mt-5 flex flex-wrap items-center gap-3">
+              <div className="flex rounded-lg border border-cream/15 p-0.5 text-sm" role="tablist">
+                {([['all', 'Все'], ['active', 'С доступом'], ['none', 'Без доступа']] as const).map(([k, v]) => (
+                  <button key={k} type="button" role="tab" aria-selected={filter === k} onClick={() => setFilter(k)} className={`h-8 rounded-md px-3 ${filter === k ? 'bg-cream text-ink' : 'text-cream/70 hover:text-cream'}`}>{v}</button>
+                ))}
+              </div>
               <label className="relative block w-full sm:w-64">
                 <LuSearch size={15} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-cream/40" />
-                <input className={`${input} pl-9`} value={q} onChange={(e) => setQ(e.target.value)} placeholder="Имя или номер" aria-label="Поиск слушателя" />
+                <input className={`${input} pl-9`} value={q} onChange={(e) => setQ(e.target.value)} placeholder="Имя или номер" aria-label="Поиск подписчика" />
               </label>
+              <button type="button" className={`${btnGhost} sm:ml-auto`} onClick={exportCsv} disabled={!users.length}><LuDownload size={15} /> Скачать список (Excel)</button>
             </div>
             <div className="mt-4 overflow-x-auto rounded-xl border border-cream/10">
-              <table className="w-full min-w-[720px] text-sm">
+              <table className="w-full min-w-[900px] text-sm">
                 <thead className="text-left text-[0.75rem] text-cream/50">
                   <tr className="border-b border-cream/10">
                     <th className="px-4 py-3 font-normal">Имя</th>
                     <th className="px-4 py-3 font-normal">Номер</th>
-                    <th className="px-4 py-3 font-normal">Подписка до</th>
+                    <th className="px-4 py-3 font-normal">Доступ</th>
+                    <th className="px-4 py-3 font-normal">Оплачено</th>
                     <th className="px-4 py-3 font-normal">Регистрация</th>
+                    <th className="px-4 py-3 font-normal">Был на сайте</th>
                     <th className="px-4 py-3 font-normal" />
                   </tr>
                 </thead>
                 <tbody>
                   {shown.map((u) => {
                     const on = u.accessUntil > Date.now();
+                    const books = ownedBooks(u);
+                    const isOpen = open === u.id;
+                    const mine = payments.filter((x) => x.user?.id === u.id);
                     return (
-                      <tr key={u.id} className="border-b border-cream/5 last:border-0">
-                        <td className="px-4 py-3">{u.firstName} {u.lastName}</td>
-                        <td className="px-4 py-3 tabular-nums text-cream/70">{phone(u.phone)}</td>
-                        <td className={`px-4 py-3 tabular-nums ${on ? 'text-cream' : 'text-cream/40'}`}>{on ? d(u.accessUntil) : 'нет'}</td>
-                        <td className="px-4 py-3 tabular-nums text-cream/50">{d(u.createdAt)}</td>
-                        <td className="px-4 py-3">
-                          <div className="flex justify-end gap-1.5">
-                            <button type="button" className={`${btnGhost} h-8 px-3 text-[0.8rem]`} onClick={() => userAction(u, { grantDays: 30 }, `Дать ${u.firstName} ${u.lastName} доступ ещё на 30 дней без заявки?`, 'Дать доступ')}>+30 дней</button>
-                            {on && <button type="button" className={`${btnGhost} h-8 px-3 text-[0.8rem]`} onClick={() => userAction(u, { revoke: true }, `Закрыть доступ для ${u.firstName} ${u.lastName}?`, 'Закрыть')}>Закрыть</button>}
-                            <button type="button" className={`${btnGhost} h-8 px-3 text-[0.8rem]`} onClick={() => resetPassword(u)}>Новый пароль</button>
-                          </div>
-                        </td>
-                      </tr>
+                      <Fragment key={u.id}>
+                        <tr className={`border-b border-cream/5 ${isOpen ? 'bg-cream/[0.04]' : 'hover:bg-cream/[0.02]'}`}>
+                          <td className="px-4 py-3">
+                            <button type="button" onClick={() => setOpen(isOpen ? null : u.id)} className="inline-flex items-center gap-2 text-left hover:underline hover:underline-offset-4" aria-expanded={isOpen}>
+                              <LuChevronDown size={14} className={`shrink-0 text-cream/40 transition-transform ${isOpen ? 'rotate-180' : ''}`} />
+                              {u.firstName} {u.lastName}
+                            </button>
+                          </td>
+                          <td className="px-4 py-3 tabular-nums text-cream/70">{phone(u.phone)}</td>
+                          <td className="px-4 py-3 text-[0.82rem]">
+                            {on && <span className="block text-cream">Все книги до {d(u.accessUntil)}</span>}
+                            {books.length > 0 && <span className="block text-cream/75">{books.length === 1 ? books[0] : `${books.length} книг`}</span>}
+                            {!on && !books.length && <span className="text-cream/35">нет</span>}
+                          </td>
+                          <td className="px-4 py-3 tabular-nums">{u.paidTotal ? `${u.paidTotal} сом. (${u.paidCount})` : <span className="text-cream/35">—</span>}</td>
+                          <td className="px-4 py-3 tabular-nums text-cream/50">{d(u.createdAt)}</td>
+                          <td className="px-4 py-3 tabular-nums text-cream/50">{u.lastSeen ? d(u.lastSeen) : '—'}</td>
+                          <td className="px-4 py-3">
+                            <div className="flex justify-end gap-1.5">
+                              <button type="button" className={`${btnGhost} h-8 px-3 text-[0.8rem]`} onClick={() => userAction(u, { grantDays: 30 }, `Дать ${u.firstName} ${u.lastName} доступ ко всем книгам ещё на 30 дней без заявки?`, 'Дать доступ')}>+30 дней</button>
+                              {on && <button type="button" className={`${btnGhost} h-8 px-3 text-[0.8rem]`} onClick={() => userAction(u, { revoke: true }, `Закрыть доступ ко всем книгам для ${u.firstName} ${u.lastName}?`, 'Закрыть')}>Закрыть</button>}
+                              <button type="button" className={`${btnGhost} h-8 px-3 text-[0.8rem]`} onClick={() => resetPassword(u)}>Новый пароль</button>
+                            </div>
+                          </td>
+                        </tr>
+                        {isOpen && (
+                          <tr className="border-b border-cream/10 bg-cream/[0.04]">
+                            <td colSpan={7} className="px-4 pb-5 pt-1">
+                              <div className="grid grid-cols-1 gap-6 pl-6 md:grid-cols-3">
+                                <dl className="space-y-1.5 text-[0.82rem]">
+                                  <div><dt className="inline text-cream/45">Имя и фамилия: </dt><dd className="inline">{u.firstName} {u.lastName}</dd></div>
+                                  <div><dt className="inline text-cream/45">Телефон: </dt><dd className="inline tabular-nums">{phone(u.phone)}</dd></div>
+                                  <div><dt className="inline text-cream/45">Регистрация: </dt><dd className="inline tabular-nums">{dt(u.createdAt)}</dd></div>
+                                  <div><dt className="inline text-cream/45">Последний визит: </dt><dd className="inline tabular-nums">{u.lastSeen ? dt(u.lastSeen) : '—'}</dd></div>
+                                  <div><dt className="inline text-cream/45">Все книги: </dt><dd className="inline">{on ? `до ${d(u.accessUntil)}` : 'нет'}</dd></div>
+                                  <div><dt className="inline text-cream/45">Оплачено: </dt><dd className="inline">{u.paidTotal ?? 0} сомони, оплат: {u.paidCount ?? 0}</dd></div>
+                                </dl>
+                                <div>
+                                  <p className="mb-1.5 text-[0.75rem] text-cream/45">Открытые книги</p>
+                                  {Object.entries(u.books ?? {}).length ? (
+                                    <ul className="space-y-1 text-[0.82rem]">
+                                      {Object.entries(u.books ?? {}).map(([id, until]) => (
+                                        <li key={id} className={until > Date.now() ? '' : 'text-cream/35 line-through'}>
+                                          {bookName(id)} <span className="text-cream/45">· {until > Date.UTC(2099, 0, 1) ? 'навсегда' : `до ${d(until)}`}</span>
+                                        </li>
+                                      ))}
+                                    </ul>
+                                  ) : <p className="text-[0.82rem] text-cream/35">—</p>}
+                                </div>
+                                <div>
+                                  <p className="mb-1.5 text-[0.75rem] text-cream/45">Заявки на оплату</p>
+                                  {mine.length ? (
+                                    <ul className="space-y-1 text-[0.82rem]">
+                                      {mine.map((x) => (
+                                        <li key={x.id}>
+                                          <span className="tabular-nums text-cream/50">{d(x.createdAt)}</span> · {x.amount} сом. · {what(x)} · <span className={x.status === 'confirmed' ? 'text-cream' : 'text-cream/45'}>{STATUS[x.status]}</span>
+                                        </li>
+                                      ))}
+                                    </ul>
+                                  ) : <p className="text-[0.82rem] text-cream/35">—</p>}
+                                </div>
+                              </div>
+                            </td>
+                          </tr>
+                        )}
+                      </Fragment>
                     );
                   })}
                   {shown.length === 0 && (
-                    <tr><td colSpan={5} className="px-4 py-6 text-center text-cream/45">{users.length ? 'Никого не найдено.' : 'Пока никто не зарегистрировался.'}</td></tr>
+                    <tr><td colSpan={7} className="px-4 py-6 text-center text-cream/45">{users.length ? 'Никого не найдено.' : 'Пока никто не зарегистрировался.'}</td></tr>
                   )}
                 </tbody>
               </table>
@@ -272,7 +389,7 @@ export function PaymentsAdmin() {
                 {history.map((x) => (
                   <li key={x.id} className="flex flex-wrap gap-x-4 py-2.5">
                     <span className="w-36 tabular-nums text-cream/50">{dt(x.decidedAt ?? x.createdAt)}</span>
-                    <span className="flex-1">«{x.comment}» — {x.amount} сомони, {x.days} дней</span>
+                    <span className="flex-1">«{x.comment}» — {x.amount} сомони, {what(x)}</span>
                     <span className={x.status === 'confirmed' ? 'text-cream' : 'text-cream/45'}>{STATUS[x.status] ?? x.status}</span>
                   </li>
                 ))}

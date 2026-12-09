@@ -20,6 +20,15 @@ export interface PaySettings {
   /** Programmes (podcasts) stay free. */
   freePodcasts: boolean;
   plans: PayPlan[];
+  /** Buying a single title: on/off, price, and how long it stays open (0 = forever). */
+  bookEnabled: boolean;
+  bookPrice: number;
+  bookDays: number;
+  /** A set picked by the listener: up to bundleSize titles for bundlePrice, open bundleDays. */
+  bundleEnabled: boolean;
+  bundleSize: number;
+  bundlePrice: number;
+  bundleDays: number;
   /** Where to transfer: bank or wallet, number, holder's name, optional QR image URL. */
   bank: string;
   number: string;
@@ -32,6 +41,13 @@ export const DEFAULT_PAY: PaySettings = {
   freeParts: 1,
   freePodcasts: true,
   plans: [{ id: 'm1', days: 30, price: 30 }],
+  bookEnabled: true,
+  bookPrice: 15,
+  bookDays: 0,
+  bundleEnabled: true,
+  bundleSize: 10,
+  bundlePrice: 300,
+  bundleDays: 50,
   bank: 'Алиф',
   number: '',
   holder: '',

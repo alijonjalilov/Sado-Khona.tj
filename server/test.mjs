@@ -113,7 +113,7 @@ r = await fetch(`${base}/api/admin/users`, { headers: { Authorization: `Bearer $
 ok('listener token cannot use admin API → 401', r.status === 401);
 r = await post('/api/user/payments', { planId: 'm1' }, utok);
 ok('pay while payments are off → 409', r.status === 409);
-await fetch(`${base}/api/content`, { method: 'PUT', headers: { Authorization: `Bearer ${token}` }, body: JSON.stringify({ ...content, home: { pay: { enabled: true, plans: [{ id: 'm1', days: 30, price: 30 }] } } }) });
+await fetch(`${base}/api/content`, { method: 'PUT', headers: { Authorization: `Bearer ${token}` }, body: JSON.stringify({ ...content, home: { pay: { enabled: true, bookEnabled: false, bundleEnabled: false, plans: [{ id: 'm1', days: 30, price: 30 }] } } }) });
 r = await post('/api/user/payments', { planId: 'm1', amount: 1 }, utok);
 let pays = (await j(r))?.payments;
 ok('claim "I have paid" → pending, price from server, comment = name', r.status === 200 && pays?.[0]?.status === 'pending' && pays[0].amount === 30 && pays[0].comment === 'Алиҷон Ҷалилов');
@@ -136,6 +136,30 @@ r = await post('/api/user/payments', { planId: 'm1' }, utok);
 pays = (await j(r))?.payments;
 r = await post(`/api/user/payments/${pays[0].id}`, null, utok, 'DELETE');
 ok('user cancels own pending claim', (await j(r))?.payments?.[0]?.status === 'cancelled');
+
+// one book
+r = await post('/api/user/payments', { planId: 'book', workId: 'kiyomat' }, utok);
+ok('book purchase while switched off → 409', r.status === 409);
+await fetch(`${base}/api/content`, { method: 'PUT', headers: { Authorization: `Bearer ${token}` }, body: JSON.stringify({ ...content, home: { pay: { enabled: true, bookEnabled: true, bookPrice: 15, bookDays: 0, plans: [{ id: 'm1', days: 30, price: 30 }] } } }) });
+r = await post('/api/user/payments', { planId: 'book', workId: '../etc' }, utok);
+ok('bad book id → 409', r.status === 409);
+r = await post('/api/user/payments', { planId: 'book', workId: 'kiyomat' }, utok);
+pays = (await j(r))?.payments;
+ok('book claim → price from settings', pays?.[0]?.amount === 15 && pays[0].workId === 'kiyomat');
+r = await post(`/api/admin/payments/${pays[0].id}`, { action: 'confirm' }, token);
+const bu = (await j(r))?.payment?.user;
+ok('confirm book → only that book, forever', bu?.books?.kiyomat > Date.UTC(2099, 0, 1) && Object.keys(bu.books).length === 1);
+
+// a set of titles
+await fetch(`${base}/api/content`, { method: 'PUT', headers: { Authorization: `Bearer ${token}` }, body: JSON.stringify({ ...content, home: { pay: { enabled: true, bundleEnabled: true, bundleSize: 3, bundlePrice: 300, bundleDays: 50, plans: [] } } }) });
+r = await post('/api/user/payments', { planId: 'bundle', workIds: ['a', 'b', 'c', 'd'] }, utok);
+ok('bundle over the limit → 409', r.status === 409);
+r = await post('/api/user/payments', { planId: 'bundle', workIds: ['a', 'b', 'b'] }, utok);
+pays = (await j(r))?.payments;
+ok('bundle claim → fixed price, duplicates removed', pays?.[0]?.amount === 300 && pays[0].workIds.length === 2);
+r = await post(`/api/admin/payments/${pays[0].id}`, { action: 'confirm' }, token);
+const bb = (await j(r))?.payment?.user?.books;
+ok('confirm bundle → each title for 50 days', Math.abs(bb?.a - (Date.now() + 50 * 86400000)) < 60000 && bb?.b === bb?.a);
 
 let last;
 for (let i = 0; i < 10; i++) last = await login('admin', 'guess' + i);

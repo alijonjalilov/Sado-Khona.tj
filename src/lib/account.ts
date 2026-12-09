@@ -15,10 +15,14 @@ export interface AccountUser {
   firstName: string;
   lastName: string;
   accessUntil: number;
+  /** Titles bought one by one: work id → open until (ms). */
+  books?: Record<string, number>;
 }
 export interface PaymentClaim {
   id: string;
   planId: string;
+  workId?: string;
+  workIds?: string[];
   days: number;
   amount: number;
   comment: string;
@@ -90,8 +94,8 @@ export async function refresh() {
     /* offline: keep what we have */
   }
 }
-export async function claimPayment(planId: string) {
-  const d = await call('/api/user/payments', { method: 'POST', body: JSON.stringify({ planId }) });
+export async function claimPayment(planId: string, workId?: string, workIds?: string[]) {
+  const d = await call('/api/user/payments', { method: 'POST', body: JSON.stringify({ planId, workId, workIds }) });
   set({ payments: d.payments || [] });
 }
 export async function cancelClaim(id: string) {
@@ -99,11 +103,14 @@ export async function cancelClaim(id: string) {
   set({ payments: d.payments || [] });
 }
 
+/** Subscription to everything. */
 export const hasAccess = () => !!state.user && state.user.accessUntil > Date.now();
+/** This title is open: subscription, or bought on its own. */
+export const ownsWork = (id: string) => hasAccess() || (state.user?.books?.[id] ?? 0) > Date.now();
 
 /** This part needs a subscription the listener does not have (the admin, logged in, hears everything). */
 export function chapterLocked(work: Work, index: number) {
-  return isPaidPart(work, index) && !hasAccess() && !readSession();
+  return isPaidPart(work, index) && !ownsWork(work.id) && !readSession();
 }
 
 /** Player hook: called when a locked part is requested; set by the app shell. */

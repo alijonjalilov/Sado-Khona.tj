@@ -2,10 +2,12 @@ import { type FormEvent, useEffect, useState } from 'react';
 import { LuCheck, LuCopy, LuLock, LuLogOut, LuUser } from 'react-icons/lu';
 import { useI18n } from '../context/I18nContext';
 import { useToast } from '../context/ToastContext';
-import { pay, type PayPlan } from '../data/pay';
-import { workById } from '../data/works';
+import { isPaidPart, pay } from '../data/pay';
+import type { Work } from '../data/types';
+import { workById, works } from '../data/works';
+import { normalize } from '../lib/format';
 import {
-  ACCOUNTS_AVAILABLE, AccountError, cancelClaim, claimPayment, hasAccess, login, logout, refresh, register, useAccount,
+  ACCOUNTS_AVAILABLE, AccountError, cancelClaim, claimPayment, hasAccess, login, logout, ownsWork, refresh, register, useAccount,
 } from '../lib/account';
 import { fill } from '../lib/format';
 import { useMeta } from '../hooks/useMeta';
@@ -130,13 +132,37 @@ function CopyLine({ value }: { value: string }) {
   );
 }
 
-function PayPanel() {
-  const { t } = useI18n();
+interface Option { key: string; planId: string; workId?: string; price: number; label: string; sub: string }
+
+function PayPanel({ want }: { want?: Work }) {
+  const { t, l } = useI18n();
   const p = t.profile;
   const acc = useAccount();
   const errText = useErr();
   const settings = pay();
-  const [plan, setPlan] = useState<PayPlan | null>(settings.plans[0] ?? null);
+  const termOf = (days: number) => (days > 0 ? fill(p.openFor, { n: days }) : p.forever);
+  const options: Option[] = [
+    ...(want && settings.bookEnabled && settings.bookPrice > 0 && isPaidPart(want, want.chapters.length - 1) && !ownsWork(want.id)
+      ? [{ key: 'book', planId: 'book', workId: want.id, price: settings.bookPrice, label: `${p.bookOnly}: «${l(want.title)}»`, sub: termOf(settings.bookDays) }]
+      : []),
+    ...(settings.bundleEnabled && settings.bundlePrice > 0 && settings.bundleDays > 0 && settings.bundleSize > 0
+      ? [{ key: 'bundle', planId: 'bundle', price: settings.bundlePrice, label: fill(p.bundle, { n: settings.bundleSize }), sub: fill(p.days, { n: settings.bundleDays }) }]
+      : []),
+    ...settings.plans.filter((x) => x.price > 0 && x.days > 0).map((x) => ({ key: x.id, planId: x.id, price: x.price, label: p.allBooks, sub: fill(p.days, { n: x.days }) })),
+  ];
+  const [chosen, setChosen] = useState<string>(options[0]?.key ?? '');
+  const plan = options.find((o) => o.key === chosen) ?? options[0] ?? null;
+  // titles for the "pick N" set: those with paid parts the listener does not own yet
+  const candidates = works.filter((w) => w.chapters.some((_, i) => isPaidPart(w, i)) && !ownsWork(w.id));
+  const [picked, setPicked] = useState<string[]>(want && candidates.some((w) => w.id === want.id) ? [want.id] : []);
+  const [q, setQ] = useState('');
+  const togglePick = (id: string) => {
+    setErr('');
+    if (picked.includes(id)) return setPicked(picked.filter((x) => x !== id));
+    if (picked.length >= settings.bundleSize) return setErr(fill(p.bundleFull, { n: settings.bundleSize }));
+    setPicked([...picked, id]);
+  };
+  const list = candidates.filter((w) => !q.trim() || normalize(`${l(w.title)} ${w.title.tg}`).includes(normalize(q)));
   const [err, setErr] = useState('');
   const [busy, setBusy] = useState(false);
   const pending = acc.payments.find((x) => x.status === 'pending');
@@ -160,7 +186,12 @@ function PayPanel() {
   if (pending) {
     return (
       <div className="rounded-xl border border-cream/15 p-6">
-        <p className="font-serif text-xl">{fill(p.pending, { amount: money(pending.amount), d: fill(p.days, { n: pending.days }) })}</p>
+        <p className="font-serif text-xl">
+          {fill(p.pending, {
+            amount: money(pending.amount),
+            d: pending.workIds ? `${fill(p.bundleItems, { k: pending.workIds.length })}, ${fill(p.days, { n: pending.days })}` : pending.workId ? `«${l(workById(pending.workId)?.title ?? { tg: pending.workId, ru: pending.workId, en: pending.workId })}», ${termOf(pending.days)}` : fill(p.days, { n: pending.days }),
+          })}
+        </p>
         <button type="button" className="btn-ghost mt-5" disabled={busy} onClick={() => act(() => cancelClaim(pending.id))}>
           {p.cancel}
         </button>
@@ -178,21 +209,46 @@ function PayPanel() {
       {last?.status === 'rejected' && <p className="mb-6 text-[0.95rem] text-red-soft">{p.rejected}</p>}
 
       <h2 className="text-sm text-cream/50">{p.choosePlan}</h2>
-      <div className="mt-3 flex flex-wrap gap-3" role="radiogroup" aria-label={p.choosePlan}>
-        {settings.plans.filter((x) => x.price > 0 && x.days > 0).map((x) => (
+      <div className="mt-3 flex flex-col gap-3 sm:flex-row sm:flex-wrap" role="radiogroup" aria-label={p.choosePlan}>
+        {options.map((x) => (
           <button
-            key={x.id}
+            key={x.key}
             type="button"
             role="radio"
-            aria-checked={plan?.id === x.id}
-            onClick={() => setPlan(x)}
-            className={`rounded-xl border px-5 py-3 text-left ${plan?.id === x.id ? 'border-cream bg-cream text-ink' : 'border-cream/20 hover:border-cream/50'}`}
+            aria-checked={plan?.key === x.key}
+            onClick={() => setChosen(x.key)}
+            className={`max-w-xs rounded-xl border px-5 py-3 text-left ${plan?.key === x.key ? 'border-cream bg-cream text-ink' : 'border-cream/20 hover:border-cream/50'}`}
           >
             <span className="block font-serif text-[1.3rem]">{money(x.price)}</span>
-            <span className={`text-[0.8rem] ${plan?.id === x.id ? 'text-ink/60' : 'text-cream/55'}`}>{fill(p.days, { n: x.days })}</span>
+            <span className={`block text-[0.85rem] ${plan?.key === x.key ? 'text-ink' : 'text-cream/80'}`}>{x.label}</span>
+            <span className={`text-[0.8rem] ${plan?.key === x.key ? 'text-ink/60' : 'text-cream/55'}`}>{x.sub}</span>
           </button>
         ))}
       </div>
+
+      {plan?.key === 'bundle' && (
+        <div className="mt-8">
+          <div className="flex flex-wrap items-end justify-between gap-3">
+            <h2 className="text-sm text-cream/50">{p.bundlePick}</h2>
+            <span className="text-sm tabular-nums text-cream">{fill(p.bundleCount, { k: picked.length, n: settings.bundleSize })}</span>
+          </div>
+          <input className="field mt-3" value={q} onChange={(e) => setQ(e.target.value)} placeholder={p.search} aria-label={p.search} />
+          <ul className="mt-3 max-h-[22rem] divide-y divide-cream/10 overflow-y-auto rounded-xl border border-cream/10">
+            {list.map((w) => {
+              const on = picked.includes(w.id);
+              return (
+                <li key={w.id}>
+                  <label className={`flex cursor-pointer items-center gap-3 px-4 py-2.5 ${on ? 'bg-cream/[0.06]' : 'hover:bg-cream/[0.03]'}`}>
+                    <input type="checkbox" checked={on} onChange={() => togglePick(w.id)} className="h-4 w-4 accent-[#8F2929]" />
+                    <span className="min-w-0 flex-1 truncate font-serif text-[1.02rem]">{l(w.title)}</span>
+                    <span className="shrink-0 text-[0.75rem] text-cream/45">{t.types[w.type]}</span>
+                  </label>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      )}
 
       {plan && (
         <>
@@ -210,7 +266,7 @@ function PayPanel() {
             </li>
             <li className="border-t border-cream/10 pt-4">
               <p className="mb-3 text-[0.85rem] text-cream/60">3. {p.step3}</p>
-              <button type="button" className="btn-red" disabled={busy || !settings.number} onClick={() => act(() => claimPayment(plan.id))}>
+              <button type="button" className="btn-red" disabled={busy || !settings.number} onClick={() => plan.key === 'bundle' && !picked.length ? setErr(p.bundleEmpty) : act(() => claimPayment(plan.planId, plan.workId, plan.key === 'bundle' ? picked : undefined))}>
                 {p.paid}
               </button>
               {err && <p role="alert" className="mt-3 text-sm text-red-soft">{err}</p>}
@@ -229,9 +285,13 @@ export function AccountPage() {
   const { query } = useLocation();
   const want = workById(query.get('w') ?? '');
   useMeta(`${p.title} — SADO-KHONA`, p.text);
+  const waiting = acc.payments.some((x) => x.status === 'pending');
   useEffect(() => {
     void refresh();
-  }, []);
+    if (!waiting) return;
+    const id = window.setInterval(() => void refresh(), 20_000); // the admin may confirm any moment
+    return () => window.clearInterval(id);
+  }, [waiting]);
   const user = acc.user;
   const settings = pay();
 
@@ -239,7 +299,7 @@ export function AccountPage() {
     <div className="wrap pt-28 sm:pt-32">
       <h1 className="display text-[clamp(3rem,8vw,6.5rem)]">{p.title}</h1>
 
-      {want && settings.enabled && !hasAccess() && (
+      {want && settings.enabled && !ownsWork(want.id) && isPaidPart(want, want.chapters.length - 1) && (
         <p className="mt-6 flex max-w-2xl items-start gap-3 rounded-xl border border-red-soft/40 bg-red/15 px-5 py-4 text-[0.95rem]">
           <LuLock size={18} className="mt-0.5 shrink-0 text-red-soft" />
           <span>
@@ -273,6 +333,22 @@ export function AccountPage() {
             <p className={`mt-6 text-[0.95rem] ${hasAccess() ? 'text-cream' : 'text-cream/55'}`}>
               {hasAccess() ? fill(p.accessUntil, { d: fmtDate(user.accessUntil) }) : settings.enabled ? p.noAccess : p.allFree}
             </p>
+            {Object.entries(user.books ?? {}).some(([, until]) => until > Date.now()) && (
+              <div className="mt-8">
+                <h2 className="text-sm text-cream/50">{p.myBooks}</h2>
+                <ul className="mt-2 divide-y divide-cream/10">
+                  {Object.entries(user.books ?? {}).filter(([, until]) => until > Date.now()).map(([id, until]) => {
+                    const w = workById(id);
+                    return w ? (
+                      <li key={id} className="py-2.5">
+                        <Link to={`/work/${id}`} className="font-serif text-lg hover:underline hover:underline-offset-4">{l(w.title)}</Link>
+                        <span className="ml-2 text-[0.8rem] text-cream/50">{until > Date.UTC(2099, 0, 1) ? p.bookOpenForever : fill(p.bookOpenUntil, { d: fmtDate(until) })}</span>
+                      </li>
+                    ) : null;
+                  })}
+                </ul>
+              </div>
+            )}
             <div className="mt-8 flex flex-wrap gap-3">
               <Link to="/library" className="btn-ghost">{p.toLibrary}</Link>
               <button type="button" className="btn-ghost" onClick={logout}>
@@ -280,7 +356,7 @@ export function AccountPage() {
               </button>
             </div>
           </div>
-          {settings.enabled && <PayPanel />}
+          {settings.enabled && <PayPanel key={want?.id ?? ''} want={want} />}
         </div>
       )}
     </div>

@@ -21,7 +21,7 @@
 //   POST /api/user/register            { phone, password, firstName, lastName } → { token, user }
 //   POST /api/user/login               { phone, password } → { token, user }
 //   GET  /api/user/me                  (user token) → { user, payments, token? }
-//   POST /api/user/payments            (user token) { planId } → "I have paid": creates a claim for the admin
+//   POST /api/user/payments            (user token) { planId } or { planId: 'book', workId } → "I have paid": a claim for the admin
 //   DELETE /api/user/payments/:id      (user token) cancel own pending claim
 //   GET  /api/admin/payments           (admin token) → claims with user info
 //   POST /api/admin/payments/:id       (admin token) { action: confirm | reject }
@@ -178,7 +178,8 @@ async function checkPassword(pw, stored) {
   const again = (await hashPassword(pw, salt)).split('$')[2];
   return crypto.timingSafeEqual(Buffer.from(again, 'hex'), Buffer.from(hex, 'hex'));
 }
-const publicUser = (u) => ({ id: u.id, phone: u.phone, firstName: u.firstName, lastName: u.lastName, accessUntil: u.accessUntil || 0, createdAt: u.createdAt });
+const FOREVER = Date.UTC(2100, 0, 1);
+const publicUser = (u) => ({ id: u.id, phone: u.phone, firstName: u.firstName, lastName: u.lastName, accessUntil: u.accessUntil || 0, books: u.books || {}, createdAt: u.createdAt });
 const userToken = (u) => sign({ sub: u.id, role: 'user', exp: Date.now() + USER_SESSION_MS });
 async function readJson(req) {
   try {
@@ -188,9 +189,12 @@ async function readJson(req) {
   }
 }
 /** Payment settings come from the saved site content (set in the admin panel), never from the browser. */
+// Same defaults as the site (src/data/pay.ts → DEFAULT_PAY), for fields saved before they existed.
+const PAY_DEFAULTS = { bookEnabled: true, bookPrice: 15, bookDays: 0, bundleEnabled: true, bundleSize: 10, bundlePrice: 300, bundleDays: 50 };
 async function paySettings() {
   try {
-    return JSON.parse(await fs.readFile(CONTENT_FILE, 'utf8'))?.home?.pay || null;
+    const pay = JSON.parse(await fs.readFile(CONTENT_FILE, 'utf8'))?.home?.pay;
+    return pay ? { ...PAY_DEFAULTS, ...pay } : null;
   } catch {
     return null;
   }
@@ -341,7 +345,10 @@ async function handle(req, res) {
       const mine = () => db.payments.filter((x) => x.userId === u.id).slice(-10).reverse();
 
       if (url.pathname === '/api/user/me' && req.method === 'GET') {
-        u.lastSeen = Date.now();
+        if (Date.now() - (u.lastSeen || 0) > 60 * 60 * 1000) {
+          u.lastSeen = Date.now(); // last visit, stored at most once an hour
+          await saveUsers();
+        }
         // sliding session: refresh the token once it is more than a week old
         const fresh = p.exp - Date.now() < USER_SESSION_MS - 7 * DAY ? userToken(u) : undefined;
         return send(res, 200, { user: publicUser(u), payments: mine(), token: fresh });
@@ -350,11 +357,23 @@ async function handle(req, res) {
       if (url.pathname === '/api/user/payments' && req.method === 'POST') {
         const b = await readJson(req);
         const pay = await paySettings();
-        const plan = pay?.enabled && (pay.plans || []).find((x) => x.id === b?.planId && x.price > 0 && x.days > 0);
+        let plan;
+        if (b?.planId === 'book') {
+          // one title: price and term from the settings; days 0 = forever
+          const workId = String(b.workId || '');
+          if (pay?.enabled && pay.bookEnabled && pay.bookPrice > 0 && /^[a-z0-9-]{1,80}$/.test(workId))
+            plan = { id: 'book', workId, days: Math.max(0, Number(pay.bookDays) || 0), price: pay.bookPrice };
+        } else if (b?.planId === 'bundle') {
+          // a set of titles picked by the listener: up to bundleSize, fixed price and term
+          const ids = [...new Set(Array.isArray(b.workIds) ? b.workIds.map(String) : [])];
+          const size = Math.max(1, Number(pay?.bundleSize) || 0);
+          if (pay?.enabled && pay.bundleEnabled && pay.bundlePrice > 0 && pay.bundleDays > 0 && ids.length >= 1 && ids.length <= size && ids.every((id) => /^[a-z0-9-]{1,80}$/.test(id)))
+            plan = { id: 'bundle', workIds: ids, days: Number(pay.bundleDays), price: pay.bundlePrice };
+        } else plan = pay?.enabled && (pay.plans || []).find((x) => x.id === b?.planId && x.price > 0 && x.days > 0);
         if (!plan) return send(res, 409, { error: 'plan-unavailable' });
         if (db.payments.some((x) => x.userId === u.id && x.status === 'pending')) return send(res, 409, { error: 'already-pending' });
         db.payments.push({
-          id: crypto.randomBytes(6).toString('hex'), userId: u.id, planId: plan.id, days: plan.days, amount: plan.price,
+          id: crypto.randomBytes(6).toString('hex'), userId: u.id, planId: plan.id, ...(plan.workId ? { workId: plan.workId } : {}), ...(plan.workIds ? { workIds: plan.workIds } : {}), days: plan.days, amount: plan.price,
           comment: `${u.firstName} ${u.lastName}`, status: 'pending', createdAt: Date.now(),
         });
         await saveUsers();
@@ -390,7 +409,10 @@ async function handle(req, res) {
       if (!x || x.status !== 'pending') return send(res, 409, { error: 'not-pending' });
       const u = db.users.find((y) => y.id === x.userId);
       if (b?.action === 'confirm' && u) {
-        u.accessUntil = Math.max(Date.now(), u.accessUntil || 0) + x.days * DAY;
+        if (x.workId || x.workIds) {
+          u.books = u.books || {};
+          for (const id of x.workIds || [x.workId]) u.books[id] = x.days > 0 ? Math.max(Date.now(), u.books[id] || 0) + x.days * DAY : FOREVER;
+        } else u.accessUntil = Math.max(Date.now(), u.accessUntil || 0) + x.days * DAY;
         x.status = 'confirmed';
       } else if (b?.action === 'reject') x.status = 'rejected';
       else return send(res, 422, { error: 'bad-action' });
@@ -400,7 +422,15 @@ async function handle(req, res) {
     }
 
     if (url.pathname === '/api/admin/users' && req.method === 'GET')
-      return send(res, 200, { users: db.users.map((u) => ({ ...publicUser(u), lastSeen: u.lastSeen || 0 })).reverse() });
+      return send(res, 200, {
+        users: db.users
+          .map((u) => {
+            const own = db.payments.filter((x) => x.userId === u.id);
+            const paid = own.filter((x) => x.status === 'confirmed');
+            return { ...publicUser(u), lastSeen: u.lastSeen || 0, paidTotal: paid.reduce((n, x) => n + (x.amount || 0), 0), paidCount: paid.length, claims: own.length };
+          })
+          .reverse(),
+      });
 
     m = url.pathname.match(/^\/api\/admin\/users\/([a-f0-9]+)$/);
     if (m && req.method === 'POST') {

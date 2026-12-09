@@ -2,6 +2,7 @@ import { LuDownload, LuInfo, LuLock, LuPause, LuPlay, LuStar } from 'react-icons
 import { AddToPlaylist } from '../components/AddToPlaylist';
 import { AudioCard } from '../components/AudioCard';
 import { GuestList } from '../components/GuestList';
+import { pay } from '../data/pay';
 import { chapterLocked, useAccount } from '../lib/account';
 import { Cover } from '../components/Cover';
 import { EmptyState, FavoriteButton, Reveal, WaveBars } from '../components/ui';
@@ -36,6 +37,8 @@ export default function WorkPage({ id }: { id: string }) {
 
   const playable = isPlayable(work);
   const hasGuests = work.chapters.some((c) => c.guest);
+  const settings = pay();
+  const canBuy = settings.bookEnabled && settings.bookPrice > 0 && work.chapters.some((_, i) => chapterLocked(work, i));
   const current = player.isCurrent(work.id);
   const playing = current && player.playing;
   const pos = lib.getPosition(work.id);
@@ -98,6 +101,11 @@ export default function WorkPage({ id }: { id: string }) {
                 {playing ? t.common.pause : resume ? `${t.work.resume} ${formatTime(pos!.time)}` : t.work.listen}
               </button>
             ) : null}
+            {playable && canBuy && (
+              <Link to={`/profile?w=${encodeURIComponent(work.id)}`} className="btn-ghost h-12 px-5">
+                <LuLock size={15} /> {t.profile.buyBook} · {pay().bookPrice} {t.profile.currency}
+              </Link>
+            )}
             <FavoriteButton work={work} withLabel />
             <AddToPlaylist work={work} />
           </div>
