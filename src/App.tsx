@@ -12,7 +12,8 @@ import { CollectionDetailPage, CollectionsPage } from './pages/CollectionsPage';
 import DiscoverPage from './pages/DiscoverPage';
 import HomePage from './pages/HomePage';
 import LibraryPage from './pages/LibraryPage';
-import { NotFoundPage, ProfilePage } from './pages/MiscPages';
+import { AccountPage } from './pages/AccountPage';
+import { NotFoundPage } from './pages/MiscPages';
 import PodcastsPage from './pages/PodcastsPage';
 import SearchPage from './pages/SearchPage';
 import WorkPage from './pages/WorkPage';
@@ -33,7 +34,7 @@ function Routes() {
     '/discover': DiscoverPage,
     '/library': LibraryPage,
     '/about': AboutPage,
-    '/profile': ProfilePage,
+    '/profile': AccountPage,
   };
   const Page = simple[path];
   if (Page) return <Page />;

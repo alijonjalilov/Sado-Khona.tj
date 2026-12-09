@@ -1,0 +1,114 @@
+/*
+ * Listener account: phone + password on the Railway server; access is granted when the admin
+ * confirms a bank-transfer claim. Plain module + subscribe(), used through useAccount().
+ */
+import { useSyncExternalStore } from 'react';
+import { readSession } from '../admin/api';
+import { API_URL } from '../config';
+import { isPaidPart } from '../data/pay';
+import type { Work } from '../data/types';
+import { load, save } from './storage';
+
+export interface AccountUser {
+  id: string;
+  phone: string;
+  firstName: string;
+  lastName: string;
+  accessUntil: number;
+}
+export interface PaymentClaim {
+  id: string;
+  planId: string;
+  days: number;
+  amount: number;
+  comment: string;
+  status: 'pending' | 'confirmed' | 'rejected' | 'cancelled';
+  createdAt: number;
+  decidedAt?: number;
+}
+export interface AccountState {
+  token: string | null;
+  user: AccountUser | null;
+  payments: PaymentClaim[];
+}
+
+const KEY = 'account';
+const saved = load<Partial<AccountState>>(KEY, {});
+let state: AccountState = { token: saved.token ?? null, user: saved.user ?? null, payments: saved.payments ?? [] };
+const listeners = new Set<() => void>();
+function set(patch: Partial<AccountState>) {
+  state = { ...state, ...patch };
+  save(KEY, { token: state.token, user: state.user, payments: state.payments });
+  listeners.forEach((l) => l());
+}
+const subscribe = (l: () => void) => {
+  listeners.add(l);
+  return () => listeners.delete(l);
+};
+export const useAccount = () => useSyncExternalStore(subscribe, () => state);
+export const accountState = () => state;
+
+export const ACCOUNTS_AVAILABLE = !!API_URL;
+
+export class AccountError extends Error {}
+
+async function call(path: string, init: RequestInit = {}) {
+  let r: Response;
+  try {
+    r = await fetch(`${API_URL}${path}`, {
+      ...init,
+      headers: { 'Content-Type': 'application/json', ...(state.token ? { Authorization: `Bearer ${state.token}` } : {}), ...(init.headers || {}) },
+    });
+  } catch {
+    throw new AccountError('network');
+  }
+  const data = await r.json().catch(() => ({}));
+  if (r.status === 401 && state.token && !path.endsWith('/login')) set({ token: null, user: null, payments: [] });
+  if (!r.ok) throw new AccountError(data?.error || 'server');
+  return data;
+}
+
+export async function register(phone: string, password: string, firstName: string, lastName: string) {
+  const d = await call('/api/user/register', { method: 'POST', body: JSON.stringify({ phone, password, firstName, lastName }) });
+  set({ token: d.token, user: d.user, payments: [] });
+}
+export async function login(phone: string, password: string) {
+  const d = await call('/api/user/login', { method: 'POST', body: JSON.stringify({ phone, password }) });
+  set({ token: d.token, user: d.user });
+  await refresh();
+}
+export function logout() {
+  set({ token: null, user: null, payments: [] });
+}
+/** Reload the profile (access date, claims); refreshes the 6-month token when it gets old. */
+export async function refresh() {
+  if (!state.token || !API_URL) return;
+  try {
+    const d = await call('/api/user/me');
+    set({ user: d.user, payments: d.payments || [], ...(d.token ? { token: d.token } : {}) });
+  } catch {
+    /* offline: keep what we have */
+  }
+}
+export async function claimPayment(planId: string) {
+  const d = await call('/api/user/payments', { method: 'POST', body: JSON.stringify({ planId }) });
+  set({ payments: d.payments || [] });
+}
+export async function cancelClaim(id: string) {
+  const d = await call(`/api/user/payments/${id}`, { method: 'DELETE' });
+  set({ payments: d.payments || [] });
+}
+
+export const hasAccess = () => !!state.user && state.user.accessUntil > Date.now();
+
+/** This part needs a subscription the listener does not have (the admin, logged in, hears everything). */
+export function chapterLocked(work: Work, index: number) {
+  return isPaidPart(work, index) && !hasAccess() && !readSession();
+}
+
+/** Player hook: called when a locked part is requested; set by the app shell. */
+let lockedHandler: (work: Work, index: number) => void = () => {};
+export const onLocked = (fn: typeof lockedHandler) => {
+  lockedHandler = fn;
+};
+export const requestLocked = (work: Work, index: number) => lockedHandler(work, index);

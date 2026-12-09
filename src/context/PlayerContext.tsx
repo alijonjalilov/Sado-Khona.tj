@@ -5,6 +5,7 @@
  */
 import { createContext, type ReactNode, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import type { Work } from '../data/types';
+import { chapterLocked, requestLocked } from '../lib/account';
 import { isPlayable, workById } from '../data/works';
 import { fill, formatTime } from '../lib/format';
 import { load, save } from '../lib/storage';
@@ -111,6 +112,14 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
     (work: Work, index: number, startAt: number, autoplay: boolean, record = true) => {
       const ch = work.chapters[index];
       if (!ch?.audio) return;
+      if (chapterLocked(work, index)) {
+        // paywall: stop here and send the listener to the account page
+        if (autoplay) {
+          audio.pause();
+          requestLocked(work, index);
+        }
+        return;
+      }
       pendingSeek.current = startAt > 0 ? startAt : null;
       audio.src = ch.audio;
       audio.playbackRate = stateRef.current.rate;

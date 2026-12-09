@@ -16,6 +16,17 @@
 //   GET  /api/content                  → saved site content (204 if nothing saved yet)
 //   PUT  /api/content                  (Bearer token) body = content JSON → 204
 //   POST /api/upload?name=file.mp3     (Bearer token) body = raw file → { url }
+//
+// Listener accounts (phone + password; payments by bank transfer, confirmed by the admin):
+//   POST /api/user/register            { phone, password, firstName, lastName } → { token, user }
+//   POST /api/user/login               { phone, password } → { token, user }
+//   GET  /api/user/me                  (user token) → { user, payments, token? }
+//   POST /api/user/payments            (user token) { planId } → "I have paid": creates a claim for the admin
+//   DELETE /api/user/payments/:id      (user token) cancel own pending claim
+//   GET  /api/admin/payments           (admin token) → claims with user info
+//   POST /api/admin/payments/:id       (admin token) { action: confirm | reject }
+//   GET  /api/admin/users              (admin token) → users
+//   POST /api/admin/users/:id          (admin token) { grantDays? | revoke? | password? }
 import http from 'node:http';
 import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
@@ -25,6 +36,9 @@ const env = process.env;
 const PORT = Number(env.PORT || 8080);
 const DATA_DIR = env.DATA_DIR || path.resolve('data');
 const CONTENT_FILE = path.join(DATA_DIR, 'content.json');
+const USERS_FILE = path.join(DATA_DIR, 'users.json');
+const USER_SESSION_MS = 180 * 24 * 60 * 60 * 1000; // listeners stay signed in for 6 months
+const DAY = 24 * 60 * 60 * 1000;
 const SESSION_MS = 4 * 60 * 60 * 1000;
 const MAX_CONTENT = 20 * 1024 * 1024; // 20 MB of JSON
 const MAX_UPLOAD = 500 * 1024 * 1024; // 500 MB per file
@@ -67,7 +81,7 @@ function cors(req, res) {
   if (origin && ORIGINS.includes(origin)) {
     res.setHeader('Access-Control-Allow-Origin', origin);
     res.setHeader('Vary', 'Origin');
-    res.setHeader('Access-Control-Allow-Methods', 'GET, PUT, POST, OPTIONS');
+    res.setHeader('Access-Control-Allow-Methods', 'GET, PUT, POST, DELETE, OPTIONS');
     res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization');
     res.setHeader('Access-Control-Max-Age', '600');
   }
@@ -95,18 +109,91 @@ function readBody(req, limit) {
   });
 }
 
-function auth(req) {
+function bearer(req) {
   const h = req.headers.authorization || '';
   return verify(h.startsWith('Bearer ') ? h.slice(7) : '');
+}
+/** Admin token only (listener tokens carry role "user" and never pass here). */
+function auth(req) {
+  const p = bearer(req);
+  return p && p.role !== 'user' && p.sub === env.ADMIN_LOGIN ? p : null;
+}
+function userAuth(req) {
+  const p = bearer(req);
+  return p && p.role === 'user' ? p : null;
 }
 
 /* ── login rate limit: 10 attempts / 15 min per IP ───────── */
 const attempts = new Map();
-function limited(ip) {
+function limited(ip, max = 10) {
   const now = Date.now();
   const a = (attempts.get(ip) || []).filter((t) => now - t < 15 * 60 * 1000);
   attempts.set(ip, a);
-  return a.length >= 10;
+  return a.length >= max;
+}
+const clientIp = (req) => (req.headers['x-forwarded-for'] || req.socket.remoteAddress || '').split(',')[0].trim();
+
+/* ── listener accounts: users.json on the volume ─────────── */
+let usersCache = null;
+let writing = Promise.resolve();
+async function loadUsers() {
+  if (usersCache) return usersCache;
+  try {
+    usersCache = JSON.parse(await fs.readFile(USERS_FILE, 'utf8'));
+  } catch {
+    usersCache = { users: [], payments: [] };
+  }
+  return usersCache;
+}
+/** Serialised, atomic write (with a daily backup). */
+function saveUsers() {
+  writing = writing.then(async () => {
+    await fs.mkdir(DATA_DIR, { recursive: true });
+    try {
+      await fs.copyFile(USERS_FILE, path.join(DATA_DIR, `users.backup-${new Date().toISOString().slice(0, 10)}.json`));
+    } catch {
+      /* first write */
+    }
+    const tmp = `${USERS_FILE}.tmp`;
+    await fs.writeFile(tmp, JSON.stringify(usersCache));
+    await fs.rename(tmp, USERS_FILE);
+  });
+  return writing;
+}
+/** Digits only; a 9-digit local number gets Tajikistan's 992. */
+function normPhone(v) {
+  const d = String(v || '').replace(/\D/g, '');
+  const n = d.length === 9 ? `992${d}` : d;
+  return n.length >= 9 && n.length <= 15 ? n : '';
+}
+const cleanName = (v) => String(v || '').replace(/\s+/g, ' ').trim().slice(0, 60);
+function hashPassword(pw, salt = crypto.randomBytes(16).toString('hex')) {
+  return new Promise((resolve, reject) =>
+    crypto.scrypt(String(pw), salt, 64, (e, key) => (e ? reject(e) : resolve(`scrypt$${salt}$${key.toString('hex')}`))),
+  );
+}
+async function checkPassword(pw, stored) {
+  const [, salt, hex] = String(stored).split('$');
+  if (!salt || !hex) return false;
+  const again = (await hashPassword(pw, salt)).split('$')[2];
+  return crypto.timingSafeEqual(Buffer.from(again, 'hex'), Buffer.from(hex, 'hex'));
+}
+const publicUser = (u) => ({ id: u.id, phone: u.phone, firstName: u.firstName, lastName: u.lastName, accessUntil: u.accessUntil || 0, createdAt: u.createdAt });
+const userToken = (u) => sign({ sub: u.id, role: 'user', exp: Date.now() + USER_SESSION_MS });
+async function readJson(req) {
+  try {
+    return JSON.parse((await readBody(req, 10_000)).toString() || '{}');
+  } catch {
+    return null;
+  }
+}
+/** Payment settings come from the saved site content (set in the admin panel), never from the browser. */
+async function paySettings() {
+  try {
+    return JSON.parse(await fs.readFile(CONTENT_FILE, 'utf8'))?.home?.pay || null;
+  } catch {
+    return null;
+  }
 }
 
 /* ── R2 (S3 Signature V4) ────────────────────────────────── */
@@ -143,7 +230,7 @@ async function handle(req, res) {
   if (url.pathname === '/health' || url.pathname === '/') return send(res, 200, { ok: true, service: 'sado-khona-api' });
 
   if (url.pathname === '/api/auth/login' && req.method === 'POST') {
-    const ip = (req.headers['x-forwarded-for'] || req.socket.remoteAddress || '').split(',')[0].trim();
+    const ip = clientIp(req);
     if (!env.ADMIN_LOGIN || !env.ADMIN_PASSWORD || !env.SESSION_SECRET) return send(res, 503, { error: 'not-configured' });
     if (limited(ip)) return send(res, 429, { error: 'too-many-attempts' });
     let body;
@@ -158,7 +245,7 @@ async function handle(req, res) {
       return send(res, 401, { error: 'bad-credentials' });
     }
     const expiresAt = Date.now() + SESSION_MS;
-    return send(res, 200, { token: sign({ sub: env.ADMIN_LOGIN, exp: expiresAt }), expiresAt });
+    return send(res, 200, { token: sign({ sub: env.ADMIN_LOGIN, role: 'admin', exp: expiresAt }), expiresAt });
   }
 
   if (url.pathname === '/api/content' && req.method === 'GET') {
@@ -207,6 +294,129 @@ async function handle(req, res) {
     const key = `uploads/${new Date().toISOString().slice(0, 10)}/${crypto.randomBytes(4).toString('hex')}-${base}.${ext}`;
     await r2Put(key, body, TYPES[ext]);
     return send(res, 200, { url: `${env.R2_PUBLIC_URL.replace(/\/$/, '')}/${key}` });
+  }
+
+  /* ── listener accounts ── */
+  if (url.pathname.startsWith('/api/user/') || url.pathname.startsWith('/api/admin/')) {
+    if (!env.SESSION_SECRET) return send(res, 503, { error: 'not-configured' });
+    const db = await loadUsers();
+    const ip = clientIp(req);
+
+    if (url.pathname === '/api/user/register' && req.method === 'POST') {
+      if (limited(`reg:${ip}`, 5)) return send(res, 429, { error: 'too-many-attempts' });
+      const b = await readJson(req);
+      if (!b) return send(res, 400, { error: 'bad-json' });
+      const phone = normPhone(b.phone);
+      const firstName = cleanName(b.firstName);
+      const lastName = cleanName(b.lastName);
+      if (!phone) return send(res, 422, { error: 'bad-phone' });
+      if (String(b.password || '').length < 6) return send(res, 422, { error: 'short-password' });
+      if (!firstName || !lastName) return send(res, 422, { error: 'name-required' });
+      attempts.get(`reg:${ip}`).push(Date.now());
+      if (db.users.some((u) => u.phone === phone)) return send(res, 409, { error: 'phone-taken' });
+      const u = { id: crypto.randomBytes(8).toString('hex'), phone, firstName, lastName, password: await hashPassword(b.password), createdAt: Date.now(), accessUntil: 0 };
+      db.users.push(u);
+      await saveUsers();
+      return send(res, 200, { token: userToken(u), user: publicUser(u) });
+    }
+
+    if (url.pathname === '/api/user/login' && req.method === 'POST') {
+      const b = await readJson(req);
+      if (!b) return send(res, 400, { error: 'bad-json' });
+      const phone = normPhone(b.phone);
+      const key = `user:${ip}:${phone}`;
+      if (limited(key)) return send(res, 429, { error: 'too-many-attempts' });
+      const u = db.users.find((x) => x.phone === phone);
+      if (!u || !(await checkPassword(b.password, u.password))) {
+        attempts.get(key).push(Date.now());
+        return send(res, 401, { error: 'bad-credentials' });
+      }
+      return send(res, 200, { token: userToken(u), user: publicUser(u) });
+    }
+
+    if (url.pathname.startsWith('/api/user/')) {
+      const p = userAuth(req);
+      const u = p && db.users.find((x) => x.id === p.sub);
+      if (!u) return send(res, 401, { error: 'unauthorized' });
+      const mine = () => db.payments.filter((x) => x.userId === u.id).slice(-10).reverse();
+
+      if (url.pathname === '/api/user/me' && req.method === 'GET') {
+        u.lastSeen = Date.now();
+        // sliding session: refresh the token once it is more than a week old
+        const fresh = p.exp - Date.now() < USER_SESSION_MS - 7 * DAY ? userToken(u) : undefined;
+        return send(res, 200, { user: publicUser(u), payments: mine(), token: fresh });
+      }
+
+      if (url.pathname === '/api/user/payments' && req.method === 'POST') {
+        const b = await readJson(req);
+        const pay = await paySettings();
+        const plan = pay?.enabled && (pay.plans || []).find((x) => x.id === b?.planId && x.price > 0 && x.days > 0);
+        if (!plan) return send(res, 409, { error: 'plan-unavailable' });
+        if (db.payments.some((x) => x.userId === u.id && x.status === 'pending')) return send(res, 409, { error: 'already-pending' });
+        db.payments.push({
+          id: crypto.randomBytes(6).toString('hex'), userId: u.id, planId: plan.id, days: plan.days, amount: plan.price,
+          comment: `${u.firstName} ${u.lastName}`, status: 'pending', createdAt: Date.now(),
+        });
+        await saveUsers();
+        return send(res, 200, { payments: mine() });
+      }
+
+      const m = url.pathname.match(/^\/api\/user\/payments\/([a-f0-9]+)$/);
+      if (m && req.method === 'DELETE') {
+        const x = db.payments.find((y) => y.id === m[1] && y.userId === u.id && y.status === 'pending');
+        if (!x) return send(res, 404, { error: 'not-found' });
+        x.status = 'cancelled';
+        x.decidedAt = Date.now();
+        await saveUsers();
+        return send(res, 200, { payments: mine() });
+      }
+      return send(res, 404, { error: 'not-found' });
+    }
+
+    /* admin side */
+    if (!auth(req)) return send(res, 401, { error: 'unauthorized' });
+    const withUser = (x) => {
+      const u = db.users.find((y) => y.id === x.userId);
+      return { ...x, user: u ? publicUser(u) : null };
+    };
+
+    if (url.pathname === '/api/admin/payments' && req.method === 'GET')
+      return send(res, 200, { payments: db.payments.slice(-300).reverse().map(withUser) });
+
+    let m = url.pathname.match(/^\/api\/admin\/payments\/([a-f0-9]+)$/);
+    if (m && req.method === 'POST') {
+      const b = await readJson(req);
+      const x = db.payments.find((y) => y.id === m[1]);
+      if (!x || x.status !== 'pending') return send(res, 409, { error: 'not-pending' });
+      const u = db.users.find((y) => y.id === x.userId);
+      if (b?.action === 'confirm' && u) {
+        u.accessUntil = Math.max(Date.now(), u.accessUntil || 0) + x.days * DAY;
+        x.status = 'confirmed';
+      } else if (b?.action === 'reject') x.status = 'rejected';
+      else return send(res, 422, { error: 'bad-action' });
+      x.decidedAt = Date.now();
+      await saveUsers();
+      return send(res, 200, { payment: withUser(x) });
+    }
+
+    if (url.pathname === '/api/admin/users' && req.method === 'GET')
+      return send(res, 200, { users: db.users.map((u) => ({ ...publicUser(u), lastSeen: u.lastSeen || 0 })).reverse() });
+
+    m = url.pathname.match(/^\/api\/admin\/users\/([a-f0-9]+)$/);
+    if (m && req.method === 'POST') {
+      const b = await readJson(req);
+      const u = db.users.find((y) => y.id === m[1]);
+      if (!u || !b) return send(res, 404, { error: 'not-found' });
+      if (Number(b.grantDays) > 0) u.accessUntil = Math.max(Date.now(), u.accessUntil || 0) + Math.min(Number(b.grantDays), 3660) * DAY;
+      if (b.revoke) u.accessUntil = 0;
+      if (b.password !== undefined) {
+        if (String(b.password).length < 6) return send(res, 422, { error: 'short-password' });
+        u.password = await hashPassword(b.password);
+      }
+      await saveUsers();
+      return send(res, 200, { user: publicUser(u) });
+    }
+    return send(res, 404, { error: 'not-found' });
   }
 
   return send(res, 404, { error: 'not-found' });

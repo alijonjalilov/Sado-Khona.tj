@@ -1,15 +1,29 @@
-import type { ReactNode } from 'react';
+import { type ReactNode, useEffect } from 'react';
 import { AudioPlayer } from '../components/AudioPlayer';
 import { Footer } from '../components/Footer';
 import { Header } from '../components/Header';
 import { MobileNav } from '../components/MobileNav';
 import { SearchOverlay } from '../components/Search';
 import { SiteBanner } from '../components/SiteNotice';
+import { useI18n } from '../context/I18nContext';
 import { usePlayer } from '../context/PlayerContext';
-import { useLocation, useScrollTopOnNavigate } from '../lib/router';
+import { useToast } from '../context/ToastContext';
+import { onLocked, refresh } from '../lib/account';
+import { navigate, useLocation, useScrollTopOnNavigate } from '../lib/router';
 
 /** Header, page, footer — plus the player, search and tab bar that persist across pages. */
 export function MainLayout({ children }: { children: ReactNode }) {
+  const { t } = useI18n();
+  const toast = useToast();
+  useEffect(() => {
+    void refresh(); // access date and claim status may have changed since the last visit
+  }, []);
+  useEffect(() => {
+    onLocked((work) => {
+      toast(t.profile.lockedToast);
+      navigate(`/profile?w=${encodeURIComponent(work.id)}`);
+    });
+  }, [t, toast]);
   const { path } = useLocation();
   const player = usePlayer();
   useScrollTopOnNavigate();

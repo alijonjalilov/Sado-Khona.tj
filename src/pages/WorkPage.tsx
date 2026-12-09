@@ -1,7 +1,8 @@
-import { LuDownload, LuInfo, LuPause, LuPlay, LuStar } from 'react-icons/lu';
+import { LuDownload, LuInfo, LuLock, LuPause, LuPlay, LuStar } from 'react-icons/lu';
 import { AddToPlaylist } from '../components/AddToPlaylist';
 import { AudioCard } from '../components/AudioCard';
 import { GuestList } from '../components/GuestList';
+import { chapterLocked, useAccount } from '../lib/account';
 import { Cover } from '../components/Cover';
 import { EmptyState, FavoriteButton, Reveal, WaveBars } from '../components/ui';
 import { useI18n } from '../context/I18nContext';
@@ -16,6 +17,7 @@ import { Link } from '../lib/router';
 
 export default function WorkPage({ id }: { id: string }) {
   const { t, l, lang } = useI18n();
+  useAccount(); // re-render when the listener signs in or gets access
   const player = usePlayer();
   const lib = useLibrary();
   const work = workById(id);
@@ -151,6 +153,7 @@ export default function WorkPage({ id }: { id: string }) {
                         <span className="w-6 text-sm tabular-nums text-ink/40">{i + 1}</span>
                         <span className={`flex-1 font-serif text-[1.05rem] group-hover:underline group-hover:underline-offset-4 ${isCur ? 'text-red' : ''}`}>{l(c.title)}</span>
                         {isCur ? <WaveBars active={player.playing} className="text-red" /> : saved ? <span className="text-[0.75rem] tabular-nums text-red">{formatTime(pos!.time)}</span> : null}
+                        {chapterLocked(work, i) && <LuLock size={13} className="text-ink/40" aria-label={t.profile.locked} />}
                         <span className="text-[0.75rem] tabular-nums text-ink/45">{formatDuration(Math.round(c.durationSec / 60), t)}</span>
                       </button>
                     ) : (
@@ -160,7 +163,7 @@ export default function WorkPage({ id }: { id: string }) {
                         <span className="text-[0.75rem] tabular-nums">{formatDuration(Math.round(c.durationSec / 60), t)}</span>
                       </div>
                     )}
-                    {c.audio && (
+                    {c.audio && !chapterLocked(work, i) && (
                       <a
                         href={c.audio}
                         download={`sado-khona-${work.id}-${i + 1}.mp3`}

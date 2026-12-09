@@ -14,6 +14,7 @@ import { authors } from './authors';
 import { curatedCollections, rebuildMoodCollections } from './collections';
 import type { Author, Collection, L10n, Lang } from './types';
 import { generatedRetiredAudio } from './catalog.generated';
+import { bindPay, DEFAULT_PAY, type PaySettings } from './pay';
 import { bindSite, DEFAULT_SITE, type SiteSettings } from './site';
 import { works } from './works';
 
@@ -24,6 +25,8 @@ export interface HomeSettings {
   sections: { id: HomeSectionId; visible: boolean }[];
   /** Access mode: open / listening off / closed (see site.ts). */
   site?: SiteSettings;
+  /** Paid access (see pay.ts). */
+  pay?: PaySettings;
 }
 
 export interface ContentState {
@@ -45,10 +48,12 @@ export const DEFAULT_HOME: HomeSettings = {
   heroPickId: null,
   sections: (['editors', 'popular', 'categories', 'moods', 'new', 'continue'] as HomeSectionId[]).map((id) => ({ id, visible: true })),
   site: DEFAULT_SITE,
+  pay: DEFAULT_PAY,
 };
 
 export const home: HomeSettings = structuredClone(DEFAULT_HOME);
 bindSite(home.site);
+bindPay(home.pay);
 
 const clone = <T,>(v: T): T => structuredClone(v);
 
@@ -114,6 +119,7 @@ function apply(s: ContentState) {
   curatedCollections.splice(0, curatedCollections.length, ...clone(s.collections));
   Object.assign(home, clone(s.home));
   bindSite(home.site);
+  bindPay(home.pay);
   applyTexts(clone(s.texts));
   rebuildMoodCollections();
   version++;
